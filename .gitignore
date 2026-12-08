@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.runtime/
+tmp/
+node_modules/
+*.log
+.env
+.env.*
+*.gguf
+*.safetensors
+/data/*
+!/data/demo_corpus.json
+!/data/eval_cases.json
+!/data/insta360_*.json
+/data/raw/

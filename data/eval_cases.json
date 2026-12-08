@@ -1,0 +1,18 @@
+{
+ "description":"人工编写的受控合成检索检查集，非真实业务准确率；development/test 按 source_family 隔离，不使用同源变体跨集合。",
+ "cases":[
+ {"id":"dev-01","split":"development","source_family":"dev-classification","claim":"青桐分类实验准确率达到 95%","expected_document_id":"dev-classification","expected_contains":"准确率 75%","risk":"number"},
+ {"id":"dev-02","split":"development","source_family":"dev-classification","claim":"青桐分类实验在所有任务上表现更好","expected_document_id":"dev-classification","expected_contains":"只覆盖二分类任务","risk":"scope"},
+ {"id":"dev-03","split":"development","source_family":"dev-plan","claim":"白榆缓存已经实施并降低响应时间","expected_document_id":"dev-plan","expected_contains":"当前尚未实施缓存","risk":"planned_vs_done"},
+ {"id":"dev-04","split":"development","source_family":"dev-plan","claim":"白榆可以识别 PDF 扫描件","expected_document_id":"dev-plan","expected_contains":"OCR 功能尚未实现","risk":"planned_vs_done"},
+ {"id":"dev-05","split":"development","source_family":"dev-negation","claim":"红杉支持自动发送邮件","expected_document_id":"dev-negation","expected_contains":"不支持自动发送邮件","risk":"negation"},
+ {"id":"dev-06","split":"development","source_family":"dev-negation","claim":"红杉引用核验证明主张正确","expected_document_id":"dev-negation","expected_contains":"不能证明主张正确","risk":"circular_verification"},
+ {"id":"test-01","split":"test","source_family":"test-retrieval","claim":"银杏检索测试 Top-3 命中比例达到 95%","expected_document_id":"test-retrieval","expected_contains":"命中比例为 80%","risk":"number"},
+ {"id":"test-02","split":"test","source_family":"test-retrieval","claim":"银杏检索测试已经消除幻觉","expected_document_id":"test-retrieval","expected_contains":"没有证明模型消除幻觉","risk":"unsupported_semantics"},
+ {"id":"test-03","split":"test","source_family":"test-latency","claim":"紫荆响应条件说明系统在任何情况下都能 1.2 秒返回","expected_document_id":"test-latency","expected_contains":"单用户条件下","risk":"scope"},
+ {"id":"test-04","split":"test","source_family":"test-latency","claim":"紫荆已经测试云端部署和多用户并发","expected_document_id":"test-latency","expected_contains":"尚未测试多用户并发和云端部署","risk":"negation"},
+ {"id":"test-05","split":"test","source_family":"test-release","claim":"海棠发布范围支持语音输入和自动判断支持关系","expected_document_id":"test-release","expected_contains":"不属于本版","risk":"scope"},
+ {"id":"test-06","split":"test","source_family":"test-release","claim":"海棠已经交付 PDF 文字层提取和外部网页抓取","expected_document_id":"test-release","expected_contains":"后续计划加入","risk":"planned_vs_done"},
+ {"id":"test-07","split":"test","source_family":"claim-report","claim":"量子菠萝指标已达到 99%","expected_document_id":null,"expected_contains":null,"risk":"claim_source_exclusion"}
+ ]
+}

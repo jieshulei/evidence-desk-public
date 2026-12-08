@@ -1,0 +1,707 @@
+{
+  "note": "2026-12-08 用裁剪前的手册语料独立复跑。只保留名次、分组与耗时。",
+  "top_k": 5,
+  "embed_model": "bge-m3:latest",
+  "runs": [
+    {
+      "mode": "baseline",
+      "cold_ms": 34.959,
+      "warm_median_ms": 35.001,
+      "rows": [
+        {
+          "id": "dev-01",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-02",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-03",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-04",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-05",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-06",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-07",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-08",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-09",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-10",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-11",
+          "split": "development",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": 3
+        },
+        {
+          "id": "dev-12",
+          "split": "development",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": 2
+        },
+        {
+          "id": "test-01",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-02",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-03",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-04",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-05",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-06",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-07",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-08",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-09",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-10",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-11",
+          "split": "test",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-12",
+          "split": "test",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": null
+        }
+      ]
+    },
+    {
+      "mode": "numeric",
+      "cold_ms": 38.244,
+      "warm_median_ms": 37.899,
+      "rows": [
+        {
+          "id": "dev-01",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-02",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-03",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-04",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-05",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-06",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-07",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-08",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-09",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-10",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-11",
+          "split": "development",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": 3
+        },
+        {
+          "id": "dev-12",
+          "split": "development",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": 2
+        },
+        {
+          "id": "test-01",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-02",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-03",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-04",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-05",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-06",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 3,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-07",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-08",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-09",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-10",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-11",
+          "split": "test",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-12",
+          "split": "test",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": null
+        }
+      ]
+    },
+    {
+      "mode": "dense",
+      "cold_ms": 15800.346,
+      "warm_median_ms": 169.979,
+      "rows": [
+        {
+          "id": "dev-01",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-02",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-03",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-04",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-05",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-06",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-07",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-08",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-09",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-10",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-11",
+          "split": "development",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": 1
+        },
+        {
+          "id": "dev-12",
+          "split": "development",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": 2
+        },
+        {
+          "id": "test-01",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-02",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-03",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-04",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-05",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-06",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-07",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-08",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-09",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-10",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-11",
+          "split": "test",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-12",
+          "split": "test",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": null
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "cold_ms": 12475.088,
+      "warm_median_ms": 185.469,
+      "rows": [
+        {
+          "id": "dev-01",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-02",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-03",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-04",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-05",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-06",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-07",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-08",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-09",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-10",
+          "split": "development",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "dev-11",
+          "split": "development",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": 1
+        },
+        {
+          "id": "dev-12",
+          "split": "development",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": 2
+        },
+        {
+          "id": "test-01",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-02",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-03",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-04",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-05",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-06",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 3,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-07",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 2,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-08",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-09",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": 1,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-10",
+          "split": "test",
+          "retrieval_eligible": true,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-11",
+          "split": "test",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": null
+        },
+        {
+          "id": "test-12",
+          "split": "test",
+          "retrieval_eligible": false,
+          "expected_rank": null,
+          "confusable_rank": null
+        }
+      ]
+    }
+  ]
+}

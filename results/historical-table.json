@@ -1,0 +1,169 @@
+{
+  "top_k": 5,
+  "before": {
+    "summary": {
+      "evidence_registered": 7,
+      "decisive_in_top_k": 5,
+      "decisive_with_context": 1,
+      "decisive_without_context": 4
+    },
+    "rows": [
+      {
+        "id": "C1",
+        "evidence": [
+          {
+            "document_id": "app-hfr-limits",
+            "rank": 5,
+            "context_present": false
+          },
+          {
+            "document_id": "x5-shooting-specs",
+            "rank": null,
+            "context_present": null
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "evidence": [
+          {
+            "document_id": "x5-battery-life",
+            "rank": 1,
+            "context_present": true
+          }
+        ]
+      },
+      {
+        "id": "C3",
+        "evidence": [
+          {
+            "document_id": "x5-shooting-specs",
+            "rank": 1,
+            "context_present": false
+          }
+        ]
+      },
+      {
+        "id": "C4",
+        "evidence": [
+          {
+            "document_id": "x5-battery-life",
+            "rank": null,
+            "context_present": null
+          }
+        ]
+      },
+      {
+        "id": "C5",
+        "evidence": [
+          {
+            "document_id": "x5-hardware-specs",
+            "rank": 1,
+            "context_present": false
+          }
+        ]
+      },
+      {
+        "id": "C6",
+        "evidence": [
+          {
+            "document_id": "app-hfr-limits",
+            "rank": 1,
+            "context_present": false
+          }
+        ]
+      },
+      {
+        "id": "C7",
+        "evidence": []
+      },
+      {
+        "id": "C8",
+        "evidence": []
+      }
+    ]
+  },
+  "after": {
+    "summary": {
+      "evidence_registered": 7,
+      "decisive_in_top_k": 5,
+      "decisive_with_context": 5,
+      "decisive_without_context": 0
+    },
+    "rows": [
+      {
+        "id": "C1",
+        "evidence": [
+          {
+            "document_id": "app-hfr-limits",
+            "rank": 5,
+            "context_present": true
+          },
+          {
+            "document_id": "x5-shooting-specs",
+            "rank": null,
+            "context_present": null
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "evidence": [
+          {
+            "document_id": "x5-battery-life",
+            "rank": 1,
+            "context_present": true
+          }
+        ]
+      },
+      {
+        "id": "C3",
+        "evidence": [
+          {
+            "document_id": "x5-shooting-specs",
+            "rank": null,
+            "context_present": null
+          }
+        ]
+      },
+      {
+        "id": "C4",
+        "evidence": [
+          {
+            "document_id": "x5-battery-life",
+            "rank": 1,
+            "context_present": true
+          }
+        ]
+      },
+      {
+        "id": "C5",
+        "evidence": [
+          {
+            "document_id": "x5-hardware-specs",
+            "rank": 1,
+            "context_present": true
+          }
+        ]
+      },
+      {
+        "id": "C6",
+        "evidence": [
+          {
+            "document_id": "app-hfr-limits",
+            "rank": 1,
+            "context_present": true
+          }
+        ]
+      },
+      {
+        "id": "C7",
+        "evidence": []
+      },
+      {
+        "id": "C8",
+        "evidence": []
+      }
+    ]
+  }
+}

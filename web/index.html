@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>证据核对台</title>
+<link rel="icon" href="#">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><i class="brand-mark" aria-hidden="true"></i>证据核对台</a>
+  <nav aria-label="主要导航"><button id="work-tab" class="active">工作台</button><button id="records-tab">核对记录</button></nav>
+  <span class="local"><span id="retrieval-mode" class="mode-pill">baseline</span></span>
+</header>
+
+<main id="workspace">
+  <section class="work">
+    <h1 class="sr-only">核对一句结论</h1>
+    <ol id="steps" class="steps" aria-label="核对步骤">
+      <li class="active"><b>1</b>输入结论</li>
+      <li><b>2</b>查找依据</li>
+      <li><b>3</b>对照字段</li>
+      <li><b>4</b>保存记录</li>
+    </ol>
+    <div class="composer">
+      <label for="claim" class="composer-label">待核查的结论</label>
+      <textarea id="claim" rows="2" maxlength="2000" placeholder="例如：青桐分类实验准确率达到 95%">青桐分类实验准确率达到 95%</textarea>
+      <div class="action-row">
+        <select id="examples" aria-label="选择演示例句"><option value="">示例</option><option>微调模型在所有任务上都更好。</option><option>模型准确率达到95%。</option><option>项目已经完成部署。</option><option>系统已经证明能提高用户学习成绩。</option></select>
+        <div class="action-go"><span class="kbd-hint" aria-hidden="true"><kbd>Ctrl</kbd><kbd>Enter</kbd></span><button id="search" class="primary">查找候选依据</button></div>
+      </div>
+    </div>
+    <p id="feedback" class="feedback" role="status" aria-live="polite">示例资料为人工构造。</p>
+
+    <section id="result" hidden>
+      <div class="result-main">
+        <div class="result-head"><h2>候选依据 <span id="result-count"></span></h2><p id="mode-explain" class="mode-explain"></p></div>
+        <details id="query-expansion" hidden><summary>模型生成的检索改写</summary><div id="rewrite-list"></div></details>
+        <div id="candidates"></div>
+      </div>
+
+      <div class="result-side">
+        <section id="comparison" class="panel comparison">
+          <div class="section-head"><h2>口径对照</h2><span id="comparison-count">已选 0/2 条字段</span></div>
+          <div id="comparison-body"></div>
+          <p id="comparison-note" class="comparison-note" role="status" aria-live="polite"></p>
+          <button id="comparison-clear" class="text-btn" hidden>清空对照</button>
+        </section>
+
+        <section class="panel guidance">
+          <h2>需要留意</h2>
+          <ul id="hints"></ul>
+          <button id="analyze" class="secondary">让本地模型分析</button>
+          <p id="cloud-disclosure" class="model-state" hidden>当前主张、候选摘录及标题会发送给配置的云端模型。</p>
+          <p id="model-state" class="model-state" aria-live="polite"></p>
+          <div id="analysis"></div>
+        </section>
+
+        <section class="panel review">
+          <h2>你的结论</h2>
+          <label for="decision">判定</label>
+          <select id="decision"><option value="pending">待核对</option><option value="supports">依据支持这句结论</option><option value="partial">只能部分支持</option><option value="does_not_support">不能支持</option></select>
+          <label for="revised">修改后的表述</label>
+          <textarea id="revised" rows="2" placeholder="写明数据集、样本和条件"></textarea>
+          <label for="note">备注</label>
+          <textarea id="note" rows="2" placeholder="还缺哪些条件？"></textarea>
+          <p id="review-picked" class="picked"></p>
+          <button id="save-review" class="primary">保存核对记录</button>
+        </section>
+      </div>
+    </section>
+  </section>
+  <aside aria-label="资料架">
+    <div class="section-head"><h2>资料架</h2><span id="doc-count"></span></div>
+    <div id="documents"></div>
+    <details class="add-doc">
+      <summary>添加资料</summary>
+      <label for="doc-title">标题</label>
+      <input id="doc-title" placeholder="实验结果记录">
+      <label for="doc-role">用途</label>
+      <select id="doc-role"><option value="evidence">依据材料</option><option value="claim">待核查材料（不参与检索）</option></select>
+      <label for="doc-text">原文</label>
+      <textarea id="doc-text" rows="4" placeholder="粘贴原文，保留数字和字段名"></textarea>
+      <button id="add-doc" class="secondary">加入资料架</button>
+      <label for="file">或导入文件</label>
+      <input id="file" type="file" accept=".txt,.md,.pdf">
+      <p class="hint">TXT、Markdown 或带文字层的 PDF，5 MB 以内。</p>
+    </details>
+  </aside>
+</main>
+
+<main id="history" hidden>
+  <div class="history-head"><h1>核对记录</h1><button id="export" class="secondary">导出 JSON</button></div>
+  <div id="record-list"></div>
+</main>
+<footer>引用位置可以逐字回查；是否支持结论，由你判断。</footer>
+</body>
+</html>

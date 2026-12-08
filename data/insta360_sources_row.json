@@ -1,0 +1,216 @@
+{
+  "table_mode": "row",
+  "sources": [
+    {
+      "id": "x5-shooting-specs",
+      "url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/shooting-specs",
+      "retrieved_at": "2026-12-07",
+      "project": "X5 服务与支持",
+      "chapter": "specs/shooting-specs",
+      "article_id": 16350,
+      "seo_title": "影石Insta360 x5 规格参数-X系列：照片&视频规格参数表",
+      "project_update_time": 1778152940000,
+      "content_sha256": "ed54fdbd23ab2c1c746d427aee91f243f79c550be8cf32aa221ebca32977acab",
+      "table_count": 1,
+      "table_configs": [
+        {
+          "header_rows": 2,
+          "key_columns": 2
+        }
+      ],
+      "table_mode": "row",
+      "characters": 1270,
+      "mirror_urls": [
+        "https://onlinemanual.insta360.com/x4air/zh-cn/specs/shooting-specs"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "x5-hardware-specs",
+      "url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/hardware",
+      "retrieved_at": "2026-12-07",
+      "project": "X5 服务与支持",
+      "chapter": "specs/hardware",
+      "article_id": 15703,
+      "seo_title": "影石Insta360 x5 规格参数-X系列：硬件规格参数表",
+      "project_update_time": 1778152940000,
+      "content_sha256": "24f8b0b61b430040592d3e7335c90792c90b82b0d6ac2a13b0e84f487da81915",
+      "table_count": 1,
+      "table_configs": [
+        {
+          "header_rows": 2,
+          "key_columns": 2
+        }
+      ],
+      "table_mode": "row",
+      "characters": 164,
+      "mirror_urls": [
+        "https://onlinemanual.insta360.com/x4air/zh-cn/specs/hardware"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "x5-battery-life",
+      "url": "https://onlinemanual.insta360.com/x5/zh-cn/operating_tutorials/duration/battery-life",
+      "retrieved_at": "2026-12-07",
+      "project": "X5 服务与支持",
+      "chapter": "operating_tutorials/duration/battery-life",
+      "article_id": 15062,
+      "seo_title": "影石Insta360 x5 操作指南-X系列：电量及续航",
+      "project_update_time": 1778152940000,
+      "content_sha256": "89a367b3889db9c9987153070a967b7e11a73321882d94a76ea7b7d7d3cac2ec",
+      "table_count": 3,
+      "table_configs": [
+        {
+          "header_rows": 1,
+          "key_columns": 2
+        },
+        {
+          "header_rows": 1,
+          "key_columns": 1
+        },
+        {
+          "header_rows": 1,
+          "key_columns": 3
+        }
+      ],
+      "table_mode": "row",
+      "characters": 547,
+      "mirror_urls": [],
+      "excerpt": true
+    },
+    {
+      "id": "x5-phone-compat",
+      "url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/compatibility/phone",
+      "retrieved_at": "2026-12-07",
+      "project": "X5 服务与支持",
+      "chapter": "specs/compatibility/phone",
+      "article_id": 15009,
+      "seo_title": "影石Insta360 x5 规格参数-X5 手机兼容性",
+      "project_update_time": 1778152940000,
+      "content_sha256": "b0e6f4bda1fd91c4faaaa846f5f083ea7090f2efd9bded911fd7c9de042b5c76",
+      "table_count": 1,
+      "table_configs": [
+        {
+          "header_rows": 1,
+          "key_columns": 2
+        }
+      ],
+      "table_mode": "row",
+      "characters": 108,
+      "mirror_urls": [],
+      "excerpt": true
+    },
+    {
+      "id": "x5-storage-compat",
+      "url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/compatibility/storage",
+      "retrieved_at": "2026-12-07",
+      "project": "X5 服务与支持",
+      "chapter": "specs/compatibility/storage",
+      "article_id": 15015,
+      "seo_title": "影石Insta360 x5 规格参数-X5 存储兼容性",
+      "project_update_time": 1778152940000,
+      "content_sha256": "94630d3a31b966446285c272fdc499475d0dd7ade5aa5904b61c1b8b0d76dd8f",
+      "table_count": 0,
+      "table_configs": [],
+      "table_mode": "row",
+      "characters": 162,
+      "mirror_urls": [],
+      "excerpt": true
+    },
+    {
+      "id": "app-hfr-limits",
+      "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/edit-issue/hfr",
+      "retrieved_at": "2026-12-07",
+      "project": "Insta360 App 服务与支持",
+      "chapter": "problem_troubleshooting/edit-issue/hfr",
+      "article_id": 15764,
+      "seo_title": "影石Insta360 app 问题排查-Insta360 App：无法处理6K、8K、11K素材",
+      "project_update_time": 1761794924000,
+      "content_sha256": "99c271ca639a261ce79c6778fab9fec09f77e3a3b52042f0dea20870ac01b880",
+      "table_count": 1,
+      "table_configs": [
+        {
+          "header_rows": 2,
+          "key_columns": 2
+        }
+      ],
+      "table_mode": "row",
+      "characters": 300,
+      "mirror_urls": [],
+      "excerpt": true
+    },
+    {
+      "id": "app-export-album",
+      "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+      "retrieved_at": "2026-12-07",
+      "project": "Insta360 App 服务与支持",
+      "chapter": "operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+      "article_id": 14642,
+      "seo_title": "影石Insta360 app 操作指南-Insta360 App：如何导出照片和视频至手机本地相册",
+      "project_update_time": 1761794924000,
+      "content_sha256": "f27b060f76acdcd1da7d700e4f0c7c823bd2dcc6eaae77d85a9d143c5d3d1a85",
+      "table_count": 0,
+      "table_configs": [],
+      "table_mode": "row",
+      "characters": 122,
+      "mirror_urls": [],
+      "excerpt": true
+    },
+    {
+      "id": "app-device-compat",
+      "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/compatibility/device_compatibility",
+      "retrieved_at": "2026-12-07",
+      "project": "Insta360 App 服务与支持",
+      "chapter": "operation_tutorial/compatibility/device_compatibility",
+      "article_id": 14292,
+      "seo_title": "影石Insta360 app 操作指南-Insta360 App：设备兼容性",
+      "project_update_time": 1761794924000,
+      "content_sha256": "5a97e572176e3e610a328bd693e4dfd7a8494133812b356a2c14e3df0aeafefc",
+      "table_count": 5,
+      "table_configs": [
+        {
+          "header_rows": 1,
+          "key_columns": 2
+        },
+        {
+          "header_rows": 1,
+          "key_columns": 2
+        },
+        {
+          "header_rows": 1,
+          "key_columns": 2
+        },
+        {
+          "header_rows": 1,
+          "key_columns": 2
+        },
+        {
+          "header_rows": 1,
+          "key_columns": 2
+        }
+      ],
+      "table_mode": "row",
+      "characters": 2252,
+      "mirror_urls": [],
+      "excerpt": true
+    },
+    {
+      "id": "studio-file-export",
+      "url": "https://onlinemanual.insta360.com/studio/zh-cn/operation_guide/file_management/file-export",
+      "retrieved_at": "2026-12-07",
+      "project": "Studio系列服务与支持",
+      "chapter": "operation_guide/file_management/file-export",
+      "article_id": 14851,
+      "seo_title": "影石Insta360 studio 操作指南-Insta360 Studio：文件导出说明",
+      "project_update_time": 1761794943000,
+      "content_sha256": "3c91ee49cd13e3de31b287c9482e0273d5c0237621f2f8401d6046e88a9b9745",
+      "table_count": 0,
+      "table_configs": [],
+      "table_mode": "row",
+      "characters": 238,
+      "mirror_urls": [],
+      "excerpt": true
+    }
+  ]
+}

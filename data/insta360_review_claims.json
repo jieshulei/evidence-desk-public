@@ -1,0 +1,174 @@
+{
+  "description": "自拟待审文案（self_written=true），用于试跑「输入文案 → 定位原文 → 人工核对 → 导出修改记录」。basis 是我登记的预期依据，expected_decision 是预期裁决，两者都只是预期，实际裁决以人工核对为准。 expected_evidence 登记「决定性片段 decisive」与「必须同时出现的机型或列名 context」：只有两者同处一段，核对者才能判断数值属于哪个机型或哪一列。",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "X5 拍摄的 8K 全景素材可以在手机 App 直接以 8K 导出",
+      "self_written": true,
+      "risk": "cross_source_same_number",
+      "basis": [
+        {
+          "document_id": "x5-shooting-specs",
+          "note": "X5 全景模式视频支持 8K：7680 × 3840@30/25/24fps"
+        },
+        {
+          "document_id": "app-hfr-limits",
+          "note": "X5 的 8K / 11K 素材在 Insta360 App 内不支持导出，App 内可导出的是 4K 平面 / 全景视频"
+        }
+      ],
+      "expected_decision": "does_not_support",
+      "focus": "拍摄规格和 App 导出能力分属两份资料：先确认 X5 是否能拍 8K，再确认 App 内能否导出 8K。两个 8K 不是同一件事。",
+      "expected_evidence": [
+        {
+          "document_id": "app-hfr-limits",
+          "decisive": "8K / 11K 素材",
+          "context": "Insta360 App 内导出"
+        },
+        {
+          "document_id": "x5-shooting-specs",
+          "decisive": "5.7K+：5760 × 2880@30/25/24fps",
+          "context": "Insta360 X5"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "X5 标配电池在 8K@30fps 下续航约 93 分钟",
+      "self_written": true,
+      "risk": "accurate_parameter",
+      "basis": [
+        {
+          "document_id": "x5-battery-life",
+          "note": "X5 + 标准电池｜8K@30fps｜续航时长｜约 93 分钟"
+        },
+        {
+          "document_id": "x5-hardware-specs",
+          "note": "续航时间 8K@30fps：约 93 分钟"
+        }
+      ],
+      "expected_decision": "supports",
+      "focus": "核对机型、电池类型、分辨率帧率与数值是否同时出现在同一段原文。",
+      "expected_evidence": [
+        {
+          "document_id": "x5-battery-life",
+          "decisive": "约 93 分钟",
+          "context": "X5 + 标准电池"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "claim": "X4 Air 支持 5.7K@60fps 全景录像",
+      "self_written": true,
+      "risk": "adjacent_model",
+      "basis": [
+        {
+          "document_id": "x5-shooting-specs",
+          "note": "X4 Air 全景模式视频支持分辨率为 8K / 6K / 4K，没有 5.7K 档位；5.7K 出现在 X5、X4 等机型列"
+        }
+      ],
+      "expected_decision": "does_not_support",
+      "focus": "同一条参数行里有多机型列，注意数值属于哪一列。",
+      "expected_evidence": [
+        {
+          "document_id": "x5-shooting-specs",
+          "decisive": "6016 × 3008@50/48/30/25/24fps",
+          "context": "Insta360 X4 Air"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "claim": "X5 在 5.7K@30fps 下续航约 208 分钟",
+      "self_written": true,
+      "risk": "adjacent_mode",
+      "basis": [
+        {
+          "document_id": "x5-battery-life",
+          "note": "X5 + 标准电池｜5.7K@30fps｜约 135 分钟；约 208 分钟对应 5.7K@24fps（长续航模式）"
+        }
+      ],
+      "expected_decision": "does_not_support",
+      "focus": "208 分钟与 5.7K@24fps 长续航模式绑定，核对帧率与模式是否被替换。",
+      "expected_evidence": [
+        {
+          "document_id": "x5-battery-life",
+          "decisive": "约 208 分钟",
+          "context": "X5 + 标准电池"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "claim": "X5 裸机可直接潜水 15 米拍摄",
+      "self_written": true,
+      "risk": "synonym",
+      "basis": [
+        {
+          "document_id": "x5-hardware-specs",
+          "note": "防水深度 裸机：15 米，搭配潜水壳：60 米"
+        }
+      ],
+      "expected_decision": "supports",
+      "focus": "「潜水 15 米」对应原文的防水深度裸机 15 米，核对是否混入了潜水壳的 60 米。",
+      "expected_evidence": [
+        {
+          "document_id": "x5-hardware-specs",
+          "decisive": "裸机：15 米",
+          "context": "Insta360 X5"
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "claim": "X5 的 8K 素材可以在 App 内编辑，并导出为 4K 全景视频",
+      "self_written": true,
+      "risk": "cross_source_condition",
+      "basis": [
+        {
+          "document_id": "app-hfr-limits",
+          "note": "X5｜8K / 延时摄影模式下支持 11K｜App 内编辑｜支持；App 内导出支持素材为 4K 平面 / 全景视频"
+        }
+      ],
+      "expected_decision": "partial",
+      "focus": "编辑支持与导出规格是同一张表的不同列，核对导出列写的是 4K 而不是 8K。",
+      "expected_evidence": [
+        {
+          "document_id": "app-hfr-limits",
+          "decisive": "4K 平面 / 全景视频",
+          "context": "Insta360 App 内导出"
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "claim": "X5 支持 12K 全景录像",
+      "self_written": true,
+      "risk": "insufficient_material",
+      "basis": [
+        {
+          "document_id": "x5-shooting-specs",
+          "note": "X5 全景模式视频最高为 8K，资料中没有 12K 档位"
+        }
+      ],
+      "expected_decision": "does_not_support",
+      "focus": "资料里查不到 12K 时，应记为资料不足或不支持，不要用相邻机型的数值替代。",
+      "expected_evidence": []
+    },
+    {
+      "id": "C8",
+      "claim": "X5 搭配潜水壳可在 60 米水深下录制 8K 全景视频",
+      "self_written": true,
+      "risk": "insufficient_material",
+      "basis": [
+        {
+          "document_id": "x5-hardware-specs",
+          "note": "资料只给出搭配潜水壳的防水深度 60 米，没有说明该深度下能否录制 8K"
+        }
+      ],
+      "expected_decision": "does_not_support",
+      "focus": "防水深度与录制规格是两条不同的事实，资料没有把它们连在一起时不能确认。",
+      "expected_evidence": []
+    }
+  ]
+}
