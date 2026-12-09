@@ -25,6 +25,10 @@ python -B server.py --corpus data/insta360_corpus.json --examples data/insta360_
 
 影石官方手册仅用于演示规格、机型和适用条件的核查。候选卡可打开官方出处。仓库仅存必要检索摘录，保留原文链接和采集日期。章节号与字符位置指向本地摘录，格式化表格保留行列关系。
 
+## 批量核对
+
+支持一次导入多条待发布文案、逐条人工复核并导出带出处和版本的 CSV。 [两分钟演示与实测结果](docs/batch-review.md)
+
 ## 架构
 
 ```mermaid

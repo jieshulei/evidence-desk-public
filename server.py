@@ -27,6 +27,7 @@ MODEL_OPTIONS = {'temperature': 0, 'num_predict': 700, 'num_ctx': 8192}
 MODEL_PROMPT_VERSION = '2026-10-24-v2-schema-scoped'
 RETRIEVAL_MODES = MODES
 MAX_TOP_K = 10
+MAX_BATCH_CLAIMS = 20
 MAX_COMPARISON_FIELDS = 2
 
 
@@ -142,6 +143,10 @@ def normalize_claim(value) -> str:
     return value.strip()
 
 
+class StaleBatch(Exception):
+    """The material set changed before the whole batch could be returned."""
+
+
 class Workbench:
     def __init__(self, data_dir: Path | None = None, corpus_path: Path | None = None,
                  examples_path: Path | None = None, retrieval_mode: str = 'baseline',
@@ -169,6 +174,7 @@ class Workbench:
             if self.examples:
                 self.presentation_id = presentation_identity(self.data_dir, corpus_path or self.data_dir / 'demo_corpus.json', examples_path)
         self.lock = threading.RLock()
+        self.documents_generation = 0
         self.records_path = self.data_dir / 'reviews.json'
         local_model = 'evidence-qwen2.5-1.5b:latest' if (ROOT / '.runtime/ollama/installed_model.json').is_file() else 'qwen2.5:1.5b'
         self.local_model = os.environ.get('EVIDENCE_MODEL', local_model)
@@ -256,6 +262,47 @@ class Workbench:
         """资料是否在本次检索之后被其他请求改动（版本/角色/内容任一变化）。"""
         with self.lock:
             return self.documents_revision() != result['documents_revision']
+
+    def batch_review(self, claims, analyze, documents_revision, top_k=5):
+        if not isinstance(claims, list) or not 1 <= len(claims) <= MAX_BATCH_CLAIMS:
+            raise ValueError(f'结论需为1至{MAX_BATCH_CLAIMS}条的列表')
+        if any(not isinstance(c, str) or not c.strip() or len(c) > 2000 for c in claims):
+            raise ValueError('每条结论需为1至2000字符')
+        if type(analyze) is not bool:
+            raise ValueError('analyze需为布尔值')
+        if not isinstance(documents_revision, str) or not documents_revision:
+            raise ValueError('缺少资料版本，请刷新后重试')
+        if type(top_k) is not int or not 1 <= top_k <= MAX_TOP_K:
+            raise ValueError(f'候选条数需为1至{MAX_TOP_K}')
+
+        with self.lock:
+            if self.documents_revision() != documents_revision:
+                raise StaleBatch('资料已更新，请刷新并重新核对整批结论。')
+            generation = self.documents_generation
+
+        def ensure_current():
+            with self.lock:
+                if (self.documents_generation != generation or
+                        self.documents_revision() != documents_revision):
+                    raise StaleBatch('资料在批量核对期间已更新，请重新核对整批结论。')
+
+        rows = []
+        for claim in claims:
+            ensure_current()
+            result = self.search(claim, top_k)
+            ensure_current()
+            if result['documents_revision'] != documents_revision:
+                raise StaleBatch('资料已更新，请重新核对整批结论。')
+            analysis = None
+            if analyze:
+                analysis = self.model_analysis(claim, snapshot_id=result['snapshot_id'], top_k=top_k)
+                ensure_current()
+                if (analysis.get('stale') or analysis.get('snapshot_id') != result['snapshot_id'] or
+                        analysis.get('documents_revision') != documents_revision):
+                    raise StaleBatch('检索快照已更新，请重新核对整批结论。')
+            rows.append({**result, 'analysis': analysis})
+        ensure_current()
+        return {'documents_revision': documents_revision, 'rows': rows}
 
     def _stale_model_result(self, claim, top_k, message):
         fresh = self.search(claim, top_k)
@@ -428,6 +475,7 @@ class Workbench:
             proposed = kept + docs
             BM25Index(proposed)          # 校验失败即抛出，旧资料保持不变
             self.documents = proposed
+            self.documents_generation += 1
         return {'documents': docs, 'replaced': replaced}
 
     def save_review(self, data):
@@ -435,7 +483,7 @@ class Workbench:
         if not claim or len(claim) > 2000:
             raise ValueError('请先输入结论')
         decision = data.get('decision')
-        if decision not in ('pending', 'supports', 'partial', 'does_not_support'):
+        if decision not in ('pending', 'supports', 'partial', 'does_not_support', 'insufficient'):
             raise ValueError('核对状态无效')
         top_k = data.get('top_k', 5)
         if type(top_k) is not int or not 1 <= top_k <= MAX_TOP_K:
@@ -549,6 +597,9 @@ def handler_for(state):
                 data = json.loads(self.rfile.read(size))
                 if not isinstance(data, dict):
                     raise ValueError('请求需为JSON对象')
+                if self.path == '/api/batch-review':
+                    return self.send(200, state.batch_review(data.get('claims'), data.get('analyze', True),
+                                                              data.get('documents_revision'), data.get('top_k', 5)))
                 if self.path in ('/api/search', '/api/analyze'):
                     claim = data.get('claim', '')
                     if not isinstance(claim, str) or not claim.strip() or len(claim) > 2000:
@@ -604,6 +655,8 @@ def handler_for(state):
                 return self.send(422, {'error': '当前 Python 没有 pypdf，可先粘贴文本或安装后再导入 PDF。'})
             except RetrievalUnavailable as error:
                 return self.send(503, {'error': str(error)[:300], 'retrieval_mode': state.retrieval_mode})
+            except StaleBatch as error:
+                return self.send(409, {'error': str(error), 'error_type': 'StaleBatch'})
             except (ValueError, TypeError, KeyError, UnicodeDecodeError) as exc:
                 return self.send(400, {'error': str(exc)[:300]})
             except Exception:

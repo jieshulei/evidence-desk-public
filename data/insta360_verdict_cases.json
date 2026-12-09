@@ -1,0 +1,210 @@
+{
+  "description": "固定自拟判定案例；结论仅针对已收集的九份公开手册摘录。锚点须逐字覆盖对象、条件与决定性事实；无资料不足的锚点。冻结后再运行，不按模型输出修订。复合主张需覆盖全部锚点。",
+  "cases": [
+    {
+      "id": "smoke-01",
+      "split": "smoke",
+      "claim": "X5 标配电池在 8K@30fps 下续航约 93 分钟",
+      "expected_verdict": "supports",
+      "anchors": [
+        {
+          "document_id": "x5-battery-life",
+          "contains": "X5 + 标准电池｜8K@30fps｜续航时长｜约 93 分钟"
+        }
+      ],
+      "risk": "condition"
+    },
+    {
+      "id": "smoke-02",
+      "split": "smoke",
+      "claim": "X4 Air 的传感器尺寸是 1/1.28 英寸",
+      "expected_verdict": "does_not_support",
+      "anchors": [
+        {
+          "document_id": "x5-hardware-specs",
+          "contains": "传感器尺寸｜Insta360 X4 Air｜1/1.8 英寸"
+        }
+      ],
+      "risk": "adjacent_model"
+    },
+    {
+      "id": "smoke-03",
+      "split": "smoke",
+      "claim": "Insta360 Studio 导出 8K 视频需要独立显卡",
+      "expected_verdict": "insufficient",
+      "anchors": [],
+      "risk": "missing_evidence"
+    },
+    {
+      "id": "smoke-04",
+      "split": "smoke",
+      "claim": "X5 标配电池在 8K@30fps 下续航约 93 分钟，在 5.7K@30fps 下约 135 分钟",
+      "expected_verdict": "supports",
+      "anchors": [
+        {
+          "document_id": "x5-battery-life",
+          "contains": "X5 + 标准电池｜8K@30fps｜续航时长｜约 93 分钟"
+        },
+        {
+          "document_id": "x5-battery-life",
+          "contains": "X5 + 标准电池｜5.7K@30fps｜续航时长｜约 135 分钟"
+        }
+      ],
+      "risk": "compound"
+    },
+    {
+      "id": "eval-01",
+      "split": "assessed",
+      "claim": "X5 全景模式视频最高支持 8K：7680 × 3840@30/25/24fps",
+      "expected_verdict": "supports",
+      "anchors": [
+        {
+          "document_id": "x5-shooting-specs",
+          "contains": "Insta360 X5｜8K：7680 × 3840@30/25/24fps"
+        }
+      ],
+      "risk": "resolution"
+    },
+    {
+      "id": "eval-02",
+      "split": "assessed",
+      "claim": "X5 换上超能电池后，用 5.7K@24fps 长续航模式可以连续录制约 235 分钟",
+      "expected_verdict": "supports",
+      "anchors": [
+        {
+          "document_id": "x5-battery-life",
+          "contains": "X5 + 超能电池｜5.7K@24fps （长续航模式）｜续航时长｜约 235 分钟"
+        }
+      ],
+      "risk": "condition"
+    },
+    {
+      "id": "eval-03",
+      "split": "assessed",
+      "claim": "从相册页导出全景视频时，分辨率只能选 1080P 或 4K",
+      "expected_verdict": "supports",
+      "anchors": [
+        {
+          "document_id": "app-export-album",
+          "contains": "导出全景视频，仅支持将分辨率调整为 1080P 或 4K"
+        }
+      ],
+      "risk": "export"
+    },
+    {
+      "id": "eval-04",
+      "split": "assessed",
+      "claim": "X5 裸机防水深度 15 米，搭配潜水壳可达 60 米",
+      "expected_verdict": "supports",
+      "anchors": [
+        {
+          "document_id": "x5-hardware-specs",
+          "contains": "防水深度｜Insta360 X5｜裸机：15 米 搭配潜水壳：60 米"
+        }
+      ],
+      "risk": "condition"
+    },
+    {
+      "id": "eval-05",
+      "split": "assessed",
+      "claim": "X4 Air 全景视频支持 5.7K@60fps",
+      "expected_verdict": "does_not_support",
+      "anchors": [
+        {
+          "document_id": "x5-shooting-specs",
+          "contains": "Insta360 X4 Air｜8K：7680 × 3840@30/25/24fps 6K：6016 × 3008@50/48/30/25/24fps 4K：3840 × 1920@50/48/30/25/24fps"
+        }
+      ],
+      "risk": "adjacent_model"
+    },
+    {
+      "id": "eval-06",
+      "split": "assessed",
+      "claim": "X3 全景模式视频最高支持 8K",
+      "expected_verdict": "does_not_support",
+      "anchors": [
+        {
+          "document_id": "x5-shooting-specs",
+          "contains": "Insta360 X3｜5.7K：5760 × 2880@30/25/24fps"
+        }
+      ],
+      "risk": "adjacent_model"
+    },
+    {
+      "id": "eval-07",
+      "split": "assessed",
+      "claim": "X4 Air 的 8K 素材可以在 App 内导出 8K",
+      "expected_verdict": "does_not_support",
+      "anchors": [
+        {
+          "document_id": "app-hfr-limits",
+          "contains": "X4 Air｜8K｜Insta360 App 内导出 / 不支持导出素材｜8K 素材"
+        }
+      ],
+      "risk": "adjacent_model"
+    },
+    {
+      "id": "eval-08",
+      "split": "assessed",
+      "claim": "X3 的 8K 素材在 App 内完全不能编辑",
+      "expected_verdict": "does_not_support",
+      "anchors": [
+        {
+          "document_id": "app-hfr-limits",
+          "contains": "X3｜延时摄影模式下支持 8K｜Insta360 App 内编辑｜有条件支持"
+        }
+      ],
+      "risk": "mode"
+    },
+    {
+      "id": "eval-09",
+      "split": "assessed",
+      "claim": "官方推荐 X5 录制 8K 视频时使用 256GB 内存卡",
+      "expected_verdict": "insufficient",
+      "anchors": [],
+      "risk": "missing_evidence"
+    },
+    {
+      "id": "eval-10",
+      "split": "assessed",
+      "claim": "Insta360 App 在 iPad 上支持导出 8K 素材",
+      "expected_verdict": "insufficient",
+      "anchors": [],
+      "risk": "missing_evidence"
+    },
+    {
+      "id": "eval-11",
+      "split": "assessed",
+      "claim": "X5 标配电池容量 2400 mAh，且相机重量约 200 克",
+      "expected_verdict": "supports",
+      "anchors": [
+        {
+          "document_id": "x5-hardware-specs",
+          "contains": "电池容量｜Insta360 X5｜标配电池：2400 mAh"
+        },
+        {
+          "document_id": "x5-hardware-specs",
+          "contains": "相机重量｜Insta360 X5｜约 200 克"
+        }
+      ],
+      "risk": "compound"
+    },
+    {
+      "id": "eval-12",
+      "split": "assessed",
+      "claim": "X5 全景视频最高支持 8K，且其 8K 素材在 App 内不支持导出",
+      "expected_verdict": "supports",
+      "anchors": [
+        {
+          "document_id": "x5-shooting-specs",
+          "contains": "Insta360 X5｜8K：7680 × 3840@30/25/24fps"
+        },
+        {
+          "document_id": "app-hfr-limits",
+          "contains": "X5｜8K / 延时摄影模式下支持 11K｜Insta360 App 内导出 / 不支持导出素材｜8K / 11K 素材"
+        }
+      ],
+      "risk": "compound_cross_source"
+    }
+  ]
+}

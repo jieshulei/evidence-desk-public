@@ -11,7 +11,7 @@
 <body>
 <header>
   <a class="brand" href="/"><i class="brand-mark" aria-hidden="true"></i>证据核对台</a>
-  <nav aria-label="主要导航"><button id="work-tab" class="active">工作台</button><button id="records-tab">核对记录</button></nav>
+  <nav aria-label="主要导航"><button id="work-tab" class="active">工作台</button><button id="batch-tab">批量核对</button><button id="records-tab">核对记录</button></nav>
   <span class="local"><span id="retrieval-mode" class="mode-pill">baseline</span></span>
 </header>
 
@@ -61,7 +61,7 @@
         <section class="panel review">
           <h2>你的结论</h2>
           <label for="decision">判定</label>
-          <select id="decision"><option value="pending">待核对</option><option value="supports">依据支持这句结论</option><option value="partial">只能部分支持</option><option value="does_not_support">不能支持</option></select>
+          <select id="decision"><option value="pending">待核对</option><option value="supports">依据支持这句结论</option><option value="partial">只能部分支持</option><option value="insufficient">资料不足，无法判断</option><option value="does_not_support">不能支持</option></select>
           <label for="revised">修改后的表述</label>
           <textarea id="revised" rows="2" placeholder="写明数据集、样本和条件"></textarea>
           <label for="note">备注</label>
@@ -89,6 +89,26 @@
       <p class="hint">TXT、Markdown 或带文字层的 PDF，5 MB 以内。</p>
     </details>
   </aside>
+</main>
+
+<main id="batch" hidden>
+  <div class="batch-head"><div><h1>批量核对</h1><p>粘贴发布前的文案，每行一句，最多 20 句。模型建议需要人工逐条确认。</p></div></div>
+  <section class="composer batch-composer">
+    <label for="batch-claims">待核查文案</label>
+    <textarea id="batch-claims" rows="6" placeholder="每行输入一句待核查的结论"></textarea>
+    <div class="batch-actions">
+      <label class="batch-file">导入 TXT<input id="batch-file" type="file" accept=".txt,text/plain"></label>
+      <span id="batch-count" class="muted">0 / 20 句</span>
+      <label class="batch-check"><input id="batch-analyze" type="checkbox"> 同时请求模型建议</label>
+      <button id="batch-run" class="primary">开始批量核对</button>
+    </div>
+    <p id="batch-disclosure" class="hint">默认仅检索；勾选后会调用当前配置的模型。</p>
+  </section>
+  <p id="batch-status" class="feedback" role="status" aria-live="polite">先在工作台的资料架中准备依据材料。</p>
+  <section id="batch-results" hidden>
+    <div class="batch-result-head"><div><h2>逐条审阅</h2><p class="hint">选择核验过的原文，填写你的判定并保存；修改后需重新保存。</p><p id="batch-summary" class="batch-summary" role="status" aria-live="polite"></p></div><button id="batch-export" class="secondary">导出审阅 CSV</button></div>
+    <div id="batch-list"></div>
+  </section>
 </main>
 
 <main id="history" hidden>

@@ -11,7 +11,7 @@ function progress(stage){document.querySelectorAll('#steps li').forEach((li,i)=>
 const MODE_NAME={baseline:'词项检索',numeric:'数值增强',dense:'语义检索','hybrid-base':'混合检索',hybrid:'混合检索'};
 const MODE_TEXT={baseline:'BM25 词项匹配',numeric:'BM25 + 数值增强',dense:'BGE-M3 语义向量','hybrid-base':'BM25 + BGE-M3，RRF 融合',hybrid:'BM25（含数字词项） + BGE-M3，RRF 融合'};
 function modeExplain(result){const mode=result.retrieval_mode,rewrite=result.query_expansion&&result.query_expansion.state==='applied';$('mode-explain').textContent=`排序：${MODE_TEXT[mode]||mode}${rewrite?'，含 Qwen 查询改写':''}`;}
-async function api(path,data){const r=await fetch(path,data===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const j=await r.json();if(!r.ok)throw Error(j.error||'请求失败');return j;}
+async function api(path,data){const r=await fetch(path,data===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const j=await r.json();if(!r.ok){const error=Error(j.error||'请求失败');error.status=r.status;throw error;}return j;}
 function status(text,error=false){$('feedback').textContent=text;$('feedback').classList.toggle('error',error);}
 function retrievalBadge(data){
   const box=$('retrieval-mode');
@@ -55,7 +55,7 @@ function demoGuide(claim){
 }
 function titleNodes(title){const box=el('span',undefined,'doc-name');const cut=title.lastIndexOf('/');if(cut>0&&cut<title.length-1){box.append(el('span',title.slice(0,cut+1),'doc-dir'),document.createTextNode(title.slice(cut+1)));}else box.textContent=title;return box;}
 function docRow(d){const n=el('div',undefined,d.role==='claim'?'doc claim':'doc');n.title=`${d.title}\n版本 ${d.version}${d.role==='claim'?'\n待核查材料，不参与证据检索':''}`;const t=el('div',undefined,'doc-title');t.append(titleNodes(d.title));n.append(t);if(d.role==='claim')n.append(el('span','待核查','doc-tag'));return n;}
-async function docs(){const data=await api('/api/state');retrievalBadge(data);const cloud=data.model_provider==='openai';$('analyze').textContent=cloud?'使用云端模型分析':'让本地模型分析';$('cloud-disclosure').hidden=!cloud;$('documents').replaceChildren();$('doc-count').textContent=`${data.documents.length} 份`;for(const d of data.documents)$('documents').append(docRow(d));if(!examplesLoaded&&data.examples?.length){examplesLoaded=true;demoExamples=data.examples;const select=$('examples'),placeholder=el('option','选择演示例句');placeholder.value='';select.replaceChildren(placeholder);for(const item of demoExamples){const option=el('option',item.label||item.claim);option.value=item.claim;select.append(option);}select.value=demoExamples[0].claim;$('claim').value=demoExamples[0].claim;demoGuide(demoExamples[0].claim);status('已载入演示资料，可以直接检索。');}}
+async function docs(){const data=await api('/api/state');retrievalBadge(data);const cloud=data.model_provider==='openai';$('batch-disclosure').textContent=cloud?'默认仅检索；勾选后，文案、候选摘录及标题会发送给配置的云端模型。':'默认仅检索；勾选后会调用当前配置的本地模型。';$('analyze').textContent=cloud?'使用云端模型分析':'让本地模型分析';$('cloud-disclosure').hidden=!cloud;$('documents').replaceChildren();$('doc-count').textContent=`${data.documents.length} 份`;for(const d of data.documents)$('documents').append(docRow(d));if(!examplesLoaded&&data.examples?.length){examplesLoaded=true;demoExamples=data.examples;const select=$('examples'),placeholder=el('option','选择演示例句');placeholder.value='';select.replaceChildren(placeholder);for(const item of demoExamples){const option=el('option',item.label||item.claim);option.value=item.claim;select.append(option);}select.value=demoExamples[0].claim;$('claim').value=demoExamples[0].claim;demoGuide(demoExamples[0].claim);status('已载入演示资料，可以直接检索。');}}
 $('examples').onchange=e=>{if(e.target.value){$('claim').value=e.target.value;invalidate();if($('demo-guide'))$('demo-guide').hidden=true;demoGuide(e.target.value);status('已切换例句。');}};
 function fieldSection(c,quote,hint){
   const section=el('section',undefined,'field-hints');section.setAttribute('aria-label','原文字段');
@@ -275,7 +275,7 @@ $('save-review').onclick=async()=>{
 async function history(){
   const data=await api('/api/records');records=data.records;$('record-list').replaceChildren();
   if(!records.length)$('record-list').append(el('p','还没有记录。完成一次检索并保存后，会出现在这里。','empty-state'));
-  const labels={pending:'待核对',supports:'用户确认支持',partial:'用户确认部分支持',does_not_support:'用户认为不能支持'};
+  const labels={pending:'待核对',supports:'用户确认支持',partial:'用户确认部分支持',insufficient:'用户确认资料不足',does_not_support:'用户认为不能支持'};
   for(const r of [...records].reverse()){
     const n=el('article',undefined,'record decision-'+r.decision);
     const meta=el('p',undefined,'record-meta');meta.append(el('span',labels[r.decision]||r.decision,'decision-badge'),el('time',new Date(r.created_at).toLocaleString()));
@@ -291,10 +291,240 @@ async function history(){
     $('record-list').append(n);
   }
 }
-$('records-tab').onclick=async()=>{$('workspace').hidden=true;$('history').hidden=false;$('records-tab').classList.add('active');$('work-tab').classList.remove('active');try{await history();}catch(e){$('record-list').textContent=e.message;}};
-$('work-tab').onclick=()=>{$('workspace').hidden=false;$('history').hidden=true;$('work-tab').classList.add('active');$('records-tab').classList.remove('active');};
+$('records-tab').onclick=async()=>{$('workspace').hidden=true;$('batch').hidden=true;$('history').hidden=false;$('records-tab').classList.add('active');$('work-tab').classList.remove('active');$('batch-tab').classList.remove('active');try{await history();}catch(e){$('record-list').textContent=e.message;}};
+$('work-tab').onclick=()=>{$('workspace').hidden=false;$('batch').hidden=true;$('history').hidden=true;$('work-tab').classList.add('active');$('records-tab').classList.remove('active');$('batch-tab').classList.remove('active');};
 $('export').onclick=()=>{const blob=new Blob([JSON.stringify(records,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='证据核对记录.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 $('claim').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();if(!$('search').disabled)$('search').click();}});
 renderComparison();
 updatePicked();
 docs().catch(e=>status(e.message,true));
+
+// 批量审阅：结果绑定资料版本和输入代次；草稿独立于检索快照。
+let batchEpoch=0, batchRevision=null, batchRows=[], batchDrafts=new Map();
+const batchLines=()=>$('batch-claims').value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+const batchKey=(claim,index)=>`${index}\u0000${claim}`;
+function batchStatus(message,error=false){$('batch-status').textContent=message;$('batch-status').classList.toggle('error',error);}
+function batchCount(){const n=batchLines().length;$('batch-count').textContent=`${n} / 20 句`;$('batch-count').classList.toggle('error',n>20);}
+function batchInvalidate(message){batchEpoch++;
+  batchRevision=null;
+  batchRows=[];
+  $('batch-results').hidden=true;
+  $('batch-list').replaceChildren();
+  if(message)batchStatus(message,true);
+}
+$('batch-tab').onclick=()=>{$('workspace').hidden=true;
+  $('history').hidden=true;
+  $('batch').hidden=false;
+  $('work-tab').classList.remove('active');
+  $('records-tab').classList.remove('active');
+  $('batch-tab').classList.add('active');
+};
+
+$('batch-claims').addEventListener('input',()=>{batchInvalidate('文案已修改，请重新核对；已填写的审阅草稿会保留。');batchCount();});
+$('batch-file').onchange=async e=>{const file=e.target.files[0];
+  if(!file)return;
+  try{const readingEpoch=batchEpoch;
+    if(file.size>1000000)throw Error('TXT 文件不能超过 1 MB。');
+    const text=await file.text();
+    if(readingEpoch!==batchEpoch)return;
+    $('batch-claims').value=text.replace(/^\uFEFF/,'');$('batch-claims').dispatchEvent(new Event('input'));batchStatus('已导入 TXT，请检查每行文案后开始核对。');}catch(err){batchStatus(err.message,true);}finally{e.target.value='';}};
+function batchCategory(a){if(!a)return '仅检索，待人工判断';
+  if(!a.available)return '模型建议不可用';
+  return ({supports:'建议支持 · 待人工核对',does_not_support:'疑似不支持 · 待人工核对',insufficient:'资料不足 · 待人工核对'})[a.verdict]||'模型分析 · 待人工判断';
+}
+function batchDraft(row,index){const key=batchKey(row.claim,index);
+  if(!batchDrafts.has(key))batchDrafts.set(key,{decision:'pending',note:'',revised:'',candidateIds:[],saved:false,change:0});
+  return batchDrafts.get(key);
+}
+function batchDirty(d,card){d.saved=false;d.change++;card.querySelector('.batch-saved').textContent='尚未保存';updateBatchSummary();}
+function updateBatchSummary(){
+  const counts={supports:0,does_not_support:0,insufficient:0,unavailable:0,other:0};
+  let saved=0,analyzed=0;
+  batchRows.forEach((row,index)=>{
+    if(batchDraft(row,index).saved)saved++;
+    const a=row.analysis;
+    if(!a)return;
+    analyzed++;
+    if(!a.available)counts.unavailable++;
+    else if(Object.hasOwn(counts,a.verdict)&&a.verdict!=='unavailable'&&a.verdict!=='other')counts[a.verdict]++;
+    else counts.other++;
+  });
+  const parts=[`共 ${batchRows.length} 条`,`已保存 ${saved} 条`];
+  if(analyzed){
+    parts.push(`模型建议：支持 ${counts.supports}`,`疑似不支持 ${counts.does_not_support}`,
+    `资料不足 ${counts.insufficient}`,`建议不可用 ${counts.unavailable}`);
+    if(counts.other)parts.push(`其他建议 ${counts.other}`);
+  }
+  $('batch-summary').textContent=parts.join(' · ');
+}
+function safeSource(url){try{const parsed=new URL(url);return ['http:','https:'].includes(parsed.protocol)?parsed.href:null;}catch{return null;}}
+function renderBatch(){
+  updateBatchSummary();
+  const list=$('batch-list');list.replaceChildren();
+  batchRows.forEach((row,index)=>{
+    const d=batchDraft(row,index),card=el('article',undefined,'batch-card'),head=el('div',undefined,'batch-card-head');
+    head.append(el('span',String(index+1).padStart(2,'0'),'batch-number'),el('h3',row.claim));card.append(head);
+    const state=el('div',undefined,'batch-state');
+    state.append(el('span',batchCategory(row.analysis),'batch-badge'),el('span',d.saved?'已保存':'尚未保存','batch-saved'));
+    card.append(state);
+
+    const a=row.analysis;
+    if(a?.available){if(a.analysis)card.append(el('p',a.analysis,'batch-analysis'));
+      for(const gap of a.gaps||[])card.append(el('p','待核对：'+gap,'batch-gap'));
+      if(a.followup)card.append(el('p','追问：'+a.followup,'batch-gap'));
+    }
+    else if(a&&!a.available)card.append(el('p',a.message||'本次模型建议不可用，请根据原文人工核对。','batch-gap'));
+    const evidence=el('details',undefined,'batch-evidence');evidence.append(el('summary',`候选依据（${row.candidates.length} 段）`));
+    const links=el('p',undefined,'batch-links');
+    for(const ref of (a?.citations||(a?.source_ids||[]).map(candidate_id=>({candidate_id})))){const c=row.candidates.find(x=>x.id===ref.candidate_id);
+      if(!c)continue;
+      const link=el('a',c.title+`（段落 ${c.paragraph}）`);
+      link.href=`#batch-evidence-${index}-${row.candidates.indexOf(c)}`;
+      link.onclick=()=>{evidence.open=true;
+      };
+      links.append(link,document.createTextNode(' '));
+    }if(links.childNodes.length)card.append(links);
+
+    row.candidates.forEach((c,ci)=>{const item=el('div',undefined,'batch-source');
+      item.id=`batch-evidence-${index}-${ci}`;
+      const label=el('label',undefined,'batch-source-label'),box=el('input');
+      box.type='checkbox';
+      box.checked=d.candidateIds.includes(c.id);
+      box.disabled=!c.quote_verified;
+      box.onchange=()=>{d.candidateIds=[...item.parentElement.querySelectorAll('input[type=checkbox]:checked')].map(x=>x.value);
+        batchDirty(d,card);
+      };
+      box.value=c.id;
+      label.append(box,el('strong',c.title),el('span',c.quote_verified?'原文位置已核验':'位置待核对，不能选入','batch-source-state'));
+      item.append(label,el('p',`版本 ${c.version} · ${pageLabel(c.page)} · 段落 ${c.paragraph} · 字符 ${c.start}–${c.end}`,'position'),el('blockquote',c.text));
+      const url=c.source_url&&safeSource(c.source_url);
+      if(url){const link=el('a','查看出处','source-link');
+        link.href=url;
+        link.target='_blank';
+        link.rel='noopener noreferrer';
+        item.append(link);
+      }evidence.append(item);
+    });
+
+    if(!row.candidates.length)evidence.append(el('p','没有找到候选依据，请补充资料或修改文案。','batch-gap'));card.append(evidence);
+    const form=el('div',undefined,'batch-form');
+    const decisionLabel=el('label','人工判定'),decision=el('select');
+    for(const [value,label] of [['pending','待核对'],['supports','依据支持这句结论'],['partial','只能部分支持'],['insufficient','资料不足，无法判断'],['does_not_support','不能支持（需选择相反依据）']]){const option=el('option',label);
+      option.value=value;
+      decision.append(option);
+    }decision.value=d.decision;
+    decision.onchange=()=>{d.decision=decision.value;
+      batchDirty(d,card);
+    };
+    decisionLabel.append(decision);
+
+    const revisedLabel=el('label','修改后的表述'),revised=el('textarea');
+    revised.rows=2;
+    revised.maxLength=2000;
+    revised.placeholder='填写可发布的修订表述';
+    revised.value=d.revised;
+    revised.oninput=()=>{d.revised=revised.value;
+      batchDirty(d,card);
+    };
+    revisedLabel.append(revised);
+
+    const noteLabel=el('label','备注'),note=el('textarea');
+    note.rows=2;
+    note.maxLength=4000;
+    note.placeholder='记录缺失条件或审阅说明';
+    note.value=d.note;
+    note.oninput=()=>{d.note=note.value;
+      batchDirty(d,card);
+    };
+    noteLabel.append(note);
+
+    const save=el('button','保存本条核对','primary');
+    save.type='button';
+    save.onclick=()=>saveBatch(row,index,d,card,save);
+    form.append(decisionLabel,revisedLabel,noteLabel,save);
+    card.append(form);
+    list.append(card);
+
+  });
+}
+async function checkBatchRevision(expectedEpoch){const state=await api('/api/state');
+  if(expectedEpoch!==batchEpoch)throw Error('文案已改变，请重新核对。');
+  if(!batchRevision||state.documents_revision!==batchRevision){batchInvalidate('资料已更新，旧候选和模型建议已清除；审阅草稿已保留，请重新核对。');
+    throw Error('资料已更新，请重新核对。');
+  }return state;
+}
+async function saveBatch(row,index,d,card,button){const e=batchEpoch,change=d.change,snapshot=row.snapshot_id;
+  const finish=startLoading(button);
+  try{if(d.decision==='pending')throw Error('请先选择人工判定，再保存本条。');
+    if(d.decision==='does_not_support'&&!d.candidateIds.length)throw Error('请先选择与文案相反的已核验依据，再保存“不能支持”；没有相反依据可选择资料不足。');
+    await checkBatchRevision(e);
+    const payload={claim:row.claim,snapshot_id:snapshot,top_k:row.top_k,candidate_ids:[...d.candidateIds],decision:d.decision,note:d.note,revised_claim:d.revised};
+    await api('/api/reviews',payload);
+    if(e!==batchEpoch)return;
+    if(change===d.change){d.saved=true;
+      card.querySelector('.batch-saved').textContent='已保存';
+      updateBatchSummary();
+      batchStatus(`第 ${index+1} 条已保存。`);
+    }else batchStatus(`第 ${index+1} 条已保存提交时的内容；之后的修改尚未保存。`);
+  }catch(err){if(e!==batchEpoch)return;
+    if(err.status===409||String(err.message).includes('过期')){batchInvalidate('资料或检索快照已更新，旧候选和模型建议已清除；草稿已保留，请重新核对。');
+      return;
+    }batchStatus(err.message,true);
+  }finally{finish();
+  }}
+$('batch-run').onclick=async()=>{const claims=batchLines();
+  if(!claims.length||claims.length>20||claims.some(c=>c.length>2000)){batchStatus('请输入 1 至 20 句，每句不超过 2000 字。',true);
+    return;
+  }batchInvalidate();
+  const e=batchEpoch,finish=startLoading($('batch-run'));
+  batchStatus('正在逐条检索，请稍候…');
+  try{const state=await api('/api/state');
+    if(e!==batchEpoch)return;
+    const result=await api('/api/batch-review',{claims,analyze:$('batch-analyze').checked,documents_revision:state.documents_revision,top_k:5});
+    if(e!==batchEpoch)return;
+    const live=await api('/api/state');
+    if(e!==batchEpoch)return;
+    if(result.documents_revision!==state.documents_revision||live.documents_revision!==result.documents_revision){batchInvalidate('资料已更新，旧结果已清除；请重新核对。');
+      return;
+    }batchRevision=result.documents_revision;
+    batchRows=result.rows;
+    batchRows.forEach((row,index)=>{const d=batchDraft(row,index);
+      d.saved=false;
+      d.candidateIds=d.candidateIds.filter(id=>row.candidates.some(c=>c.id===id&&c.quote_verified));
+    });
+    renderBatch();
+    $('batch-results').hidden=false;
+    batchStatus(`已完成 ${batchRows.length} 句检索，请逐条审阅并保存。`);
+  }catch(err){if(e!==batchEpoch)return;
+    if(err.status===409){batchInvalidate('资料在核对期间已更新，旧结果已清除；请重新核对。');
+      return;
+    }batchStatus(err.message,true);
+  }finally{finish();
+  }};
+
+function csvCell(value){let s=String(value??'');if(/^[\s\u0000-\u001f]*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
+  $('batch-export').onclick=async()=>{
+    const e=batchEpoch,finish=startLoading($('batch-export'));
+    try{
+      await checkBatchRevision(e);
+      const labels={pending:'待核对',supports:'支持',partial:'部分支持',insufficient:'资料不足',does_not_support:'不支持'};
+      const lines=[['原文','人工判定','来源','版本','出处链接','原文位置','原文摘录','修改后的表述','备注','审阅状态']];
+      batchRows.forEach((row,index)=>{
+        const d=batchDraft(row,index);
+        const selected=row.candidates.filter(c=>d.candidateIds.includes(c.id)&&c.quote_verified);
+        lines.push([
+        row.claim,labels[d.decision],selected.map(c=>c.title).join('\n'),
+        selected.map(c=>c.version).join('\n'),selected.map(c=>safeSource(c.source_url)||'').join('\n'),
+        selected.map(c=>`${pageLabel(c.page)}，段落 ${c.paragraph}，字符 ${c.start}–${c.end}`).join('\n'),
+        selected.map(c=>c.text).join('\n\n'),d.revised,d.note,d.saved?'已保存':'未保存'
+        ]);
+      });
+      const blob=new Blob(['\uFEFF'+lines.map(line=>line.map(csvCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});
+      const url=URL.createObjectURL(blob),link=el('a');
+      link.href=url;link.download='批量核对结果.csv';link.click();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      batchStatus('已导出 CSV；未保存的条目在审阅状态中标明。');
+    }catch(err){if(e===batchEpoch)batchStatus(err.message,true);}
+    finally{finish();}
+  };
+  batchCount();
