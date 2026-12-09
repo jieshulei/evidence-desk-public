@@ -88,6 +88,7 @@ python -B server.py
 
 - OpenAI 与支持结构化输出的通义模型使用 Chat Completions 的 `json_schema`。通义的基础地址按所在地域填写。 [OpenAI 文档](https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=chat) · [通义文档](https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions)
 - DeepSeek 官方地址填 `https://api.deepseek.com`。该地址使用 `json_object` 加提示中的 JSON Schema，由本应用严格校验回包。 [DeepSeek 文档](https://api-docs.deepseek.com/guides/json_mode/)
+- 项目作者已在本机使用 DeepSeek API 完成云端辅助核查，实测通过（2026-12-09 记录）。
 - 云端建议中的引文必须逐字出现在实际发送的候选摘录里，并经当前资料版本和位置校验。资料换版后旧建议作废。向量检索和查询改写继续使用本地 Ollama。
 - 自动测试使用模拟响应。不同供应方账户、模型和地区的真实连通性需用自己的授权配置确认。
 
