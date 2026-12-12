@@ -1,5 +1,6 @@
 """One PDF revision, three independent, in-memory batch reviewers. No labels here."""
 
+from urllib.error import HTTPError
 import base64, hashlib, json, re, subprocess, time
 from decimal import Decimal
 from pathlib import Path
@@ -106,6 +107,24 @@ def ask(system, content, schema, limit, images=()):
         f"<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n"
         f"{markers}{content}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
     )
+    try:
+        return request(prompt, images, schema, limit)
+    except HTTPError as exc:
+        if exc.code != 500:
+            raise
+        detail = exc.read().decode(errors="replace")[:250]
+        print("server error counted as invalid", detail, flush=True)
+        return None, dict(
+            stop="http500",
+            tokens=0,
+            output=0,
+            images=len(images),
+            raw="",
+            detail=detail,
+        )
+
+
+def request(prompt, images, schema, limit):
     result = kb.api(
         "generate",
         model=kb.MODEL,
@@ -147,7 +166,10 @@ def infer(source, images, title, queries):
         "type": "array",
         "minItems": len(queries),
         "maxItems": len(queries),
-        "items": {"type": "string"},
+        "items": {
+            "type": "string",
+            "pattern": r"^(U|[YN]-?[0-9]{1,8}([.][0-9]{1,6})?)$",
+        },
     }
     answers, call = ask(SYSTEM, content, schema, 320, images)
     if (
