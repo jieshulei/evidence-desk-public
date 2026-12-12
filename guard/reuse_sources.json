@@ -1,0 +1,34 @@
+{
+  "ORI": {
+    "url": "https://orionfans.com/productFiles/datasheet/OD8025-IP68.pdf",
+    "sha256": "9fbd90e347325a278b4188a5c66e574377c13558e000227b707395beb535efdb",
+    "model": "Orion Fans OD8025 IP68 Series"
+  },
+  "MW2": {
+    "model": "MEAN WELL LRS-100N2 series",
+    "url": "https://www.meanwell.com/Upload/PDF/LRS-100N2/LRS-100N2-spec.pdf",
+    "original_sha256": "0ac021e909dcc9879600f552c5a1db457afdbdae075208468c5361554908b142",
+    "offset": 1,
+    "sha256": "529a29ca406fe7d51d8562053fc40f35b14b75b3f17acd6130c0a5dbba27f374"
+  },
+  "FM": {
+    "model": "FEETECH FM90",
+    "url": "https://cdn-shop.adafruit.com/product-files/2941/FM90%20specs.pdf",
+    "original_sha256": "414870c4a57c6e9ee60fca49182e3591a29a34172459aa088f68ca6dcc946f4b",
+    "sha256": "414870c4a57c6e9ee60fca49182e3591a29a34172459aa088f68ca6dcc946f4b"
+  },
+  "OMR2": {
+    "model": "Omron S8VK-G",
+    "url": "https://assets.omron.com/m/05690e574db8ac1b/original/S8VK-G-Datasheet.pdf",
+    "original_sha256": "09a11addebb293b34e9a010755ef67747691f44b593976af793e2b321da79c3d",
+    "offset": 1,
+    "sha256": "76e6e3aa7460b28fe4156da5b2fae92111740e5b65a6ba8b592451672603a676"
+  },
+  "REC1": {
+    "model": "RECOM R-78E-1.0",
+    "url": "https://recom-power.com/pdf/Innoline/R-78E-1.0.pdf",
+    "sha256": "ad60aba6c9a93d2fdd08b704a18ae43a46f1b51d152b547e8dddac95771d0db5",
+    "original_sha256": "be80e68802d70d388186dd3621941352e4b530169908882647be59c641afd2dc",
+    "offset": 0
+  }
+}

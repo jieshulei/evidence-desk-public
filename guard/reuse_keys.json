@@ -1,0 +1,2612 @@
+{
+  "ORI": [
+    [
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "120",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "120",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "120",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "120",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "120",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 6,
+        "number": "30",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "120",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 4,
+        "number": "120",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "120",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "120",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 5,
+        "number": "0.10",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3800",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "40",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "30",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "3300",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "1.4",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "1.8",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "120",
+        "label": "conflict"
+      }
+    ]
+  ],
+  "MW2": [
+    [
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 6,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 3,
+        "number": "102",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "88",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 5,
+        "number": "88",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "8500",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "2.1",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "4.2",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "102",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "100.8",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "90.5",
+        "label": "conflict"
+      }
+    ]
+  ],
+  "OMR2": [
+    [
+      {
+        "field": 2,
+        "number": "24",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "240",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "240",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "240",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "24",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "240",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "240",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "24",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "240",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "24",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 4,
+        "number": "240",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "240",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "24",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "12",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "240",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 5,
+        "number": "12",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "5.4",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "2.5",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "1.44",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "0.65",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "24",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "240",
+        "label": "conflict"
+      }
+    ]
+  ],
+  "FM": [
+    [
+      {
+        "field": 2,
+        "number": "800",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "70",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "800",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "70",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 1,
+        "number": "130",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "70",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "800",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "70",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "800",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "70",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "800",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 6,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "800",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "70",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 3,
+        "number": "5",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "800",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 4,
+        "number": "70",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "800",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "70",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "800",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "70",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 5,
+        "number": "80",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "80",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "700",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "130",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "5",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "800",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "70",
+        "label": "conflict"
+      }
+    ]
+  ],
+  "REC1": [
+    [
+      {
+        "field": 2,
+        "number": "27",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "27",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "93",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 1,
+        "number": "8",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "27",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "93",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "27",
+        "label": "conflict"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 4,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "27",
+        "label": "match"
+      }
+    ],
+    [
+      {
+        "field": 6,
+        "number": "1",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 2,
+        "number": "27",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "93",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 3,
+        "number": "84",
+        "label": "conflict"
+      },
+      {
+        "field": 2,
+        "number": "27",
+        "label": "match"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 4,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "conflict"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "27",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "93",
+        "label": "conflict"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "conflict"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "conflict"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "match"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      }
+    ],
+    [
+      {
+        "field": 2,
+        "number": "27",
+        "label": "match"
+      },
+      {
+        "field": 5,
+        "number": "93",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "match"
+      },
+      {
+        "field": 4,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "match"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "conflict"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "conflict"
+      }
+    ],
+    [
+      {
+        "field": 5,
+        "number": "93",
+        "label": "match"
+      },
+      {
+        "field": 0,
+        "number": "3.3",
+        "label": "conflict"
+      },
+      {
+        "field": 7,
+        "number": "100",
+        "label": "match"
+      },
+      {
+        "field": 6,
+        "number": "1",
+        "label": "conflict"
+      },
+      {
+        "field": 9,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 8,
+        "number": "-",
+        "label": "unknown"
+      },
+      {
+        "field": 1,
+        "number": "8",
+        "label": "match"
+      },
+      {
+        "field": 3,
+        "number": "84",
+        "label": "match"
+      },
+      {
+        "field": 2,
+        "number": "27",
+        "label": "conflict"
+      },
+      {
+        "field": 4,
+        "number": "93",
+        "label": "conflict"
+      }
+    ]
+  ]
+}
