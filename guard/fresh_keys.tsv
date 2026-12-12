@@ -1,0 +1,16 @@
+match	1	730 g	Weight	6 TB
+conflict	3	710 g	Weight	4 TB
+match	3	7.43 W	operating	4 TB
+conflict	1	8.19 W	operating	6 TB
+match	1	4.92 W	active idle	6 TB
+conflict	3	4.14 W	active idle	4 TB
+unknown	0	-	-	-
+unknown	0	-	-	-
+match	3	2.67	Max. power consumption	GS1200-5
+conflict	3	4.48	Max. power consumption	GS1200-8
+match	3	16	Switching capacity	GS1200-8
+conflict	3	10	Switching capacity	GS1200-5
+match	3	388	Weight	Package&GS1200-5
+conflict	3	325	Weight	Item&GS1200-8
+unknown	0	-	-	-
+unknown	0	-	-	-

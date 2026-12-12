@@ -1,0 +1,13 @@
+{
+  "N4": {
+    "model": "Toshiba N300 6 TB and 4 TB",
+    "url": "https://www.toshiba-storage.com/wp/wp-content/uploads/2024/11/TOSHIBA-Datasheet-2026-N300-barrierfree-EN_180526.pdf",
+    "offset": 19,
+    "sha256": "630080532c640f9351413eaa6221840b325661f4abb095bd5efc9190fc35801b"
+  },
+  "Zcopy": {
+    "model": "Zyxel GS1200 Series",
+    "url": "https://static.us.zyxel.com/pdf/2024/switch/ds_GS1200-8.pdf",
+    "sha256": "64ffe7a257f642b6e98f96053363cf983a94819ae1db49b7f0ac42a6660ecaf6"
+  }
+}
