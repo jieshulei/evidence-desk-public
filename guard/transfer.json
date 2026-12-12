@@ -1,0 +1,17 @@
+{
+  "NV2": {
+    "model": "Kingston NV2",
+    "url": "https://www.kingston.com/datasheets/snv2s_en.pdf",
+    "sha256": "643bb83a32c4e921ca9a6e608312bbedde546dc153d2148ca41b7e47af9f6a31"
+  },
+  "AX55": {
+    "model": "TP-Link Archer AX55 V2",
+    "url": "https://static.tp-link.com/upload/product-overview/2023/202309/20230913/Archer%20AX55%28EU%26US%292.0_Datasheet.pdf",
+    "sha256": "925878e5d39b74eae023626dafe7b924b0246da4dc47ec11cf70792a518ff841"
+  },
+  "LIVE": {
+    "model": "JBL Live 770NC",
+    "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw96dd1dcf/pdfs/JBL%20LIVE%20770NC_Specsheet_EN.pdf",
+    "sha256": "8eccf69ca2464c942485aa38023f1ec59614fcd79f322d8e03a7af40d11bc7e1"
+  }
+}

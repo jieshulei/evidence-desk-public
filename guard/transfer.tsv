@@ -1,0 +1,25 @@
+source	claim	gold	page	anchor
+LIVE	蓝牙开启、降噪开启时音乐播放最长 50 小时	match	2	50 hrs
+LIVE	蓝牙开启、降噪开启时音乐播放最长 65 小时	conflict	2	50 hrs
+LIVE	重量 0.256 kg	match	2	256 g
+LIVE	阻抗 40 Ω	conflict	2	32 ohm
+LIVE	充电时间 120 分钟	conflict	2	3 hrs
+LIVE	驱动单元直径 40 mm	match	2	40 mm
+LIVE	麦克风防护等级 IP54	unknown	0	-
+LIVE	包装盒宽度 230 mm	unknown	0	-
+AX55	5 GHz 频段标称无线速率 2402 Mbps	match	7	2402 Mbps
+AX55	2.4 GHz 频段标称无线速率 2402 Mbps	conflict	7	574 Mbps
+AX55	配有 4 个千兆 LAN 口	match	7	Gigabit LAN Ports
+AX55	配有 4 个千兆 WAN 口	conflict	7	Gigabit WAN Port
+AX55	工作温度上限 40 ℃	match	8	40℃
+AX55	5 GHz 频段标称无线速率 574 Mbps	conflict	7	2402 Mbps
+AX55	内存容量 512 MB	unknown	0	-
+AX55	机身重量 900 g	unknown	0	-
+NV2	M.2 2280 版 250GB 顺序读取标称 3000 MB/s	match	2	3,000/1,300MB/s
+NV2	M.2 2280 版 1TB 顺序写入标称 3500 MB/s	conflict	2	3,500/2,100MB/s
+NV2	M.2 2280 版 500GB 耐久度 160 TBW	match	2	160TB
+NV2	M.2 2280 版 1TB 耐久度 640 TBW	conflict	2	320TB
+NV2	M.2 2280 版工作温度上限 85 ℃	conflict	2	70°C
+NV2	M.2 2280 版 500GB 顺序写入标称 2100 MB/s	match	2	3,500/2,100MB/s
+NV2	M.2 2280 版 1TB 随机写入 500000 IOPS	unknown	0	-
+NV2	M.2 2280 版 250GB 待机功耗 0.2 W	unknown	0	-
