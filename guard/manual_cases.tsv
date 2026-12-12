@@ -1,0 +1,33 @@
+model	claim	gold	page	anchor
+AT2020	不含配件重 345 g	match	1	345 g
+AT2020	使用 USB 5 V 供电	conflict	1	48V DC
+AT2020	输出阻抗为 300 Ω	conflict	1	100 ohms
+AT2020	在 1 kHz、1% THD 下最大输入声压级为 144 dB SPL	match	1	144 dB SPL
+AT2020	原厂保修 5 年	unknown	0	-
+AT2020	采用三针 XLRM 输出接口	match	1	3-pin XLRM
+AT2020	频响下限为 50 Hz	conflict	1	20-20,000 Hz
+AT2020	包装毛重 680 g	unknown	0	-
+SM58	输出阻抗为 300 Ω	match	5	300 Ω
+SM58	频响上限为 20 kHz	conflict	4	15,000 Hz
+SM58	支持 IP54 防护等级	unknown	0	-
+SM58	采用心形指向	match	5	Cardioid
+SM58	包括基础版在内的所有版本都标配开关	conflict	3	SM58SE only
+SM58	重量为 0.33 kg	match	5	0.33 kg
+SM58	包装长 28 cm	unknown	0	-
+SM58	输出接口是 USB Type-B	conflict	5	(XLR)
+D5	推荐负载阻抗是 600 Ω	conflict	2	2000 Ohms
+D5	净重 320 g	match	2	320 g
+D5	提供三年保修	unknown	0	-
+D5	电阻抗为 600 Ω	match	2	600 Ohms
+D5	采用全指向拾音	conflict	2	Supercardioid
+D5	频响下限为 70 Hz	match	2	70 to 20000 Hz
+D5	机身直径为 52 mm	conflict	2	51mm
+D5	最大输入声压级为 144 dB SPL	unknown	0	-
+AT2020USB+	支持 24 bit 位深	conflict	15	16 bit
+AT2020USB+	重约 386 g	match	15	386 g
+AT2020USB+	支持 96 kHz 采样率	conflict	15	44.1 kHz/48 kHz
+AT2020USB+	原厂保修 2 年	unknown	0	-
+AT2020USB+	通过 USB 5 V 供电	match	15	5 VDC
+AT2020USB+	采用三针 XLRM 输出接口	conflict	15	USB Type-B
+AT2020USB+	最大输入声压级为 144 dB SPL	unknown	0	-
+AT2020USB+	在 1 kHz、10% THD、32 Ω 时耳机输出功率为 130 mW	match	15	130 mW

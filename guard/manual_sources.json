@@ -1,0 +1,18 @@
+{
+  "AT2020": {
+    "url": "https://docs.audio-technica.com/eu/at2020_english.pdf",
+    "sha256": "527f0454027f1ba141c2a89cabb3c2c365465387bf09c45a96dc178195842e28"
+  },
+  "SM58": {
+    "url": "https://pubs.shure.com/view/guide/SM58/en-US.pdf",
+    "sha256": "5932523424328412b0b7c0adb28e9cc25d73b9d15c1a3d5db1e59e6a94360344"
+  },
+  "D5": {
+    "url": "https://www.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2d4f1200/pdfs/AKG_CutSheet_D5_S.pdf",
+    "sha256": "380a7cebc63fbb363c28fc57a9246e7c9bf8885b16e886559d25046816f69b95"
+  },
+  "AT2020USB+": {
+    "url": "https://docs.audio-technica.com/us/AT2020USBplus_UM_V1_EN_web_211117.pdf",
+    "sha256": "7667aea9038bcd479d5b100ca9fa4a1a5c140f818443613be16694f399e1761d"
+  }
+}
