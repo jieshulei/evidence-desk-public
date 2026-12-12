@@ -129,6 +129,27 @@ const library: Job[] = [
   depth,
   { ...example, name: "我的参数试验", items: [], assets: [], ignored: [] },
 ];
+function Poster({ src, zoom }: { src: string; zoom: number }) {
+  const [status, setStatus] = useState("loading");
+  return (
+    <>
+      <img
+        alt="待审核物料原图"
+        src={src}
+        style={{ height: "calc(var(--paper) * " + zoom + ")" }}
+        onLoad={() => setStatus("ready")}
+        onError={() => setStatus("error")}
+      />
+      {status !== "ready" && (
+        <span className="posterStatus" role="status">
+          {status === "loading"
+            ? "正在加载海报…"
+            : "海报加载失败，请刷新重试。仍可查看核查结果。"}
+        </span>
+      )}
+    </>
+  );
+}
 function App() {
   const [tab, pick] = useState(0);
   const savedTabs = useRef<Job[]>([...library]);
@@ -567,10 +588,10 @@ function App() {
             <div className="viewport">
               {job.assets.length ? (
                 <div className="paper">
-                  <img
-                    alt="待审核物料原图"
+                  <Poster
+                    key={job.assets[page]}
                     src={job.assets[page]}
-                    style={{ height: "calc(var(--paper) * " + zoom + ")" }}
+                    zoom={zoom}
                   />
                   {job.items.map((x, i) => {
                     if (x.page !== page || !x.box) return null;
@@ -866,13 +887,13 @@ function Studio() {
   if (!publicDemo) return <App />;
   return (
     <>
-      <div hidden={page==="#camera" || page==="#study"}>
+      <div hidden={page === "#camera" || page === "#study"}>
         <Catalog />
       </div>
-      <div hidden={page!=="#camera"}>
+      <div hidden={page !== "#camera"}>
         <App />
       </div>
-      {page==="#study" && <Study />}
+      {page === "#study" && <Study />}
     </>
   );
 }

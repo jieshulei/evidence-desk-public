@@ -1,50 +1,255 @@
-.catalog nav .studyLink{margin-left:auto}
-.catalog nav .studyLink+a{margin-left:0}
-.progress{color:#10604d;font-weight:600}
-#inspector{scroll-margin-top:10px}
-.lab .quiz,.lab .reveal,.lab .cost{padding:24px;border:1px solid #d6e3dc;border-radius:14px;background:#fff;min-width:0}
-.lab .quiz{background:linear-gradient(125deg,#102f30,#125746);color:white}
-.lab .quiz h2,.lab .quiz p{color:white}
-.lab .quiz h2,.lab .reveal h2{margin:12px 0 18px;font-size:19px;line-height:1.5}
-.lab .quiz small,.lab .quiz p{color:#c0dfd3;letter-spacing:.2px}
-.lab .quiz table{width:100%;border-collapse:collapse;table-layout:auto}
-.lab .quiz td,.lab .quiz th{background:none;color:#fff;border:0;border-bottom:1px solid #ffffff30;padding:10px 6px;text-align:left}
-.lab .quiz th{font-weight:400;color:#bbdcd3}
-.lab .quiz tr.source td{background:#d3f4df;color:#073a29;font-weight:700}
-.lab .vote,.lab .controls,.lab .controls>div,.lab .controls label,.lab .prediction{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.lab .vote{margin-top:18px}
-.lab .vote button{color:#123b31;flex:1}
-.lab .controls{justify-content:space-between}
-.lab .controls button[aria-pressed=true],.lab .vote button[aria-pressed=true]{background:#caedd8;border-color:#52937a;color:#054636}
-.lab input[type=range]{width:175px;padding:0;accent-color:#096651}
-.lab .prediction{justify-content:space-between;font-size:13px;border-top:1px solid #e3ece7;margin:12px 0;padding-top:10px}
-.lab .prediction span:first-child{min-width:100px}
-.lab .right{color:#046249}
-.lab .miss{color:#a34225}
-.lab .cost{margin-top:18px}
-.lab .bars{margin:18px 0}
-.lab .bars>div{display:grid;align-items:center;gap:12px;grid-template-columns:108px 1fr 92px 270px;margin:14px 0}
-.lab .bars>div>div{background:#eff4f1;border-radius:6px}
-.lab .bars i{background:#617695;display:block;height:11px;border-radius:6px}
-.lab .bars>div:nth-child(2) i{background:#b98446}
-.lab .bars>div:nth-child(3) i{background:#128060}
-.lab .bars small{color:#49625c;font-size:13px}
-.lab .intro a,.lab .topline a{color:#08654a}
-.lab .intro,.lab .topline{flex-wrap:wrap}
-.lab .home{display:flex!important;max-width:none}
-.lab .reveal{display:flex;flex-direction:column;justify-content:center}
-.lab .reveal p{font-size:15px}
-@media(max-width:840px){
-.catalog nav .studyLink{margin-left:0}
-.lab .bars>div{grid-template-columns:92px 1fr 72px;gap:4px;font-size:13px}
-.lab .bars small{grid-column:1/-1;font-size:12px}
-.lab .quiz,.lab .reveal,.lab .cost{padding:14px}
-.lab .quiz td,.lab .quiz th{padding:9px 3px}
-.lab .controls button,.lab .vote button{padding:8px;font-size:12px}
-.lab .controls label{font-size:12px}
-.lab .reveal p{font-size:13px}
-.catalog .progress{font-size:11px}
-.catalog .topline{flex-wrap:wrap;gap:4px}
-.lab .prediction{font-size:12px}
-.lab .prediction span:first-child{min-width:auto}
+.catalog nav .studyLink {
+  margin-left: auto;
 }
+.catalog nav .studyLink + a {
+  margin-left: 0;
+}
+.progress {
+  color: #10604d;
+  font-weight: 600;
+}
+#inspector {
+  scroll-margin-top: 10px;
+}
+.lab .quiz,
+.lab .reveal,
+.lab .cost {
+  padding: 24px;
+  border: 1px solid #d6e3dc;
+  border-radius: 14px;
+  background: #fff;
+  min-width: 0;
+}
+.lab .quiz {
+  background: linear-gradient(125deg, #102f30, #125746);
+  color: white;
+}
+.lab .quiz h2,
+.lab .quiz p {
+  color: white;
+}
+.lab .quiz h2,
+.lab .reveal h2 {
+  margin: 12px 0 18px;
+  font-size: 19px;
+  line-height: 1.5;
+}
+.lab .quiz small,
+.lab .quiz p {
+  color: #c0dfd3;
+  letter-spacing: 0.2px;
+}
+.lab .quiz table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+.lab .quiz td,
+.lab .quiz th {
+  background: none;
+  color: #fff;
+  border: 0;
+  border-bottom: 1px solid #ffffff30;
+  padding: 10px 6px;
+  text-align: left;
+}
+.lab .quiz th {
+  font-weight: 400;
+  color: #bbdcd3;
+}
+.lab .quiz tr.source td {
+  background: #d3f4df;
+  color: #073a29;
+  font-weight: 700;
+}
+.lab .vote,
+.lab .controls,
+.lab .controls > div,
+.lab .controls label,
+.lab .prediction {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.lab .vote {
+  margin-top: 18px;
+}
+.lab .vote button {
+  color: #123b31;
+  flex: 1;
+}
+.lab .controls {
+  justify-content: space-between;
+}
+.lab .controls button[aria-pressed="true"],
+.lab .vote button[aria-pressed="true"] {
+  background: #caedd8;
+  border-color: #52937a;
+  color: #054636;
+}
+.lab input[type="range"] {
+  width: 175px;
+  padding: 0;
+  accent-color: #096651;
+}
+.lab .prediction {
+  justify-content: space-between;
+  font-size: 13px;
+  border-top: 1px solid #e3ece7;
+  margin: 12px 0;
+  padding-top: 10px;
+}
+.lab .prediction span:first-child {
+  min-width: 100px;
+}
+.lab .right {
+  color: #046249;
+}
+.lab .miss {
+  color: #a34225;
+}
+.lab .cost {
+  margin-top: 18px;
+}
+.lab .bars {
+  margin: 18px 0;
+}
+.lab .bars > div {
+  display: grid;
+  align-items: center;
+  gap: 12px;
+  grid-template-columns: 108px 1fr 92px 270px;
+  margin: 14px 0;
+}
+.lab .bars > div > div {
+  background: #eff4f1;
+  border-radius: 6px;
+}
+.lab .bars i {
+  background: #617695;
+  display: block;
+  height: 11px;
+  border-radius: 6px;
+}
+.lab .bars > div:nth-child(2) i {
+  background: #b98446;
+}
+.lab .bars > div:nth-child(3) i {
+  background: #128060;
+}
+.lab .bars small {
+  color: #49625c;
+  font-size: 13px;
+}
+.lab .intro a,
+.lab .topline a {
+  color: #08654a;
+}
+.lab .intro,
+.lab .topline {
+  flex-wrap: wrap;
+}
+.lab .home {
+  display: flex !important;
+  max-width: none;
+}
+.lab .reveal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.lab .reveal p {
+  font-size: 15px;
+}
+@media (max-width: 840px) {
+  .catalog nav .studyLink {
+    margin-left: 0;
+  }
+  .lab .bars > div {
+    grid-template-columns: 92px 1fr 72px;
+    gap: 4px;
+    font-size: 13px;
+  }
+  .lab .bars small {
+    grid-column: 1/-1;
+    font-size: 12px;
+  }
+  .lab .quiz,
+  .lab .reveal,
+  .lab .cost {
+    padding: 14px;
+  }
+  .lab .quiz td,
+  .lab .quiz th {
+    padding: 9px 3px;
+  }
+  .lab .controls button,
+  .lab .vote button {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .lab .controls label {
+    font-size: 12px;
+  }
+  .lab .reveal p {
+    font-size: 13px;
+  }
+  .catalog .progress {
+    font-size: 11px;
+  }
+  .catalog .topline {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .lab .prediction {
+    font-size: 12px;
+  }
+  .lab .prediction span:first-child {
+    min-width: auto;
+  }
+}
+
+.lab .decision {
+  margin-top: 16px;
+}
+.lab .decision > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.lab .decision button:first-child {
+  background: #08654a;
+  color: white;
+  border: 0;
+}
+.lab .decision p,
+.lab .paired {
+  background: #eaf6ef;
+  color: #123d30;
+  padding: 12px;
+  border-radius: 9px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.lab .paired p {
+  margin: 4px 0 0;
+}
+.lab .vote {
+  scroll-margin-top: 12px;
+}
+.paper .posterStatus {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #edf3f1;
+  color: #164a43;
+  padding: 20px;
+}
+.paper:has(.posterStatus) .region {
+  visibility: hidden;
+}
+
+.lab .decision p { margin: 0 0 10px; }
+.lab .paired { margin: 12px 0; }

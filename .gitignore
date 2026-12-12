@@ -16,4 +16,5 @@ node_modules/
 /data/raw/
 studio/dist/
 studio/pages/
+studio/demo-build/
 .pytest_cache/

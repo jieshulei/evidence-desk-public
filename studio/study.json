@@ -59,6 +59,26 @@
           "value": "120"
         }
       ]
+    },
+    {
+      "claim": "LRS-100N2-24 包装盒高度为 92 mm。",
+      "gold": "unknown",
+      "number": "-",
+      "link": "https://www.meanwell.com/Upload/PDF/LRS-100N2/LRS-100N2-spec.pdf#page=2",
+      "results": [
+        {
+          "label": "unknown",
+          "value": ""
+        },
+        {
+          "label": "conflict",
+          "value": "4.2"
+        },
+        {
+          "label": "match",
+          "value": "92"
+        }
+      ]
     }
   ],
   "stats": [
@@ -715,6 +735,254 @@
           "seconds": 29.661
         }
       ]
+    ]
+  ],
+  "pairs": [
+    [
+      {
+        "total": 50,
+        "direct": 35,
+        "desk": 39,
+        "gain": 4,
+        "loss": 0,
+        "neither": 11
+      },
+      {
+        "total": 90,
+        "direct": 63,
+        "desk": 70,
+        "gain": 8,
+        "loss": 1,
+        "neither": 19
+      },
+      {
+        "total": 120,
+        "direct": 85,
+        "desk": 91,
+        "gain": 8,
+        "loss": 2,
+        "neither": 27
+      },
+      {
+        "total": 140,
+        "direct": 99,
+        "desk": 105,
+        "gain": 8,
+        "loss": 2,
+        "neither": 33
+      },
+      {
+        "total": 169,
+        "direct": 118,
+        "desk": 121,
+        "gain": 8,
+        "loss": 5,
+        "neither": 43
+      },
+      {
+        "total": 189,
+        "direct": 135,
+        "desk": 138,
+        "gain": 8,
+        "loss": 5,
+        "neither": 46
+      },
+      {
+        "total": 219,
+        "direct": 159,
+        "desk": 164,
+        "gain": 11,
+        "loss": 6,
+        "neither": 49
+      },
+      {
+        "total": 239,
+        "direct": 175,
+        "desk": 181,
+        "gain": 12,
+        "loss": 6,
+        "neither": 52
+      },
+      {
+        "total": 268,
+        "direct": 201,
+        "desk": 207,
+        "gain": 12,
+        "loss": 6,
+        "neither": 55
+      },
+      {
+        "total": 288,
+        "direct": 219,
+        "desk": 225,
+        "gain": 12,
+        "loss": 6,
+        "neither": 57
+      }
+    ],
+    [
+      {
+        "total": 30,
+        "direct": 21,
+        "desk": 21,
+        "gain": 0,
+        "loss": 0,
+        "neither": 9
+      },
+      {
+        "total": 54,
+        "direct": 38,
+        "desk": 37,
+        "gain": 0,
+        "loss": 1,
+        "neither": 16
+      },
+      {
+        "total": 72,
+        "direct": 48,
+        "desk": 47,
+        "gain": 0,
+        "loss": 1,
+        "neither": 24
+      },
+      {
+        "total": 84,
+        "direct": 55,
+        "desk": 54,
+        "gain": 0,
+        "loss": 1,
+        "neither": 29
+      },
+      {
+        "total": 101,
+        "direct": 62,
+        "desk": 61,
+        "gain": 0,
+        "loss": 1,
+        "neither": 39
+      },
+      {
+        "total": 113,
+        "direct": 72,
+        "desk": 71,
+        "gain": 0,
+        "loss": 1,
+        "neither": 41
+      },
+      {
+        "total": 131,
+        "direct": 87,
+        "desk": 86,
+        "gain": 0,
+        "loss": 1,
+        "neither": 44
+      },
+      {
+        "total": 143,
+        "direct": 97,
+        "desk": 96,
+        "gain": 0,
+        "loss": 1,
+        "neither": 46
+      },
+      {
+        "total": 160,
+        "direct": 111,
+        "desk": 110,
+        "gain": 0,
+        "loss": 1,
+        "neither": 49
+      },
+      {
+        "total": 172,
+        "direct": 122,
+        "desk": 121,
+        "gain": 0,
+        "loss": 1,
+        "neither": 50
+      }
+    ],
+    [
+      {
+        "total": 20,
+        "direct": 14,
+        "desk": 18,
+        "gain": 4,
+        "loss": 0,
+        "neither": 2
+      },
+      {
+        "total": 36,
+        "direct": 25,
+        "desk": 33,
+        "gain": 8,
+        "loss": 0,
+        "neither": 3
+      },
+      {
+        "total": 48,
+        "direct": 37,
+        "desk": 44,
+        "gain": 8,
+        "loss": 1,
+        "neither": 3
+      },
+      {
+        "total": 56,
+        "direct": 44,
+        "desk": 51,
+        "gain": 8,
+        "loss": 1,
+        "neither": 4
+      },
+      {
+        "total": 68,
+        "direct": 56,
+        "desk": 60,
+        "gain": 8,
+        "loss": 4,
+        "neither": 4
+      },
+      {
+        "total": 76,
+        "direct": 63,
+        "desk": 67,
+        "gain": 8,
+        "loss": 4,
+        "neither": 5
+      },
+      {
+        "total": 88,
+        "direct": 72,
+        "desk": 78,
+        "gain": 11,
+        "loss": 5,
+        "neither": 5
+      },
+      {
+        "total": 96,
+        "direct": 78,
+        "desk": 85,
+        "gain": 12,
+        "loss": 5,
+        "neither": 6
+      },
+      {
+        "total": 108,
+        "direct": 90,
+        "desk": 97,
+        "gain": 12,
+        "loss": 5,
+        "neither": 6
+      },
+      {
+        "total": 116,
+        "direct": 97,
+        "desk": 104,
+        "gain": 12,
+        "loss": 5,
+        "neither": 7
+      }
     ]
   ]
 }

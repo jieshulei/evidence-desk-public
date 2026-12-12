@@ -2,7 +2,7 @@
 
 **风扇型号只差一个 H，转速就差了 500 转。** 文案把双 H 型号的 3800 转/分钟写给了单 H 型号。视觉模型在原页里找到了 3800，放行了错误文案。SpecGuard 先按型号定位，再比较数值，给出了 3300。换到另一张电源表，三种方案却都读错了列。
 
-[**先试判这两题 →**](https://jieshulei.github.io/evidence-desk-public/#study)　[改一条耳机文案并导出](https://jieshulei.github.io/evidence-desk-public/)　[查海报原图和手册依据](https://jieshulei.github.io/evidence-desk-public/#camera)　[本机实录](docs/specguard.mp4)
+[**试判、修正文案或标记缺证 →**](https://jieshulei.github.io/evidence-desk-public/#study)　[改一条耳机文案并导出](https://jieshulei.github.io/evidence-desk-public/)　[查海报原图和手册依据](https://jieshulei.github.io/evidence-desk-public/#camera)　[本机实录](docs/specguard.mp4)
 
 我负责把课程 RAG 项目收窄到发布前审核，设计复核流程、选择检索方案并确定验收方向。Codex 协助实现、构造测试集和运行对照。**最重要的决定是停止扩展通用 PDF 解析器**，把自动比较限定在能确认型号、字段和条件的资料上。
 
@@ -12,7 +12,7 @@
 | pdfplumber + BM25 + 同一模型 | 261 | 203 | 104.83 秒 |
 | SpecGuard 复用选行，失败时回退原页 | 408 | 54 | 97.41 秒 |
 
-系统多判对 11 次，累计多用约 11 秒。两份调试过的模板合计省时 16.2%，三份新品牌的 172 条不同文案都没能直接比较。误放指 300 次冲突或缺证中被判为一致的次数。500 次审核去重后共 288 条，人工耗时未测。 [逐批数据与复跑方法](docs/reuse.md) · [架构与设计取舍](docs/portfolio.md) · [本地启动](#local)
+系统多判对 11 次，累计多用约 11 秒。按资料与文案去重后，12 条只有系统判对，6 条只有直读判对。两份调试过的模板合计省时 16.2%，三份新品牌的 172 条不同文案都没能直接比较。误放指 300 次冲突或缺证中被判为一致的次数。500 次审核去重后共 288 条，人工耗时未测。 [逐批数据与复跑方法](docs/reuse.md) · [架构与设计取舍](docs/portfolio.md) · [本地启动](#local)
 
 [![风扇型号对照，作答后可查看三种方法的原始判断并切换批次](docs/images/trial.png)](https://jieshulei.github.io/evidence-desk-public/#study)
 
