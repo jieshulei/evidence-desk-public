@@ -1,0 +1,25 @@
+source	claim	gold	page	anchor
+T670	蓝牙开启、降噪开启时音乐播放最长 44 小时	match	2	44 hrs
+T670	蓝牙开启、降噪开启时音乐播放最长 70 小时	conflict	2	44 hrs
+T670	重量 0.174 kg	match	2	174 g
+T670	驱动单元直径 40 mm	conflict	2	32 mm
+T670	充满电约需两小时	match	2	2 hrs
+T670	降噪关闭时通话最长 30 小时	conflict	2	39 hrs
+T670	包装重量 280 g	unknown	0	-
+T670	防尘防水等级 IP55	unknown	0	-
+AX23	5 GHz 频段标称无线速率 1201 Mbps	match	6	1201 Mbps
+AX23	2.4 GHz 频段标称无线速率 1201 Mbps	conflict	6	574 Mbps
+AX23	配有 4 个千兆 LAN 口	match	6	Gigabit LAN Ports
+AX23	配有 2 个千兆 WAN 口	conflict	6	Gigabit WAN Port
+AX23	工作温度上限 40 ℃	match	7	40℃
+AX23	这款路由器的 5 GHz 频段标称最高速率只有 574 Mbps	conflict	6	1201 Mbps
+AX23	整机重量 480 g	unknown	0	-
+AX23	内存容量 128 MB	unknown	0	-
+KC3000	M.2 2280 版 512GB 顺序写入标称 3900 MB/s	match	2	7,000/3,900MB/s
+KC3000	M.2 2280 版 1024GB 顺序写入标称 7000 MB/s	conflict	2	7,000/6,000MB/s
+KC3000	M.2 2280 版 1024GB 耐久度 800 TBW	match	3	800TBW
+KC3000	M.2 2280 版 2048GB 重量 7 g	conflict	3	9.7g
+KC3000	512GB 版本标称顺序读取速度可达每秒 7000 MB	match	2	7,000/3,900MB/s
+KC3000	M.2 2280 版工作温度上限 85 ℃	conflict	3	70°C
+KC3000	1024GB 版包装毛重 30 g	unknown	0	-
+KC3000	带散热器版本高度 12 mm	unknown	0	-

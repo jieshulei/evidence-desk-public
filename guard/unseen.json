@@ -1,0 +1,17 @@
+{
+  "KC3000": {
+    "model": "Kingston KC3000",
+    "url": "https://www.kingston.com/datasheets/KC3000_en.pdf?_=v1",
+    "sha256": "d8ed565d3622745b37987f25891c2e22078b466d8c0f1e56fc590e3ad3269aad"
+  },
+  "AX23": {
+    "model": "TP-Link Archer AX23 EU V2",
+    "url": "https://static.tp-link.com/upload/product-overview/2025/202502/20250212/Archer%20AX23%28EU%292.0_Datasheet.pdf",
+    "sha256": "caef5cf1236659f49a4a96b2990842872f23dfe5cdad4ab24b3a8bb9f268b5c8"
+  },
+  "T670": {
+    "model": "JBL Tune 670NC",
+    "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd16d51f9/pdfs/JBL%20Tune%20670NC_Specsheet_EN.pdf",
+    "sha256": "430fddb1adcfe4b0c095c80429d0161b5c9501d753ae8609b2ed91e38147392f"
+  }
+}
