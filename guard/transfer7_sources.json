@@ -1,0 +1,46 @@
+{
+  "PI": {
+    "model": "Raspberry Pi 5",
+    "url": "https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5/documents/RP-008348-DS-10-raspberry-pi-5-product-brief.pdf",
+    "original_sha256": "f1ca525452e6fa4e9592a6705e41fb811bf12709d0605fd7cc2099c1b25534f3",
+    "sha256": "f1ca525452e6fa4e9592a6705e41fb811bf12709d0605fd7cc2099c1b25534f3"
+  },
+  "MW2": {
+    "model": "MEAN WELL LRS-100N2 series",
+    "url": "https://www.meanwell.com/Upload/PDF/LRS-100N2/LRS-100N2-spec.pdf",
+    "original_sha256": "0ac021e909dcc9879600f552c5a1db457afdbdae075208468c5361554908b142",
+    "offset": 1,
+    "sha256": "529a29ca406fe7d51d8562053fc40f35b14b75b3f17acd6130c0a5dbba27f374"
+  },
+  "FAN": {
+    "model": "Noctua NF-A12x25 5V",
+    "url": "https://cdn.noctua.at/media/noctua_nf_a12x25_5v_infosheet_en_web.pdf",
+    "original_sha256": "1e2dc84816620e48799813c902db63f3f4ecdabd33244a0963c81b31e73364ed",
+    "sha256": "1e2dc84816620e48799813c902db63f3f4ecdabd33244a0963c81b31e73364ed"
+  },
+  "AXIS": {
+    "model": "AXIS Camera Station S1048 Recorder",
+    "url": "https://www.axis.com/dam/public/66/ad/8b/axis-camera-station-s1048-recorder-en-US-205239.pdf",
+    "original_sha256": "3685b3f077c00fbf627c3b59af37c4c7739b3703585ae030b745fd3f7c51f987",
+    "sha256": "3685b3f077c00fbf627c3b59af37c4c7739b3703585ae030b745fd3f7c51f987"
+  },
+  "CAN3": {
+    "model": "Canon Color imageCLASS MF733Cdw / MF731Cdw",
+    "url": "https://files.bbystatic.com/7PaDce0m7aNzSYwYlqgbkA%3D%3D/7169f7e9-4a1a-4d17-9aa0-3c9589c523a9.pdf",
+    "original_sha256": "d1e30492c3011e379087abe4f4d9cb42f71b221fccc95bcce8865998611b0db5",
+    "offset": 2,
+    "sha256": "0509c2595f74807066a6709df8fb116972ce8761fa2aa1c19236596d805ec040"
+  },
+  "E91": {
+    "model": "Energizer E91 AA",
+    "url": "https://energizer.com/apac/australia/wp-content/uploads/sites/3/2024/05/e91_max_na_AA.pdf",
+    "original_sha256": "086b0964d5ea518c3cd4fe8b32150996703577de555c3bf09fe5b58be17b8d68",
+    "sha256": "086b0964d5ea518c3cd4fe8b32150996703577de555c3bf09fe5b58be17b8d68"
+  },
+  "SOL": {
+    "model": "Victron BlueSolar Monocrystalline",
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-BlueSolar-Monocrystalline-Panels-EN.pdf",
+    "original_sha256": "ad32cb7fe0ec45ceb325b3b61ba71e60b9d9a53c6a7808404a632cb0d727e191",
+    "sha256": "ad32cb7fe0ec45ceb325b3b61ba71e60b9d9a53c6a7808404a632cb0d727e191"
+  }
+}
