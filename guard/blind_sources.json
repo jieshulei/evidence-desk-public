@@ -1,0 +1,22 @@
+{
+  "C920": {
+    "model": "Logitech C920-C",
+    "url": "https://www.logitech.com/assets/52363/logitech-webcam-c920c-datasheetweb.pdf",
+    "sha256": "be60bb43679c4eead65a1b1dbd7faefee94ac8a912e1afb4da47fbebb3990c3a"
+  },
+  "OT": {
+    "model": "Seagate One Touch SSD DS2020.1",
+    "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/datasheets/pdfs/one-touch-ssd-ot-DS2020-1-1908-WW-en_US.pdf",
+    "sha256": "0fb32ec7e33cb0bbccb7b9a8d727b7e0c7652e706ad97825e1fcf83fee2e4452"
+  },
+  "GS105": {
+    "model": "NETGEAR GS105 (2003)",
+    "url": "https://www.downloads.netgear.com/files/GDC/GS105/GS105_datasheet_04Sept03.pdf?cid=gwmng",
+    "sha256": "9d84ac422f2530fe05cdd81a2cb49df4c6ebaee3ea135f8637513a2154637c16"
+  },
+  "PH": {
+    "model": "Philips SHL3060BL/00",
+    "url": "https://www.documents.philips.com/assets/20231205/bda29baf7dc2446991b4b0cf00dc2dd0.pdf",
+    "sha256": "452451d59009ca7d0a70565b58f224b6ea2b46c42176d46b50331042648401fa"
+  }
+}
