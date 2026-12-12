@@ -19,6 +19,38 @@ class Fact:
     evidence: str
 
 
+def storage_lines(lines):
+    """Reassemble wrapped headers and split parallel capacity/value cells."""
+    pending = ""
+    for line in lines:
+        if pending:
+            line = pending + " " + line
+            pending = ""
+        if re.fullmatch(
+            r"Form factor|Operating temperature|Weight|Sequential read/write\d*|Endurance \(total bytes written\)\d*(?:\s+\S+)?",
+            line,
+            re.I,
+        ):
+            pending = line
+            continue
+        header = re.match(
+            r"^(Sequential read/write|Endurance \(total bytes written\)|Weight)\d*",
+            line,
+        )
+        cells = list(
+            re.finditer(
+                r"(?<![\d.])\d+(?:GB|TB)(?:\s*[-–]\s*\d+(?:GB|TB))?\s+–\s+(?:[\d,]+/[\d,]+MB/s|\d+TB|[\d.]+g)\b",
+                line,
+            )
+        )
+        if cells and (header or cells[0].start() == 0):
+            for i, cell in enumerate(cells):
+                value = re.sub(r"(?<=[GT]B)-(?=\d)", " – ", cell[0])
+                yield (header[0] + " " if header and i == 0 else "") + value
+        else:
+            yield line
+
+
 def facts(doc):
     pages = {}
     for r in doc["rows"]:
@@ -49,9 +81,11 @@ def facts(doc):
                 ):
                     continue
                 yield fact(key, "", m[1], unit, m[0])
-        for m in re.finditer(r"(\d+)×\s*10/100/1000 Mbps (WAN|LAN) Port", text):
+        for m in re.finditer(
+            r"(\d+)\s*×\s*(?:10/100/1000 Mbps|Gigabit) (WAN|LAN) Port", text
+        ):
             yield fact(m[2] + "口", "", m[1], "个", m[0])
-        for m in re.finditer(r"(\d+)\s*Mbps on ([\d.]+)\s*GHz", text):
+        for m in re.finditer(r"(\d+)\s*Mbps (?:on |\()([\d.]+)\s*GHz", text):
             yield fact("标称无线速率", m[2] + "GHz", m[1], "Mbps", m[0])
         for m in re.finditer(
             r"Dimensions \(W x D x H\):[^()]{0,60}\((\d+) × (\d+) × (\d+) mm\)", text
@@ -60,7 +94,7 @@ def facts(doc):
                 yield fact(key, "", val, "mm", m[0])
         # Multi-column copy interleaves a short left-column fragment between lines.
         for m in re.finditer(
-            r"(Music playtime|Talk time) with (?:BT (on|off) and )?ANC (?:(?!ANC|hrs|playtime|Talk time).){0,90}?\b(on|off):\s*(?:(?!ANC|hrs|playtime|Talk time).){0,105}?Up to ([\d.]+) (?:hrs?|hours?)\b",
+            r"(Music playtime|Talk time) with (?:BT (on|off) and (?:(?!ANC|hrs|playtime|Talk time).){0,100}?)?ANC (?:(?!ANC|hrs|playtime|Talk time).){0,90}?\b(on|off):\s*(?:(?!ANC|hrs|playtime|Talk time).){0,105}?Up to ([\d.]+) (?:hrs?|hours?)\b",
             text,
             re.I,
         ):
@@ -78,7 +112,7 @@ def facts(doc):
                 m[0],
             )
         section = ""
-        for line in lines:
+        for line in storage_lines(lines):
             if m := re.search(r"Form factor (M\.2 \d{4})", line, re.I):
                 form = m[1]
                 section = ""
@@ -165,6 +199,8 @@ def review(index, claim):
     matches = [f for f in index if f.field == field and f.condition == cond]
     if not matches:
         return dict(label="unknown", reason="无同字段同条件证据")
+    if not all(re.fullmatch(r"\d+(?:\.\d+)?", f.value) for f in matches):
+        return dict(label="unknown", reason="原文数值格式异常")
     values = {normalize(f.value, f.unit) for f in matches}
     if len(values) != 1:
         return dict(label="unknown", reason="同一条件存在不同值")
