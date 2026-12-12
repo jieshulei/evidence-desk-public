@@ -1,0 +1,22 @@
+{
+  "WD": {
+    "model": "WD Red Plus",
+    "url": "https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/data-sheet-western-digital-wd-red-plus-hdd.pdf",
+    "sha256": "58fc4e4899ef088a8b4896b0ca44b10e473556249d0f6fc17bd1b0c63039bc8c"
+  },
+  "EP": {
+    "model": "Epson PowerLite Pro Z10000UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57164.pdf",
+    "sha256": "2119b36af284da83f86daa44dacbbf0a07d469b1371e49b5a916f9513dfb4645"
+  },
+  "FC108": {
+    "model": "Bose Professional Forum FC108",
+    "url": "https://assets.boseprofessional.com/m/720059a089551d7b/original/tds_Forum_FC108_ltr_EN.pdf",
+    "sha256": "7369f814574bbba36646d9c7d7806517549815f8549c324f14fd3d2de0fa836c"
+  },
+  "UI8": {
+    "model": "Ubiquiti UniFi Switch 8 series",
+    "url": "https://dl.ui.com/datasheets/unifi/UniFi_Switch_8_DS.pdf",
+    "sha256": "0b62105024338900d2905c19b38e881ef9eefc06e13541c1eb680119ebcb7d6d"
+  }
+}

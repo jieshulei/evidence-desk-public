@@ -1,0 +1,32 @@
+match	2	512MB	Cache	WD120EFGX
+conflict	2	256MB	Cache	WD120EFBX
+match	2	185MB/s	Internal transfer rate	WD80EFZZ
+conflict	2	215MB/s	Internal transfer rate	WD80EFPX
+match	2	128MB	Cache	WD40EFZZ
+conflict	2	256MB	Cache	WD40EFPX
+unknown	0	-	-	-
+unknown	0	-	-	-
+match	2	821 W	Power Consumption	ECO Mode
+conflict	2	1120 W	Power Consumption	Normal Mode
+match	2	0.26 W	standby	Communication off
+conflict	2	2.7 W	standby	Communication on
+match	2	40 dB	Fan Noise	Normal Mode
+conflict	2	35 dB	Fan Noise	ECO Mode
+unknown	0	-	-	-
+unknown	0	-	-	-
+match	2	115 dB	Continuous	Passive
+conflict	2	116 dB	Continuous	Bi-amp
+match	2	122 dB	Peak	Bi-amp
+conflict	2	121 dB	Peak	Passive
+match	2	12.7 kg	Net Weight	Single
+conflict	2	14.7 kg	Shipping Weight	-
+unknown	0	-	-	-
+unknown	0	-	-	-
+match	6	0.5A	Power Supply	US-8
+conflict	7	1.25A	Power Supply	US-8-60W
+match	7	15.4W	Max. PoE Wattage per Port	US-8-60W
+conflict	6	16 Gbps	Switching Capacity	US-8
+match	6	8 Gbps	Total Non-Blocking Throughput	US-8
+conflict	7	8 Gbps	Total Non-Blocking Throughput	US-8-60W
+unknown	0	-	-	-
+unknown	0	-	-	-
