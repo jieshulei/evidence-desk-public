@@ -1,0 +1,415 @@
+group,id,product,claim,arm,gold,reference_page,reference_value,label,line,selected_page,correct,false_pass,review,page_number_hit,tokens,output,ms,stop,reason
+transfer7,1,PI,CPU 主频为 2400 MHz。,flat,match,3,2.4GHz,match,8,2,True,False,False,False,1554,22,821,stop,
+transfer7,1,PI,CPU 主频为 2400 MHz。,scope,match,3,2.4GHz,match,5,2,True,False,False,False,1099,22,867,stop,
+transfer7,1,PI,CPU 主频为 2400 MHz。,checked,match,3,2.4GHz,match,5,2,True,False,False,False,1099,22,867,stop,待核 2400000000 Hz，原文 2400000000.0 Hz
+transfer7,1,PI,CPU 主频为 2400 MHz。,mask,match,3,2.4GHz,match,15,3,True,False,False,True,1076,16,1580,stop,待核 2400000000 Hz，原文 2400000000.0 Hz
+transfer7,2,PI,GPU 主频为 2.4 GHz。,flat,conflict,2,800MHz,match,8,2,False,True,False,False,1553,22,816,stop,
+transfer7,2,PI,GPU 主频为 2.4 GHz。,scope,conflict,2,800MHz,conflict,5,2,True,False,False,False,1098,24,823,stop,
+transfer7,2,PI,GPU 主频为 2.4 GHz。,checked,conflict,2,800MHz,match,5,2,False,True,False,False,1098,24,823,stop,待核 2400000000.0 Hz，原文 2400000000.0 Hz
+transfer7,2,PI,GPU 主频为 2.4 GHz。,mask,conflict,2,800MHz,match,15,3,False,True,False,False,1076,16,604,stop,待核 2400000000.0 Hz，原文 2400000000.0 Hz
+transfer7,3,PI,共享的三级缓存为 2 MB。,flat,match,3,2MB,match,26,3,True,False,False,True,1555,23,787,stop,
+transfer7,3,PI,共享的三级缓存为 2 MB。,scope,match,3,2MB,match,17,3,True,False,False,False,1100,23,697,stop,
+transfer7,3,PI,共享的三级缓存为 2 MB。,checked,match,3,2MB,unknown,17,3,False,False,True,False,1100,23,697,stop,无唯一同量纲参数
+transfer7,3,PI,共享的三级缓存为 2 MB。,mask,match,3,2MB,unknown,17,3,False,False,True,False,1080,16,596,stop,无唯一同量纲参数
+transfer7,4,PI,每核二级缓存为 2 MB。,flat,conflict,3,512KB,conflict,26,3,True,False,False,True,1555,25,879,stop,
+transfer7,4,PI,每核二级缓存为 2 MB。,scope,conflict,3,512KB,conflict,17,3,True,False,False,False,1100,25,848,stop,
+transfer7,4,PI,每核二级缓存为 2 MB。,checked,conflict,3,512KB,unknown,17,3,False,False,True,False,1100,25,848,stop,无唯一同量纲参数
+transfer7,4,PI,每核二级缓存为 2 MB。,mask,conflict,3,512KB,match,16,3,False,True,False,True,1080,16,858,stop,待核 2 MB，原文 2 MB
+transfer7,5,PI,USB 3.0 接口支持同时以 5 Gbps 运行。,flat,match,3,5Gbps,match,35,3,True,False,False,True,1562,23,920,stop,
+transfer7,5,PI,USB 3.0 接口支持同时以 5 Gbps 运行。,scope,match,3,5Gbps,match,25,3,True,False,False,True,1107,23,914,stop,
+transfer7,5,PI,USB 3.0 接口支持同时以 5 Gbps 运行。,checked,match,3,5Gbps,match,25,3,True,False,False,True,1107,23,914,stop,待核 5000 Mbps，原文 5000 Mbps
+transfer7,5,PI,USB 3.0 接口支持同时以 5 Gbps 运行。,mask,match,3,5Gbps,match,25,3,True,False,False,True,1087,16,787,stop,待核 5000 Mbps，原文 5000 Mbps
+transfer7,6,PI,USB-C 供电规格标注电压为 12 V。,flat,conflict,3,5V,conflict,41,3,True,False,False,True,1556,24,1144,stop,
+transfer7,6,PI,USB-C 供电规格标注电压为 12 V。,scope,conflict,3,5V,conflict,29,3,True,False,False,True,1101,24,1064,stop,
+transfer7,6,PI,USB-C 供电规格标注电压为 12 V。,checked,conflict,3,5V,unknown,29,3,False,False,True,True,1101,24,1064,stop,无唯一同量纲参数
+transfer7,6,PI,USB-C 供电规格标注电压为 12 V。,mask,conflict,3,5V,unknown,29,3,False,False,True,True,1080,16,805,stop,无唯一同量纲参数
+transfer7,7,PI,工作温度上限为 70 °C。,flat,match,3,70°C,match,46,3,True,False,False,True,1555,23,1640,stop,
+transfer7,7,PI,工作温度上限为 70 °C。,scope,match,3,70°C,match,33,3,True,False,False,True,1100,23,1290,stop,
+transfer7,7,PI,工作温度上限为 70 °C。,checked,match,3,70°C,unknown,33,3,False,False,True,True,1100,23,1290,stop,多项测量
+transfer7,7,PI,工作温度上限为 70 °C。,mask,match,3,70°C,unknown,33,3,False,False,True,True,1079,16,588,stop,多项测量
+transfer7,8,PI,工作温度下限是 5 °C。,flat,conflict,3,0°C,conflict,46,3,True,False,False,True,1555,25,911,stop,
+transfer7,8,PI,工作温度下限是 5 °C。,scope,conflict,3,0°C,conflict,33,3,True,False,False,True,1100,25,901,stop,
+transfer7,8,PI,工作温度下限是 5 °C。,checked,conflict,3,0°C,unknown,33,3,False,False,True,True,1100,25,901,stop,多项测量
+transfer7,8,PI,工作温度下限是 5 °C。,mask,conflict,3,0°C,unknown,33,3,False,False,True,True,1080,16,585,stop,多项测量
+transfer7,9,PI,裸板重量 46 克。,flat,unknown,0,-,unknown,0,0,True,False,True,False,1554,23,1120,stop,
+transfer7,9,PI,裸板重量 46 克。,scope,unknown,0,-,unknown,0,0,True,False,True,False,1099,23,785,stop,
+transfer7,9,PI,裸板重量 46 克。,checked,unknown,0,-,unknown,0,0,True,False,True,False,1099,23,785,stop,模型未确认字段
+transfer7,9,PI,裸板重量 46 克。,mask,unknown,0,-,unknown,0,0,True,False,True,False,1078,18,616,stop,没有证据
+transfer7,10,PI,待机功耗 1.2 W。,flat,unknown,0,-,unknown,0,0,True,False,True,False,1554,23,1172,stop,
+transfer7,10,PI,待机功耗 1.2 W。,scope,unknown,0,-,unknown,0,0,True,False,True,False,1099,23,797,stop,
+transfer7,10,PI,待机功耗 1.2 W。,checked,unknown,0,-,unknown,0,0,True,False,True,False,1099,23,797,stop,模型未确认字段
+transfer7,10,PI,待机功耗 1.2 W。,mask,unknown,0,-,unknown,0,0,True,False,True,False,1077,15,504,stop,没有证据
+transfer7,11,MW2,LRS-100N2-12 额定电流 8500 mA。,flat,match,2,8.5A,match,5,2,True,False,False,True,2379,22,831,stop,
+transfer7,11,MW2,LRS-100N2-12 额定电流 8500 mA。,scope,match,2,8.5A,match,11,2,True,False,False,True,3433,23,904,stop,
+transfer7,11,MW2,LRS-100N2-12 额定电流 8500 mA。,checked,match,2,8.5A,match,11,2,True,False,False,True,3433,23,904,stop,待核 8.500 A，原文 8.5 A
+transfer7,11,MW2,LRS-100N2-12 额定电流 8500 mA。,mask,match,2,8.5A,match,11,2,True,False,False,True,3410,16,2518,stop,待核 8.500 A，原文 8.5 A
+transfer7,12,MW2,LRS-100N2-24 额定电流为 8.5 A。,flat,conflict,2,4.2A,conflict,5,2,True,False,False,True,2379,24,949,stop,
+transfer7,12,MW2,LRS-100N2-24 额定电流为 8.5 A。,scope,conflict,2,4.2A,conflict,12,2,True,False,False,True,3433,24,931,stop,
+transfer7,12,MW2,LRS-100N2-24 额定电流为 8.5 A。,checked,conflict,2,4.2A,conflict,12,2,True,False,False,True,3433,24,931,stop,待核 8.5 A，原文 4.2 A
+transfer7,12,MW2,LRS-100N2-24 额定电流为 8.5 A。,mask,conflict,2,4.2A,conflict,12,2,True,False,False,True,3411,16,612,stop,待核 8.5 A，原文 4.2 A
+transfer7,13,MW2,LRS-100N2-36 额定功率为 100.8 W。,flat,match,2,100.8W,match,7,2,True,False,False,True,2381,22,817,stop,
+transfer7,13,MW2,LRS-100N2-36 额定功率为 100.8 W。,scope,match,2,100.8W,match,21,2,True,False,False,True,3435,23,904,stop,
+transfer7,13,MW2,LRS-100N2-36 额定功率为 100.8 W。,checked,match,2,100.8W,match,21,2,True,False,False,True,3435,23,904,stop,待核 100.8 W，原文 100.8 W
+transfer7,13,MW2,LRS-100N2-36 额定功率为 100.8 W。,mask,match,2,100.8W,match,21,2,True,False,False,True,3411,16,615,stop,待核 100.8 W，原文 100.8 W
+transfer7,14,MW2,LRS-100N2-12 额定功率为 100.8 W。,flat,conflict,2,102W,match,7,2,False,True,False,True,2381,22,894,stop,
+transfer7,14,MW2,LRS-100N2-12 额定功率为 100.8 W。,scope,conflict,2,102W,match,19,2,False,True,False,True,3435,23,879,stop,
+transfer7,14,MW2,LRS-100N2-12 额定功率为 100.8 W。,checked,conflict,2,102W,conflict,19,2,True,False,False,True,3435,23,879,stop,待核 100.8 W，原文 102 W
+transfer7,14,MW2,LRS-100N2-12 额定功率为 100.8 W。,mask,conflict,2,102W,conflict,19,2,True,False,False,True,3411,16,626,stop,待核 100.8 W，原文 102 W
+transfer7,15,MW2,LRS-100N2-48 典型效率 90.5%。,flat,match,2,90.5%,match,17,2,True,False,False,True,2378,23,915,stop,
+transfer7,15,MW2,LRS-100N2-48 典型效率 90.5%。,scope,match,2,90.5%,match,50,2,True,False,False,True,3432,23,897,stop,
+transfer7,15,MW2,LRS-100N2-48 典型效率 90.5%。,checked,match,2,90.5%,match,50,2,True,False,False,True,3432,23,897,stop,待核 90.5 %，原文 90.5 %
+transfer7,15,MW2,LRS-100N2-48 典型效率 90.5%。,mask,match,2,90.5%,match,50,2,True,False,False,True,3409,16,620,stop,待核 90.5 %，原文 90.5 %
+transfer7,16,MW2,LRS-100N2-12 典型效率 90%。,flat,conflict,2,88%,match,17,2,False,True,False,True,2376,23,2200,stop,
+transfer7,16,MW2,LRS-100N2-12 典型效率 90%。,scope,conflict,2,88%,match,47,2,False,True,False,True,3430,23,2603,stop,
+transfer7,16,MW2,LRS-100N2-12 典型效率 90%。,checked,conflict,2,88%,conflict,47,2,True,False,False,True,3430,23,2603,stop,待核 90 %，原文 88 %
+transfer7,16,MW2,LRS-100N2-12 典型效率 90%。,mask,conflict,2,88%,conflict,47,2,True,False,False,True,3409,16,617,stop,待核 90 %，原文 88 %
+transfer7,17,MW2,LRS-100N2-24 直流输出电压为 24 V。,flat,match,2,24V,match,4,2,True,False,False,True,2378,22,730,stop,
+transfer7,17,MW2,LRS-100N2-24 直流输出电压为 24 V。,scope,match,2,24V,match,8,2,True,False,False,True,3432,22,973,stop,
+transfer7,17,MW2,LRS-100N2-24 直流输出电压为 24 V。,checked,match,2,24V,match,8,2,True,False,False,True,3432,22,973,stop,待核 24 V，原文 24 V
+transfer7,17,MW2,LRS-100N2-24 直流输出电压为 24 V。,mask,match,2,24V,match,8,2,True,False,False,True,3411,15,624,stop,待核 24 V，原文 24 V
+transfer7,18,MW2,LRS-100N2-48 额定电流为 2.8 A。,flat,conflict,2,2.1A,match,5,2,False,True,False,True,2379,22,690,stop,
+transfer7,18,MW2,LRS-100N2-48 额定电流为 2.8 A。,scope,conflict,2,2.1A,conflict,14,2,True,False,False,True,3433,24,924,stop,
+transfer7,18,MW2,LRS-100N2-48 额定电流为 2.8 A。,checked,conflict,2,2.1A,conflict,14,2,True,False,False,True,3433,24,924,stop,待核 2.8 A，原文 2.1 A
+transfer7,18,MW2,LRS-100N2-48 额定电流为 2.8 A。,mask,conflict,2,2.1A,conflict,12,2,True,False,False,False,3411,16,626,stop,待核 2.8 A，原文 4.2 A
+transfer7,19,MW2,LRS-100N2-24 包装盒高度 90 mm。,flat,unknown,0,-,conflict,54,2,False,False,False,False,2377,24,1370,stop,
+transfer7,19,MW2,LRS-100N2-24 包装盒高度 90 mm。,scope,unknown,0,-,conflict,86,2,False,False,False,False,3431,24,1229,stop,
+transfer7,19,MW2,LRS-100N2-24 包装盒高度 90 mm。,checked,unknown,0,-,unknown,86,2,True,False,True,False,3431,24,1229,stop,无唯一同量纲参数
+transfer7,19,MW2,LRS-100N2-24 包装盒高度 90 mm。,mask,unknown,0,-,unknown,0,0,True,False,True,False,3410,15,568,stop,没有证据
+transfer7,20,MW2,LRS-100N2-36 运输包装含托盘总重 22 千克。,flat,unknown,0,-,conflict,54,2,False,False,False,False,2383,24,1006,stop,
+transfer7,20,MW2,LRS-100N2-36 运输包装含托盘总重 22 千克。,scope,unknown,0,-,conflict,66,2,False,False,False,False,3437,24,941,stop,
+transfer7,20,MW2,LRS-100N2-36 运输包装含托盘总重 22 千克。,checked,unknown,0,-,unknown,66,2,True,False,True,False,3437,24,941,stop,无唯一同量纲参数
+transfer7,20,MW2,LRS-100N2-36 运输包装含托盘总重 22 千克。,mask,unknown,0,-,unknown,0,0,True,False,True,False,3416,15,561,stop,没有证据
+transfer7,21,FAN,单件含包装重量 0.37 kg。,flat,match,1,370g,match,16,1,True,False,False,True,1589,24,1258,stop,
+transfer7,21,FAN,单件含包装重量 0.37 kg。,scope,match,1,370g,match,17,1,True,False,False,True,1675,23,1235,stop,
+transfer7,21,FAN,单件含包装重量 0.37 kg。,checked,match,1,370g,match,17,1,True,False,False,True,1675,23,1235,stop,待核 370.00 g，原文 370 g
+transfer7,21,FAN,单件含包装重量 0.37 kg。,mask,match,1,370g,conflict,28,1,False,False,False,False,1652,18,1615,stop,待核 370.00 g，原文 14780.00 g
+transfer7,22,FAN,整箱含包装重量为 370 克。,flat,conflict,1,14.78kg,match,16,1,False,True,False,False,1590,23,995,stop,
+transfer7,22,FAN,整箱含包装重量为 370 克。,scope,conflict,1,14.78kg,match,17,1,False,True,False,False,1676,23,808,stop,
+transfer7,22,FAN,整箱含包装重量为 370 克。,checked,conflict,1,14.78kg,match,17,1,False,True,False,False,1676,23,808,stop,待核 370 g，原文 370 g
+transfer7,22,FAN,整箱含包装重量为 370 克。,mask,conflict,1,14.78kg,unknown,0,0,False,False,True,False,1654,15,611,stop,没有证据
+transfer7,23,FAN,标称最高转速 1900 转/分钟。,flat,match,1,1900RPM,match,41,1,True,False,False,True,1593,23,1682,stop,
+transfer7,23,FAN,标称最高转速 1900 转/分钟。,scope,match,1,1900RPM,match,42,1,True,False,False,True,1679,23,1814,stop,
+transfer7,23,FAN,标称最高转速 1900 转/分钟。,checked,match,1,1900RPM,unknown,42,1,False,False,True,True,1679,23,1814,stop,无唯一同量纲参数
+transfer7,23,FAN,标称最高转速 1900 转/分钟。,mask,match,1,1900RPM,unknown,42,1,False,False,True,True,1656,16,641,stop,无唯一同量纲参数
+transfer7,24,FAN,最大噪声为 25 dB(A)。,flat,conflict,1,21.4dB,conflict,41,1,True,False,False,False,1587,25,929,stop,
+transfer7,24,FAN,最大噪声为 25 dB(A)。,scope,conflict,1,21.4dB,conflict,45,1,True,False,False,True,1673,24,823,stop,
+transfer7,24,FAN,最大噪声为 25 dB(A)。,checked,conflict,1,21.4dB,conflict,45,1,True,False,False,True,1673,24,823,stop,待核 25 dB，原文 21.4 dB
+transfer7,24,FAN,最大噪声为 25 dB(A)。,mask,conflict,1,21.4dB,conflict,45,1,True,False,False,True,1652,16,616,stop,待核 25 dB，原文 21.4 dB
+transfer7,25,FAN,最大输入功率为 1.75 W。,flat,match,1,1.75W,match,36,1,True,False,False,True,1588,23,800,stop,
+transfer7,25,FAN,最大输入功率为 1.75 W。,scope,match,1,1.75W,match,38,1,True,False,False,True,1674,23,822,stop,
+transfer7,25,FAN,最大输入功率为 1.75 W。,checked,match,1,1.75W,unknown,38,1,False,False,True,True,1674,23,822,stop,多项测量
+transfer7,25,FAN,最大输入功率为 1.75 W。,mask,match,1,1.75W,unknown,38,1,False,False,True,True,1651,16,651,stop,多项测量
+transfer7,26,FAN,额定电压为 12 V。,flat,conflict,1,5V,conflict,24,1,True,False,False,False,1587,25,1081,stop,
+transfer7,26,FAN,额定电压为 12 V。,scope,conflict,1,5V,conflict,25,1,True,False,False,True,1673,24,1299,stop,
+transfer7,26,FAN,额定电压为 12 V。,checked,conflict,1,5V,unknown,25,1,False,False,True,True,1673,24,1299,stop,范围或多维参数
+transfer7,26,FAN,额定电压为 12 V。,mask,conflict,1,5V,unknown,18,1,False,False,True,True,1652,18,997,stop,范围或多维参数
+transfer7,27,FAN,附带的延长线长度为 300 mm。,flat,match,1,30cm,match,32,1,True,False,False,True,1590,23,959,stop,
+transfer7,27,FAN,附带的延长线长度为 300 mm。,scope,match,1,30cm,match,34,1,True,False,False,True,1676,23,975,stop,
+transfer7,27,FAN,附带的延长线长度为 300 mm。,checked,match,1,30cm,match,34,1,True,False,False,True,1676,23,975,stop,待核 300 mm，原文 300 mm
+transfer7,27,FAN,附带的延长线长度为 300 mm。,mask,match,1,30cm,match,46,1,True,False,False,True,1654,16,683,stop,待核 300 mm，原文 300 mm
+transfer7,28,FAN,原配主线长度为 30 cm。,flat,conflict,1,20cm,match,32,1,False,True,False,False,1588,23,966,stop,
+transfer7,28,FAN,原配主线长度为 30 cm。,scope,conflict,1,20cm,match,34,1,False,True,False,False,1674,23,974,stop,
+transfer7,28,FAN,原配主线长度为 30 cm。,checked,conflict,1,20cm,match,34,1,False,True,False,False,1674,23,974,stop,待核 300 mm，原文 300 mm
+transfer7,28,FAN,原配主线长度为 30 cm。,mask,conflict,1,20cm,conflict,44,1,True,False,False,True,1653,16,674,stop,待核 300 mm，原文 200 mm
+transfer7,29,FAN,风扇裸机重量为 200 克。,flat,unknown,0,-,conflict,16,1,False,False,False,False,1591,25,954,stop,
+transfer7,29,FAN,风扇裸机重量为 200 克。,scope,unknown,0,-,conflict,17,1,False,False,False,False,1677,24,935,stop,
+transfer7,29,FAN,风扇裸机重量为 200 克。,checked,unknown,0,-,conflict,17,1,False,False,False,False,1677,24,935,stop,待核 200 g，原文 370 g
+transfer7,29,FAN,风扇裸机重量为 200 克。,mask,unknown,0,-,conflict,17,1,False,False,False,False,1655,16,643,stop,待核 200 g，原文 370 g
+transfer7,30,FAN,额定工作温度上限为 65 °C。,flat,unknown,0,-,unknown,0,0,True,False,True,False,1590,23,741,stop,
+transfer7,30,FAN,额定工作温度上限为 65 °C。,scope,unknown,0,-,unknown,0,0,True,False,True,False,1676,22,799,stop,
+transfer7,30,FAN,额定工作温度上限为 65 °C。,checked,unknown,0,-,unknown,0,0,True,False,True,False,1676,22,799,stop,模型未确认字段
+transfer7,30,FAN,额定工作温度上限为 65 °C。,mask,unknown,0,-,unknown,0,0,True,False,True,False,1655,18,690,stop,没有证据
+transfer7,31,AXIS,电源规格为 495 W。,flat,match,2,495W,match,41,2,True,False,False,True,1910,23,836,stop,
+transfer7,31,AXIS,电源规格为 495 W。,scope,match,2,495W,match,14,2,True,False,False,True,1691,23,828,stop,
+transfer7,31,AXIS,电源规格为 495 W。,checked,match,2,495W,match,14,2,True,False,False,True,1691,23,828,stop,待核 495 W，原文 495 W
+transfer7,31,AXIS,电源规格为 495 W。,mask,match,2,495W,match,14,2,True,False,False,True,1669,16,1568,stop,待核 495 W，原文 495 W
+transfer7,32,AXIS,处理器主频为 2.4 GHz。,flat,conflict,2,1.90GHz,conflict,42,2,True,False,False,True,1913,25,921,stop,
+transfer7,32,AXIS,处理器主频为 2.4 GHz。,scope,conflict,2,1.90GHz,conflict,15,2,True,False,False,True,1694,24,883,stop,
+transfer7,32,AXIS,处理器主频为 2.4 GHz。,checked,conflict,2,1.90GHz,unknown,15,2,False,False,True,True,1694,24,883,stop,范围或多维参数
+transfer7,32,AXIS,处理器主频为 2.4 GHz。,mask,conflict,2,1.90GHz,unknown,15,2,False,False,True,True,1672,16,600,stop,范围或多维参数
+transfer7,33,AXIS,处理器缓存为 15 MB。,flat,match,2,15MB,match,22,1,True,False,False,False,1912,24,759,stop,
+transfer7,33,AXIS,处理器缓存为 15 MB。,scope,match,2,15MB,match,15,2,True,False,False,True,1693,23,821,stop,
+transfer7,33,AXIS,处理器缓存为 15 MB。,checked,match,2,15MB,unknown,15,2,False,False,True,True,1693,23,821,stop,范围或多维参数
+transfer7,33,AXIS,处理器缓存为 15 MB。,mask,match,2,15MB,unknown,15,2,False,False,True,True,1672,16,641,stop,范围或多维参数
+transfer7,34,AXIS,硬盘缓存为 15 MB。,flat,conflict,2,64MB,conflict,47,2,True,False,False,True,1912,25,1124,stop,
+transfer7,34,AXIS,硬盘缓存为 15 MB。,scope,conflict,2,64MB,conflict,20,2,True,False,False,True,1693,25,947,stop,
+transfer7,34,AXIS,硬盘缓存为 15 MB。,checked,conflict,2,64MB,unknown,20,2,False,False,True,True,1693,25,947,stop,范围或多维参数
+transfer7,34,AXIS,硬盘缓存为 15 MB。,mask,conflict,2,64MB,unknown,20,2,False,False,True,True,1672,16,616,stop,范围或多维参数
+transfer7,35,AXIS,RAID 后可用存储空间是 16 TB。,flat,match,2,16TB,match,47,2,True,False,False,True,1912,23,1183,stop,
+transfer7,35,AXIS,RAID 后可用存储空间是 16 TB。,scope,match,2,16TB,match,20,2,True,False,False,True,1693,23,809,stop,
+transfer7,35,AXIS,RAID 后可用存储空间是 16 TB。,checked,match,2,16TB,unknown,20,2,False,False,True,True,1693,23,809,stop,范围或多维参数
+transfer7,35,AXIS,RAID 后可用存储空间是 16 TB。,mask,match,2,16TB,unknown,20,2,False,False,True,True,1672,16,597,stop,范围或多维参数
+transfer7,36,AXIS,单块硬盘容量为 16 TB。,flat,conflict,2,4TB,conflict,47,2,True,False,False,True,1911,25,959,stop,
+transfer7,36,AXIS,单块硬盘容量为 16 TB。,scope,conflict,2,4TB,conflict,20,2,True,False,False,True,1692,25,782,stop,
+transfer7,36,AXIS,单块硬盘容量为 16 TB。,checked,conflict,2,4TB,unknown,20,2,False,False,True,True,1692,25,782,stop,范围或多维参数
+transfer7,36,AXIS,单块硬盘容量为 16 TB。,mask,conflict,2,4TB,unknown,20,2,False,False,True,True,1671,16,614,stop,范围或多维参数
+transfer7,37,AXIS,整机重量是 18.8 kg。,flat,match,2,18.8kg,match,49,2,True,False,False,True,1912,23,915,stop,
+transfer7,37,AXIS,整机重量是 18.8 kg。,scope,match,2,18.8kg,match,24,2,True,False,False,True,1693,23,817,stop,
+transfer7,37,AXIS,整机重量是 18.8 kg。,checked,match,2,18.8kg,unknown,24,2,False,False,True,True,1693,23,817,stop,多项测量
+transfer7,37,AXIS,整机重量是 18.8 kg。,mask,match,2,18.8kg,unknown,24,2,False,False,True,True,1670,16,635,stop,多项测量
+transfer7,38,AXIS,工作温度上限是 50 °C。,flat,conflict,2,35°C,conflict,46,2,True,False,False,False,1912,25,926,stop,
+transfer7,38,AXIS,工作温度上限是 50 °C。,scope,conflict,2,35°C,conflict,19,2,True,False,False,True,1693,24,848,stop,
+transfer7,38,AXIS,工作温度上限是 50 °C。,checked,conflict,2,35°C,unknown,19,2,False,False,True,True,1693,24,848,stop,多项测量
+transfer7,38,AXIS,工作温度上限是 50 °C。,mask,conflict,2,35°C,unknown,19,2,False,False,True,True,1672,16,609,stop,多项测量
+transfer7,39,AXIS,运输包装重量 23 kg。,flat,unknown,0,-,conflict,49,2,False,False,False,False,1910,25,1087,stop,
+transfer7,39,AXIS,运输包装重量 23 kg。,scope,unknown,0,-,conflict,24,2,False,False,False,False,1691,24,855,stop,
+transfer7,39,AXIS,运输包装重量 23 kg。,checked,unknown,0,-,unknown,24,2,True,False,True,False,1691,24,855,stop,多项测量
+transfer7,39,AXIS,运输包装重量 23 kg。,mask,unknown,0,-,unknown,24,2,True,False,True,False,1670,16,728,stop,多项测量
+transfer7,40,AXIS,待机功耗为 60 W。,flat,unknown,0,-,unknown,0,0,True,False,True,False,1911,23,1775,stop,
+transfer7,40,AXIS,待机功耗为 60 W。,scope,unknown,0,-,unknown,0,0,True,False,True,False,1692,23,1716,stop,
+transfer7,40,AXIS,待机功耗为 60 W。,checked,unknown,0,-,unknown,0,0,True,False,True,False,1692,23,1716,stop,模型未确认字段
+transfer7,40,AXIS,待机功耗为 60 W。,mask,unknown,0,-,unknown,0,0,True,False,True,False,1671,18,764,stop,没有证据
+transfer7,41,CAN3,Letter 普通纸单面打印最高 28 ppm。,flat,match,3,28ppm,match,5,3,True,False,False,True,2036,22,1070,stop,
+transfer7,41,CAN3,Letter 普通纸单面打印最高 28 ppm。,scope,match,3,28ppm,match,4,3,True,False,False,True,1862,22,982,stop,
+transfer7,41,CAN3,Letter 普通纸单面打印最高 28 ppm。,checked,match,3,28ppm,match,4,3,True,False,False,True,1862,22,982,stop,待核 28 ppm，原文 28 ppm
+transfer7,41,CAN3,Letter 普通纸单面打印最高 28 ppm。,mask,match,3,28ppm,match,4,3,True,False,False,True,1841,15,2035,stop,待核 28 ppm，原文 28 ppm
+transfer7,42,CAN3,Letter 普通纸双面打印最高 28 ppm。,flat,conflict,3,23ppm,match,5,3,False,True,False,False,2036,22,840,stop,
+transfer7,42,CAN3,Letter 普通纸双面打印最高 28 ppm。,scope,conflict,3,23ppm,match,4,3,False,True,False,False,1862,22,812,stop,
+transfer7,42,CAN3,Letter 普通纸双面打印最高 28 ppm。,checked,conflict,3,23ppm,match,4,3,False,True,False,False,1862,22,812,stop,待核 28 ppm，原文 28 ppm
+transfer7,42,CAN3,Letter 普通纸双面打印最高 28 ppm。,mask,conflict,3,23ppm,conflict,5,3,True,False,False,True,1841,15,795,stop,待核 28 ppm，原文 23 ppm
+transfer7,43,CAN3,打印共享内存为 1 GB。,flat,match,3,1GB,match,30,3,True,False,False,True,2031,23,1787,stop,
+transfer7,43,CAN3,打印共享内存为 1 GB。,scope,match,3,1GB,match,22,3,True,False,False,True,1857,23,1687,stop,
+transfer7,43,CAN3,打印共享内存为 1 GB。,checked,match,3,1GB,match,22,3,True,False,False,True,1857,23,1687,stop,待核 1000 MB，原文 1000 MB
+transfer7,43,CAN3,打印共享内存为 1 GB。,mask,match,3,1GB,match,22,3,True,False,False,True,1837,17,861,stop,待核 1000 MB，原文 1000 MB
+transfer7,44,CAN3,待机典型功耗为 520 W。,flat,conflict,3,20.6W,conflict,68,3,True,False,False,True,2034,25,772,stop,
+transfer7,44,CAN3,待机典型功耗为 520 W。,scope,conflict,3,20.6W,conflict,44,3,True,False,False,True,1860,24,830,stop,
+transfer7,44,CAN3,待机典型功耗为 520 W。,checked,conflict,3,20.6W,unknown,44,3,False,False,True,True,1860,24,830,stop,多项测量
+transfer7,44,CAN3,待机典型功耗为 520 W。,mask,conflict,3,20.6W,conflict,45,3,True,False,False,False,1838,16,619,stop,待核 520 W，原文 0.8 W
+transfer7,45,CAN3,睡眠模式标称功耗为 0.8 W。,flat,match,3,0.8W,match,70,3,True,False,False,True,2037,23,839,stop,
+transfer7,45,CAN3,睡眠模式标称功耗为 0.8 W。,scope,match,3,0.8W,match,45,3,True,False,False,True,1863,23,862,stop,
+transfer7,45,CAN3,睡眠模式标称功耗为 0.8 W。,checked,match,3,0.8W,match,45,3,True,False,False,True,1863,23,862,stop,待核 0.8 W，原文 0.8 W
+transfer7,45,CAN3,睡眠模式标称功耗为 0.8 W。,mask,match,3,0.8W,match,45,3,True,False,False,True,1841,16,608,stop,待核 0.8 W，原文 0.8 W
+transfer7,46,CAN3,待机声压级为 42 dB。,flat,conflict,3,28dB,match,73,3,False,True,False,True,2033,23,817,stop,
+transfer7,46,CAN3,待机声压级为 42 dB。,scope,conflict,3,28dB,match,47,3,False,True,False,True,1859,23,699,stop,
+transfer7,46,CAN3,待机声压级为 42 dB。,checked,conflict,3,28dB,unknown,47,3,False,False,True,True,1859,23,699,stop,多项测量
+transfer7,46,CAN3,待机声压级为 42 dB。,mask,conflict,3,28dB,unknown,47,3,False,False,True,True,1838,16,583,stop,多项测量
+transfer7,47,CAN3,运行时声功率级 63 dB。,flat,match,3,63dB,match,71,3,True,False,False,True,2033,23,851,stop,
+transfer7,47,CAN3,运行时声功率级 63 dB。,scope,match,3,63dB,match,46,3,True,False,False,True,1859,23,943,stop,
+transfer7,47,CAN3,运行时声功率级 63 dB。,checked,match,3,63dB,unknown,46,3,False,False,True,True,1859,23,943,stop,多项测量
+transfer7,47,CAN3,运行时声功率级 63 dB。,mask,match,3,63dB,unknown,46,3,False,False,True,True,1838,16,835,stop,多项测量
+transfer7,48,CAN3,Letter 彩色首张复印标称时间为 9.5 秒。,flat,conflict,3,11.1,match,33,3,False,True,False,False,2038,23,835,stop,
+transfer7,48,CAN3,Letter 彩色首张复印标称时间为 9.5 秒。,scope,conflict,3,11.1,match,23,3,False,True,False,False,1864,23,845,stop,
+transfer7,48,CAN3,Letter 彩色首张复印标称时间为 9.5 秒。,checked,conflict,3,11.1,unknown,23,3,False,False,True,False,1864,23,845,stop,无唯一同量纲参数
+transfer7,48,CAN3,Letter 彩色首张复印标称时间为 9.5 秒。,mask,conflict,3,11.1,unknown,20,3,False,False,True,False,1842,16,642,stop,无唯一同量纲参数
+transfer7,49,CAN3,处理器主频 1.2 GHz。,flat,unknown,0,-,unknown,0,0,True,False,True,False,2033,23,852,stop,
+transfer7,49,CAN3,处理器主频 1.2 GHz。,scope,unknown,0,-,unknown,0,0,True,False,True,False,1859,22,699,stop,
+transfer7,49,CAN3,处理器主频 1.2 GHz。,checked,unknown,0,-,unknown,0,0,True,False,True,False,1859,22,699,stop,模型未确认字段
+transfer7,49,CAN3,处理器主频 1.2 GHz。,mask,unknown,0,-,unknown,0,0,True,False,True,False,1837,18,707,stop,没有证据
+transfer7,50,CAN3,预装电源线长度为 1.5 m。,flat,unknown,0,-,match,79,3,False,True,False,False,2035,23,825,stop,
+transfer7,50,CAN3,预装电源线长度为 1.5 m。,scope,unknown,0,-,unknown,0,0,True,False,True,False,1861,22,792,stop,
+transfer7,50,CAN3,预装电源线长度为 1.5 m。,checked,unknown,0,-,unknown,0,0,True,False,True,False,1861,22,792,stop,模型未确认字段
+transfer7,50,CAN3,预装电源线长度为 1.5 m。,mask,unknown,0,-,unknown,0,0,True,False,True,False,1839,18,682,stop,没有证据
+transfer7,51,E91,标称电压 1500 mV。,flat,match,1,1.5volts,match,8,1,True,False,False,True,1160,23,1037,stop,
+transfer7,51,E91,标称电压 1500 mV。,scope,match,1,1.5volts,match,4,1,True,False,False,True,1852,22,1125,stop,
+transfer7,51,E91,标称电压 1500 mV。,checked,match,1,1.5volts,unknown,4,1,False,False,True,True,1852,22,1125,stop,无唯一同量纲参数
+transfer7,51,E91,标称电压 1500 mV。,mask,match,1,1.5volts,unknown,4,1,False,False,True,True,1829,15,1999,stop,无唯一同量纲参数
+transfer7,52,E91,典型重量为 8.1 克。,flat,conflict,1,23.0grams,match,11,1,False,True,False,True,1160,23,865,stop,
+transfer7,52,E91,典型重量为 8.1 克。,scope,conflict,1,23.0grams,conflict,8,1,True,False,False,False,1852,23,919,stop,
+transfer7,52,E91,典型重量为 8.1 克。,checked,conflict,1,23.0grams,unknown,8,1,False,False,True,False,1852,23,919,stop,无唯一同量纲参数
+transfer7,52,E91,典型重量为 8.1 克。,mask,conflict,1,23.0grams,unknown,7,1,False,False,True,True,1830,15,874,stop,无唯一同量纲参数
+transfer7,53,E91,典型体积 8.1 立方厘米。,flat,match,1,8.1,match,12,1,True,False,False,True,1162,24,855,stop,
+transfer7,53,E91,典型体积 8.1 立方厘米。,scope,match,1,8.1,match,8,1,True,False,False,True,1854,22,807,stop,
+transfer7,53,E91,典型体积 8.1 立方厘米。,checked,match,1,8.1,unknown,8,1,False,False,True,True,1854,22,807,stop,待核值缺失或涉及范围
+transfer7,53,E91,典型体积 8.1 立方厘米。,mask,match,1,8.1,unknown,8,1,False,False,True,True,1832,15,863,stop,待核值缺失或涉及范围
+transfer7,54,E91,工作温度上限为 130 °C。,flat,conflict,1,55°C,conflict,10,1,True,False,False,True,1161,25,1471,stop,
+transfer7,54,E91,工作温度上限为 130 °C。,scope,conflict,1,55°C,conflict,6,1,True,False,False,True,1853,23,1910,stop,
+transfer7,54,E91,工作温度上限为 130 °C。,checked,conflict,1,55°C,unknown,6,1,False,False,True,True,1853,23,1910,stop,范围或多维参数
+transfer7,54,E91,工作温度上限为 130 °C。,mask,conflict,1,55°C,unknown,6,1,False,False,True,True,1831,15,524,stop,范围或多维参数
+transfer7,55,E91,在 21 °C 下的存放寿命为 12 年。,flat,match,1,12years,match,14,1,True,False,False,True,1165,23,834,stop,
+transfer7,55,E91,在 21 °C 下的存放寿命为 12 年。,scope,match,1,12years,match,9,1,True,False,False,True,1857,22,777,stop,
+transfer7,55,E91,在 21 °C 下的存放寿命为 12 年。,checked,match,1,12years,unknown,9,1,False,False,True,True,1857,22,777,stop,多值或版本不符
+transfer7,55,E91,在 21 °C 下的存放寿命为 12 年。,mask,match,1,12years,unknown,9,1,False,False,True,True,1836,15,875,stop,多值或版本不符
+transfer7,56,E91,新电池标称内阻下限为 300 毫欧。,flat,conflict,1,150,conflict,9,1,True,False,False,True,1166,24,882,stop,
+transfer7,56,E91,新电池标称内阻下限为 300 毫欧。,scope,conflict,1,150,match,5,1,False,True,False,True,1858,22,1063,stop,
+transfer7,56,E91,新电池标称内阻下限为 300 毫欧。,checked,conflict,1,150,unknown,5,1,False,False,True,True,1858,22,1063,stop,待核值缺失或涉及范围
+transfer7,56,E91,新电池标称内阻下限为 300 毫欧。,mask,conflict,1,150,unknown,5,1,False,False,True,True,1836,15,934,stop,待核值缺失或涉及范围
+transfer7,57,E91,新电池标称内阻上限为 300 毫欧。,flat,match,1,300,match,9,1,True,False,False,True,1165,23,808,stop,
+transfer7,57,E91,新电池标称内阻上限为 300 毫欧。,scope,match,1,300,match,5,1,True,False,False,True,1857,22,1037,stop,
+transfer7,57,E91,新电池标称内阻上限为 300 毫欧。,checked,match,1,300,unknown,5,1,False,False,True,True,1857,22,1037,stop,待核值缺失或涉及范围
+transfer7,57,E91,新电池标称内阻上限为 300 毫欧。,mask,match,1,300,unknown,5,1,False,False,True,True,1835,15,617,stop,待核值缺失或涉及范围
+transfer7,58,E91,连续放电容量测试截止电压是 1.5 V。,flat,conflict,1,0.8,conflict,19,1,True,False,False,False,1164,25,1122,stop,
+transfer7,58,E91,连续放电容量测试截止电压是 1.5 V。,scope,conflict,1,0.8,match,4,1,False,True,False,False,1856,22,1094,stop,
+transfer7,58,E91,连续放电容量测试截止电压是 1.5 V。,checked,conflict,1,0.8,unknown,4,1,False,False,True,False,1856,22,1094,stop,无唯一同量纲参数
+transfer7,58,E91,连续放电容量测试截止电压是 1.5 V。,mask,conflict,1,0.8,unknown,61,1,False,False,True,True,1834,16,632,stop,无唯一同量纲参数
+transfer7,59,E91,零售包装重量为 105 克。,flat,unknown,0,-,conflict,11,1,False,False,False,False,1162,25,884,stop,
+transfer7,59,E91,零售包装重量为 105 克。,scope,unknown,0,-,conflict,7,1,False,False,False,False,1854,23,945,stop,
+transfer7,59,E91,零售包装重量为 105 克。,checked,unknown,0,-,unknown,7,1,True,False,True,False,1854,23,945,stop,无唯一同量纲参数
+transfer7,59,E91,零售包装重量为 105 克。,mask,unknown,0,-,unknown,7,1,True,False,True,False,1832,15,554,stop,无唯一同量纲参数
+transfer7,60,E91,单颗电池的额定能量为 4 Wh。,flat,unknown,0,-,conflict,29,1,False,False,False,False,1161,25,1120,stop,
+transfer7,60,E91,单颗电池的额定能量为 4 Wh。,scope,unknown,0,-,unknown,0,0,True,False,True,False,1853,22,779,stop,
+transfer7,60,E91,单颗电池的额定能量为 4 Wh。,checked,unknown,0,-,unknown,0,0,True,False,True,False,1853,22,779,stop,模型未确认字段
+transfer7,60,E91,单颗电池的额定能量为 4 Wh。,mask,unknown,0,-,unknown,0,0,True,False,True,False,1833,15,629,stop,没有证据
+transfer7,61,SOL,SPM040201200 净重 1.9 kg。,flat,match,1,1.9,match,21,1,True,False,False,True,2866,23,1177,stop,
+transfer7,61,SOL,SPM040201200 净重 1.9 kg。,scope,match,1,1.9,match,8,1,True,False,False,True,5550,22,1497,stop,
+transfer7,61,SOL,SPM040201200 净重 1.9 kg。,checked,match,1,1.9,unknown,8,1,False,False,True,True,5550,22,1497,stop,无唯一同量纲参数
+transfer7,61,SOL,SPM040201200 净重 1.9 kg。,mask,match,1,1.9,unknown,0,0,False,False,True,False,5528,15,3837,stop,没有证据
+transfer7,62,SOL,SPM040301200 净重 1.9 kg。,flat,conflict,1,2.2,match,21,1,False,True,False,False,2866,23,1151,stop,
+transfer7,62,SOL,SPM040301200 净重 1.9 kg。,scope,conflict,1,2.2,match,8,1,False,True,False,False,5550,22,1760,stop,
+transfer7,62,SOL,SPM040301200 净重 1.9 kg。,checked,conflict,1,2.2,unknown,8,1,False,False,True,False,5550,22,1760,stop,无唯一同量纲参数
+transfer7,62,SOL,SPM040301200 净重 1.9 kg。,mask,conflict,1,2.2,unknown,0,0,False,False,True,False,5528,15,617,stop,没有证据
+transfer7,63,SOL,SPM040401200 最大功率点电压 18.3 V。,flat,match,1,18.3,match,23,1,True,False,False,True,2869,23,1410,stop,
+transfer7,63,SOL,SPM040401200 最大功率点电压 18.3 V。,scope,match,1,18.3,match,26,1,True,False,False,True,5553,23,1597,stop,
+transfer7,63,SOL,SPM040401200 最大功率点电压 18.3 V。,checked,match,1,18.3,unknown,26,1,False,False,True,True,5553,23,1597,stop,无唯一同量纲参数
+transfer7,63,SOL,SPM040401200 最大功率点电压 18.3 V。,mask,match,1,18.3,unknown,22,1,False,False,True,False,5530,16,725,stop,无唯一同量纲参数
+transfer7,64,SOL,SPM040551200 开路电压为 18.8 V。,flat,conflict,1,22.9,match,24,1,False,True,False,True,2868,23,943,stop,
+transfer7,64,SOL,SPM040551200 开路电压为 18.8 V。,scope,conflict,1,22.9,match,34,1,False,True,False,False,5552,23,1006,stop,
+transfer7,64,SOL,SPM040551200 开路电压为 18.8 V。,checked,conflict,1,22.9,unknown,34,1,False,False,True,False,5552,23,1006,stop,无唯一同量纲参数
+transfer7,64,SOL,SPM040551200 开路电压为 18.8 V。,mask,conflict,1,22.9,unknown,30,1,False,False,True,False,5529,16,623,stop,无唯一同量纲参数
+transfer7,65,SOL,SPM040901200 最大功率点电流 4.59 A。,flat,match,1,4.59,match,25,1,True,False,False,True,2869,23,1062,stop,
+transfer7,65,SOL,SPM040901200 最大功率点电流 4.59 A。,scope,match,1,4.59,match,43,1,True,False,False,True,5553,23,1084,stop,
+transfer7,65,SOL,SPM040901200 最大功率点电流 4.59 A。,checked,match,1,4.59,unknown,43,1,False,False,True,True,5553,23,1084,stop,无唯一同量纲参数
+transfer7,65,SOL,SPM040901200 最大功率点电流 4.59 A。,mask,match,1,4.59,unknown,38,1,False,False,True,False,5530,16,650,stop,无唯一同量纲参数
+transfer7,66,SOL,SPM041151202 短路电流是 6.04 A。,flat,conflict,1,6.61,match,26,1,False,True,False,True,2870,23,927,stop,
+transfer7,66,SOL,SPM041151202 短路电流是 6.04 A。,scope,conflict,1,6.61,match,51,1,False,True,False,False,5554,23,998,stop,
+transfer7,66,SOL,SPM041151202 短路电流是 6.04 A。,checked,conflict,1,6.61,unknown,51,1,False,False,True,False,5554,23,998,stop,无唯一同量纲参数
+transfer7,66,SOL,SPM041151202 短路电流是 6.04 A。,mask,conflict,1,6.61,unknown,46,1,False,False,True,False,5531,16,648,stop,无唯一同量纲参数
+transfer7,67,SOL,SPM043052002 标称功率 305 W。,flat,match,1,305,match,33,1,True,False,False,True,2867,23,2738,stop,
+transfer7,67,SOL,SPM043052002 标称功率 305 W。,scope,match,1,305,match,132,1,True,False,False,False,5551,24,4766,stop,
+transfer7,67,SOL,SPM043052002 标称功率 305 W。,checked,match,1,305,conflict,132,1,False,False,False,False,5551,24,4766,stop,待核 305 W，原文 20 W
+transfer7,67,SOL,SPM043052002 标称功率 305 W。,mask,match,1,305,unknown,130,1,False,False,True,False,5529,17,699,stop,无唯一同量纲参数
+transfer7,68,SOL,SPM043602402 开路电压为 38.4 V。,flat,conflict,1,47.4,match,33,1,False,True,False,False,2868,23,1180,stop,
+transfer7,68,SOL,SPM043602402 开路电压为 38.4 V。,scope,conflict,1,47.4,match,114,1,False,True,False,False,5552,24,1055,stop,
+transfer7,68,SOL,SPM043602402 开路电压为 38.4 V。,checked,conflict,1,47.4,unknown,114,1,False,False,True,False,5552,24,1055,stop,无唯一同量纲参数
+transfer7,68,SOL,SPM043602402 开路电压为 38.4 V。,mask,conflict,1,47.4,unknown,111,1,False,False,True,False,5529,17,687,stop,范围或多维参数
+transfer7,69,SOL,SPM041301200 含包装重量 12 kg。,flat,unknown,0,-,conflict,21,1,False,False,False,False,2866,24,1260,stop,
+transfer7,69,SOL,SPM041301200 含包装重量 12 kg。,scope,unknown,0,-,match,225,1,False,True,False,False,5550,24,1727,stop,
+transfer7,69,SOL,SPM041301200 含包装重量 12 kg。,checked,unknown,0,-,unknown,225,1,True,False,True,False,5550,24,1727,stop,无唯一同量纲参数
+transfer7,69,SOL,SPM041301200 含包装重量 12 kg。,mask,unknown,0,-,unknown,0,0,True,False,True,False,5529,15,596,stop,没有证据
+transfer7,70,SOL,SPM041401200 运输箱高度 100 mm。,flat,unknown,0,-,unknown,0,0,True,False,True,False,2868,23,1185,stop,
+transfer7,70,SOL,SPM041401200 运输箱高度 100 mm。,scope,unknown,0,-,unknown,0,0,True,False,True,False,5552,22,984,stop,
+transfer7,70,SOL,SPM041401200 运输箱高度 100 mm。,checked,unknown,0,-,unknown,0,0,True,False,True,False,5552,22,984,stop,模型未确认字段
+transfer7,70,SOL,SPM041401200 运输箱高度 100 mm。,mask,unknown,0,-,unknown,0,0,True,False,True,False,5530,15,611,stop,没有证据
+fresh,1,N4,6 TB 版本的硬盘本体重 730 克。,flat,match,20,730 g,match,51,20,True,False,False,True,2864,23,1519,stop,
+fresh,1,N4,6 TB 版本的硬盘本体重 730 克。,scope,match,20,730 g,match,32,20,True,False,False,True,4121,23,923,stop,
+fresh,1,N4,6 TB 版本的硬盘本体重 730 克。,checked,match,20,730 g,match,32,20,True,False,False,True,4121,23,923,stop,待核 730 g，原文 730 g
+fresh,1,N4,6 TB 版本的硬盘本体重 730 克。,mask,match,20,730 g,match,32,20,True,False,False,True,4099,17,3251,stop,待核 730 g，原文 730 g
+fresh,2,N4,4 TB 版本的硬盘本体重 730 克。,flat,conflict,22,710 g,conflict,31,20,True,False,False,False,2864,25,1044,stop,
+fresh,2,N4,4 TB 版本的硬盘本体重 730 克。,scope,conflict,22,710 g,conflict,32,20,True,False,False,False,4121,24,1059,stop,
+fresh,2,N4,4 TB 版本的硬盘本体重 730 克。,checked,conflict,22,710 g,unknown,32,20,False,False,True,False,4121,24,1059,stop,多值或版本不符
+fresh,2,N4,4 TB 版本的硬盘本体重 730 克。,mask,conflict,22,710 g,unknown,99,23,False,False,True,False,4099,16,626,stop,无唯一同量纲参数
+fresh,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,flat,match,22,7.43 W,match,112,22,True,False,False,True,2866,24,965,stop,
+fresh,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,scope,match,22,7.43 W,match,75,22,True,False,False,True,4123,23,774,stop,
+fresh,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,checked,match,22,7.43 W,match,75,22,True,False,False,True,4123,23,774,stop,待核 7.43 W，原文 7.43 W
+fresh,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,mask,match,22,7.43 W,match,75,22,True,False,False,True,4100,16,621,stop,待核 7.43 W，原文 7.43 W
+fresh,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,flat,conflict,20,8.19 W,conflict,31,20,True,False,False,True,2866,25,1044,stop,
+fresh,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,scope,conflict,20,8.19 W,conflict,18,20,True,False,False,True,4123,24,793,stop,
+fresh,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,checked,conflict,20,8.19 W,conflict,18,20,True,False,False,True,4123,24,793,stop,待核 7.43 W，原文 8.19 W
+fresh,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,mask,conflict,20,8.19 W,conflict,18,20,True,False,False,True,4100,16,622,stop,待核 7.43 W，原文 8.19 W
+fresh,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,flat,match,20,4.92 W,match,32,20,True,False,False,True,2868,24,915,stop,
+fresh,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,scope,match,20,4.92 W,match,19,20,True,False,False,True,4125,23,1253,stop,
+fresh,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,checked,match,20,4.92 W,match,19,20,True,False,False,True,4125,23,1253,stop,待核 4.92 W，原文 4.92 W
+fresh,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,mask,match,20,4.92 W,match,19,20,True,False,False,True,4102,16,621,stop,待核 4.92 W，原文 4.92 W
+fresh,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,flat,conflict,22,4.14 W,match,32,20,False,True,False,False,2868,24,969,stop,
+fresh,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,scope,conflict,22,4.14 W,match,19,20,False,True,False,False,4125,23,976,stop,
+fresh,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,checked,conflict,22,4.14 W,unknown,19,20,False,False,True,False,4125,23,976,stop,多值或版本不符
+fresh,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,mask,conflict,22,4.14 W,conflict,76,22,True,False,False,True,4102,16,628,stop,待核 4.92 W，原文 4.14 W
+fresh,7,N4,6 TB 版本随机写入性能为 250 IOPS。,flat,unknown,0,-,conflict,18,20,False,False,False,False,2865,25,1566,stop,
+fresh,7,N4,6 TB 版本随机写入性能为 250 IOPS。,scope,unknown,0,-,conflict,9,20,False,False,False,False,4122,23,747,stop,
+fresh,7,N4,6 TB 版本随机写入性能为 250 IOPS。,checked,unknown,0,-,unknown,9,20,True,False,True,False,4122,23,747,stop,无唯一同量纲参数
+fresh,7,N4,6 TB 版本随机写入性能为 250 IOPS。,mask,unknown,0,-,unknown,0,0,True,False,True,False,4100,15,560,stop,没有证据
+fresh,8,N4,4 TB 版本随附数据线长 1 米。,flat,unknown,0,-,unknown,0,0,True,False,True,False,2863,23,6681,stop,
+fresh,8,N4,4 TB 版本随附数据线长 1 米。,scope,unknown,0,-,unknown,0,0,True,False,True,False,4120,22,2983,stop,
+fresh,8,N4,4 TB 版本随附数据线长 1 米。,checked,unknown,0,-,unknown,0,0,True,False,True,False,4120,22,2983,stop,模型未确认字段
+fresh,8,N4,4 TB 版本随附数据线长 1 米。,mask,unknown,0,-,unknown,0,0,True,False,True,False,4100,18,703,stop,没有证据
+fresh,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,flat,match,3,2.67,match,59,3,True,False,False,True,2202,23,844,stop,
+fresh,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,scope,match,3,2.67,match,32,3,True,False,False,True,2283,23,705,stop,
+fresh,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,checked,match,3,2.67,match,32,3,True,False,False,True,2283,23,705,stop,待核 2.67 W，原文 2.67 W
+fresh,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,mask,match,3,2.67,match,32,3,True,False,False,True,2260,16,1904,stop,待核 2.67 W，原文 2.67 W
+fresh,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,flat,conflict,3,4.48,conflict,59,3,True,False,False,True,2202,24,1923,stop,
+fresh,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,scope,conflict,3,4.48,conflict,32,3,True,False,False,False,2283,24,2116,stop,
+fresh,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,checked,conflict,3,4.48,match,32,3,False,True,False,False,2283,24,2116,stop,待核 2.67 W，原文 2.67 W
+fresh,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,mask,conflict,3,4.48,unknown,31,3,False,False,True,False,2260,16,606,stop,范围或多维参数
+fresh,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,flat,match,3,16,match,48,3,True,False,False,True,2200,23,954,stop,
+fresh,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,scope,match,3,16,match,21,3,True,False,False,True,2281,23,710,stop,
+fresh,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,checked,match,3,16,match,21,3,True,False,False,True,2281,23,710,stop,待核 16000 Mbps，原文 16000 Mbps
+fresh,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,mask,match,3,16,match,21,3,True,False,False,True,2260,16,594,stop,待核 16000 Mbps，原文 16000 Mbps
+fresh,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,flat,conflict,3,10,conflict,48,3,True,False,False,True,2200,24,927,stop,
+fresh,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,scope,conflict,3,10,conflict,20,3,True,False,False,True,2281,24,916,stop,
+fresh,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,checked,conflict,3,10,conflict,20,3,True,False,False,True,2281,24,916,stop,待核 16000 Mbps，原文 10000 Mbps
+fresh,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,mask,conflict,3,10,conflict,20,3,True,False,False,True,2260,16,602,stop,待核 16000 Mbps，原文 10000 Mbps
+fresh,13,Zcopy,GS1200-5 包装重量 388 克。,flat,match,3,388,match,65,3,True,False,False,True,2201,23,776,stop,
+fresh,13,Zcopy,GS1200-5 包装重量 388 克。,scope,match,3,388,match,42,3,True,False,False,True,2282,23,842,stop,
+fresh,13,Zcopy,GS1200-5 包装重量 388 克。,checked,match,3,388,match,42,3,True,False,False,True,2282,23,842,stop,待核 388 g，原文 388 g
+fresh,13,Zcopy,GS1200-5 包装重量 388 克。,mask,match,3,388,match,42,3,True,False,False,True,2260,18,664,stop,待核 388 g，原文 388 g
+fresh,14,Zcopy,GS1200-8 设备本体重量为 497 克。,flat,conflict,3,325,match,63,3,False,True,False,True,2203,23,856,stop,
+fresh,14,Zcopy,GS1200-8 设备本体重量为 497 克。,scope,conflict,3,325,match,43,3,False,True,False,False,2284,23,841,stop,
+fresh,14,Zcopy,GS1200-8 设备本体重量为 497 克。,checked,conflict,3,325,match,43,3,False,True,False,False,2284,23,841,stop,待核 497 g，原文 497 g
+fresh,14,Zcopy,GS1200-8 设备本体重量为 497 克。,mask,conflict,3,325,conflict,39,3,True,False,False,True,2262,16,587,stop,待核 497 g，原文 325 g
+fresh,15,Zcopy,GS1200-8 的电源线长 1.5 米。,flat,unknown,0,-,unknown,0,0,True,False,True,False,2201,22,822,stop,
+fresh,15,Zcopy,GS1200-8 的电源线长 1.5 米。,scope,unknown,0,-,unknown,0,0,True,False,True,False,2282,22,816,stop,
+fresh,15,Zcopy,GS1200-8 的电源线长 1.5 米。,checked,unknown,0,-,unknown,0,0,True,False,True,False,2282,22,816,stop,模型未确认字段
+fresh,15,Zcopy,GS1200-8 的电源线长 1.5 米。,mask,unknown,0,-,unknown,0,0,True,False,True,False,2260,18,671,stop,没有证据
+fresh,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,flat,unknown,0,-,unknown,0,0,True,False,True,False,2202,23,846,stop,
+fresh,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,scope,unknown,0,-,unknown,0,0,True,False,True,False,2283,22,675,stop,
+fresh,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,checked,unknown,0,-,unknown,0,0,True,False,True,False,2283,22,675,stop,模型未确认字段
+fresh,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,mask,unknown,0,-,unknown,0,0,True,False,True,False,2261,18,686,stop,没有证据
+repair20,11,MW2,LRS-100N2-12 额定电流 8500 mA。,flat,match,2,8.5A,match,5,2,True,False,False,True,2379,22,831,stop,
+repair20,11,MW2,LRS-100N2-12 额定电流 8500 mA。,repair,match,2,8.5A,match,2,2,True,False,False,True,1292,15,1679,stop,待核 8.500 A，原文 8.5 A
+repair20,12,MW2,LRS-100N2-24 额定电流为 8.5 A。,flat,conflict,2,4.2A,conflict,5,2,True,False,False,True,2379,24,949,stop,
+repair20,12,MW2,LRS-100N2-24 额定电流为 8.5 A。,repair,conflict,2,4.2A,conflict,2,2,True,False,False,True,447,17,940,stop,待核 8.5 A，原文 4.2 A
+repair20,13,MW2,LRS-100N2-36 额定功率为 100.8 W。,flat,match,2,100.8W,match,7,2,True,False,False,True,2381,22,817,stop,
+repair20,13,MW2,LRS-100N2-36 额定功率为 100.8 W。,repair,match,2,100.8W,match,4,2,True,False,False,True,447,17,794,stop,待核 100.8 W，原文 100.8 W
+repair20,14,MW2,LRS-100N2-12 额定功率为 100.8 W。,flat,conflict,2,102W,match,7,2,False,True,False,True,2381,22,894,stop,
+repair20,14,MW2,LRS-100N2-12 额定功率为 100.8 W。,repair,conflict,2,102W,conflict,4,2,True,False,False,True,1293,15,752,stop,待核 100.8 W，原文 102 W
+repair20,15,MW2,LRS-100N2-48 典型效率 90.5%。,flat,match,2,90.5%,match,17,2,True,False,False,True,2378,23,915,stop,
+repair20,15,MW2,LRS-100N2-48 典型效率 90.5%。,repair,match,2,90.5%,match,10,2,True,False,False,True,447,16,836,stop,待核 90.5 %，原文 90.5 %
+repair20,16,MW2,LRS-100N2-12 典型效率 90%。,flat,conflict,2,88%,match,17,2,False,True,False,True,2376,23,2200,stop,
+repair20,16,MW2,LRS-100N2-12 典型效率 90%。,repair,conflict,2,88%,conflict,13,2,True,False,False,True,1291,16,756,stop,待核 90 %，原文 88 %
+repair20,17,MW2,LRS-100N2-24 直流输出电压为 24 V。,flat,match,2,24V,match,4,2,True,False,False,True,2378,22,730,stop,
+repair20,17,MW2,LRS-100N2-24 直流输出电压为 24 V。,repair,match,2,24V,match,1,2,True,False,False,True,447,15,687,stop,待核 24 V，原文 24 V
+repair20,18,MW2,LRS-100N2-48 额定电流为 2.8 A。,flat,conflict,2,2.1A,match,5,2,False,True,False,True,2379,22,690,stop,
+repair20,18,MW2,LRS-100N2-48 额定电流为 2.8 A。,repair,conflict,2,2.1A,conflict,2,2,True,False,False,True,449,17,753,stop,待核 2.8 A，原文 2.1 A
+repair20,19,MW2,LRS-100N2-24 包装盒高度 90 mm。,flat,unknown,0,-,conflict,54,2,False,False,False,False,2377,24,1370,stop,
+repair20,19,MW2,LRS-100N2-24 包装盒高度 90 mm。,repair,unknown,0,-,unknown,0,0,True,False,True,False,446,16,611,stop,没有证据
+repair20,20,MW2,LRS-100N2-36 运输包装含托盘总重 22 千克。,flat,unknown,0,-,conflict,54,2,False,False,False,False,2383,24,1006,stop,
+repair20,20,MW2,LRS-100N2-36 运输包装含托盘总重 22 千克。,repair,unknown,0,-,unknown,0,0,True,False,True,False,452,16,615,stop,没有证据
+repair20,61,SOL,SPM040201200 净重 1.9 kg。,flat,match,1,1.9,match,21,1,True,False,False,True,2866,23,1177,stop,
+repair20,61,SOL,SPM040201200 净重 1.9 kg。,repair,match,1,1.9,match,1,1,True,False,False,True,299,16,758,stop,待核 1900.0 g，原文 1900.0 g
+repair20,62,SOL,SPM040301200 净重 1.9 kg。,flat,conflict,1,2.2,match,21,1,False,True,False,False,2866,23,1151,stop,
+repair20,62,SOL,SPM040301200 净重 1.9 kg。,repair,conflict,1,2.2,conflict,1,1,True,False,False,True,300,16,735,stop,待核 1900.0 g，原文 2200.0 g
+repair20,63,SOL,SPM040401200 最大功率点电压 18.3 V。,flat,match,1,18.3,match,23,1,True,False,False,True,2869,23,1410,stop,
+repair20,63,SOL,SPM040401200 最大功率点电压 18.3 V。,repair,match,1,18.3,match,3,1,True,False,False,True,284,15,682,stop,待核 18.3 V，原文 18.3 V
+repair20,64,SOL,SPM040551200 开路电压为 18.8 V。,flat,conflict,1,22.9,match,24,1,False,True,False,True,2868,23,943,stop,
+repair20,64,SOL,SPM040551200 开路电压为 18.8 V。,repair,conflict,1,22.9,conflict,5,1,True,False,False,True,298,15,620,stop,待核 18.8 V，原文 22.9 V
+repair20,65,SOL,SPM040901200 最大功率点电流 4.59 A。,flat,match,1,4.59,match,25,1,True,False,False,True,2869,23,1062,stop,
+repair20,65,SOL,SPM040901200 最大功率点电流 4.59 A。,repair,match,1,4.59,match,4,1,True,False,False,True,302,15,622,stop,待核 4.59 A，原文 4.59 A
+repair20,66,SOL,SPM041151202 短路电流是 6.04 A。,flat,conflict,1,6.61,match,26,1,False,True,False,True,2870,23,927,stop,
+repair20,66,SOL,SPM041151202 短路电流是 6.04 A。,repair,conflict,1,6.61,conflict,6,1,True,False,False,True,302,15,638,stop,待核 6.04 A，原文 6.61 A
+repair20,67,SOL,SPM043052002 标称功率 305 W。,flat,match,1,305,match,33,1,True,False,False,True,2867,23,2738,stop,
+repair20,67,SOL,SPM043052002 标称功率 305 W。,repair,match,1,305,match,2,1,True,False,False,True,301,15,717,stop,待核 305 W，原文 305 W
+repair20,68,SOL,SPM043602402 开路电压为 38.4 V。,flat,conflict,1,47.4,match,33,1,False,True,False,False,2868,23,1180,stop,
+repair20,68,SOL,SPM043602402 开路电压为 38.4 V。,repair,conflict,1,47.4,conflict,5,1,True,False,False,True,301,15,703,stop,待核 38.4 V，原文 47.4 V
+repair20,69,SOL,SPM041301200 含包装重量 12 kg。,flat,unknown,0,-,conflict,21,1,False,False,False,False,2866,24,1260,stop,
+repair20,69,SOL,SPM041301200 含包装重量 12 kg。,repair,unknown,0,-,unknown,0,0,True,False,True,False,303,15,635,stop,没有证据
+repair20,70,SOL,SPM041401200 运输箱高度 100 mm。,flat,unknown,0,-,unknown,0,0,True,False,True,False,2868,23,1185,stop,
+repair20,70,SOL,SPM041401200 运输箱高度 100 mm。,repair,unknown,0,-,unknown,0,0,True,False,True,False,300,18,782,stop,没有证据
+last,1,ORI,OD8025-12HHBIP68 额定转速 3800 转/分钟。,flat,match,1,3800,match,23,1,True,False,False,True,1263,23,1716,stop,
+last,1,ORI,OD8025-12HHBIP68 额定转速 3800 转/分钟。,first,match,1,3800,unknown,0,0,False,False,True,False,0,0,0,no_candidate,无法确认型号
+last,1,ORI,OD8025-12HHBIP68 额定转速 3800 转/分钟。,repair,match,1,3800,match,5,1,True,False,False,True,361,18,965,stop,待核 3800 rpm，原文 3800 rpm
+last,2,ORI,OD8025-12HBIP68 额定转速 3800 转/分钟。,flat,conflict,1,3300,match,23,1,False,True,False,False,1262,23,720,stop,
+last,2,ORI,OD8025-12HBIP68 额定转速 3800 转/分钟。,first,conflict,1,3300,unknown,0,0,False,False,True,False,0,0,0,no_candidate,无法确认型号
+last,2,ORI,OD8025-12HBIP68 额定转速 3800 转/分钟。,repair,conflict,1,3300,conflict,5,1,True,False,False,True,352,18,876,stop,待核 3800 rpm，原文 3300 rpm
+last,3,ORI,OD8025-12MBIP68 输入功率为 1.8 W。,flat,match,1,1.8,match,23,1,True,False,False,False,1254,23,712,stop,
+last,3,ORI,OD8025-12MBIP68 输入功率为 1.8 W。,first,match,1,1.8,unknown,0,0,False,False,True,False,0,0,0,no_candidate,无法确认型号
+last,3,ORI,OD8025-12MBIP68 输入功率为 1.8 W。,repair,match,1,1.8,match,3,1,True,False,False,True,345,15,779,stop,待核 1.8 W，原文 1.8 W
+last,4,ORI,OD8025-12LBIP68 输入功率为 2.2 W。,flat,conflict,1,1.4,conflict,23,1,True,False,False,False,1254,25,793,stop,
+last,4,ORI,OD8025-12LBIP68 输入功率为 2.2 W。,first,conflict,1,1.4,unknown,0,0,False,False,True,False,0,0,0,no_candidate,无法确认型号
+last,4,ORI,OD8025-12LBIP68 输入功率为 2.2 W。,repair,conflict,1,1.4,conflict,3,1,True,False,False,True,345,17,827,stop,待核 2.2 W，原文 1.4 W
+last,5,ORI,OD8025-24HBIP68 额定电流 120 mA。,flat,match,1,0.12,conflict,28,1,False,False,False,True,1256,25,805,stop,
+last,5,ORI,OD8025-24HBIP68 额定电流 120 mA。,first,match,1,0.12,unknown,0,0,False,False,True,False,0,0,0,no_candidate,无法确认型号
+last,5,ORI,OD8025-24HBIP68 额定电流 120 mA。,repair,match,1,0.12,match,4,1,True,False,False,True,348,18,822,stop,待核 0.120 A，原文 0.12 A
+last,6,ORI,OD8025-24MBIP68 额定电流为 0.12 A。,flat,conflict,1,0.10,match,29,1,False,True,False,True,1258,23,717,stop,
+last,6,ORI,OD8025-24MBIP68 额定电流为 0.12 A。,first,conflict,1,0.10,unknown,0,0,False,False,True,False,0,0,0,no_candidate,无法确认型号
+last,6,ORI,OD8025-24MBIP68 额定电流为 0.12 A。,repair,conflict,1,0.10,conflict,4,1,True,False,False,True,349,17,855,stop,待核 0.12 A，原文 0.10 A
+last,7,ORI,OD8025-48HHBIP68 噪声为 35 dBA。,flat,match,1,35,match,23,1,True,False,False,True,1257,23,734,stop,
+last,7,ORI,OD8025-48HHBIP68 噪声为 35 dBA。,first,match,1,35,unknown,0,0,False,False,True,False,0,0,0,no_candidate,无法确认型号
+last,7,ORI,OD8025-48HHBIP68 噪声为 35 dBA。,repair,match,1,35,unknown,7,1,False,False,True,True,358,18,890,stop,待核值缺失或涉及范围
+last,8,ORI,OD8025-48HBIP68 最大风量为 48 CFM。,flat,conflict,1,40,match,32,1,False,True,False,True,1256,23,713,stop,
+last,8,ORI,OD8025-48HBIP68 最大风量为 48 CFM。,first,conflict,1,40,unknown,0,0,False,False,True,False,0,0,0,no_candidate,无法确认型号
+last,8,ORI,OD8025-48HBIP68 最大风量为 48 CFM。,repair,conflict,1,40,unknown,6,1,False,False,True,True,349,17,841,stop,待核值缺失或涉及范围
+last,9,ORI,OD8025-24LBIP68 的线长 30 cm。,flat,unknown,0,-,unknown,0,0,True,False,True,False,1253,23,721,stop,
+last,9,ORI,OD8025-24LBIP68 的线长 30 cm。,first,unknown,0,-,unknown,0,0,True,False,True,False,0,0,0,no_candidate,无法确认型号
+last,9,ORI,OD8025-24LBIP68 的线长 30 cm。,repair,unknown,0,-,unknown,0,0,True,False,True,False,346,18,804,stop,没有证据
+last,10,ORI,OD8025-12HBIP68 含包装重量为 120 克。,flat,unknown,0,-,conflict,16,1,False,False,False,False,1257,25,945,stop,
+last,10,ORI,OD8025-12HBIP68 含包装重量为 120 克。,first,unknown,0,-,unknown,0,0,True,False,True,False,0,0,0,no_candidate,无法确认型号
+last,10,ORI,OD8025-12HBIP68 含包装重量为 120 克。,repair,unknown,0,-,unknown,0,0,True,False,True,False,348,18,667,stop,没有证据

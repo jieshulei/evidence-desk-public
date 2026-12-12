@@ -6,6 +6,8 @@
 
 [![通用核查示例，降噪开启条件对应的参考行已高亮](docs/images/catalog.png)](https://jieshulei.github.io/evidence-desk-public/)
 
+[强模型对照](docs/scope.md)　7 个新品牌、70 条文案，结构化输入比全文多判对 3 条。查看哪些错误能拦住、多少题需要人审。
+
 [版面与参数归属实验](docs/layout.md)　新品牌判对 15/16，为什么仍需逐条复核？查看原页对照和误放案例。
 
 [新品牌测试](docs/blind.md)　模型引用的 0.227 kg 确实在原文里，为什么仍是错的？查看四个新品牌的原文校验与失败案例。

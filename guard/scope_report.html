@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpecGuard · 逐题对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f2;color:#172e30;font:15px/1.6 system-ui,"Microsoft Yahei",sans-serif}main{max-width:1190px;margin:auto;padding:30px 22px}header,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}b,small,.tag{font-size:13px;color:#386561}h1,h2,p{margin:6px 0 12px}h1{font-size:clamp(25px,3.2vw,42px);letter-spacing:-.04em}h2{font-size:20px}button,select{font:inherit;color:inherit;background:white;border:1px solid #c3d4d0;border-radius:8px;padding:8px 12px;cursor:pointer;max-width:100%}button:hover,select:hover{border-color:#00857c}button.on{border-color:#006e64;box-shadow:0 0 0 1px #006e64;background:#ecfbf5}#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 8px}#stats button{text-align:left;padding:16px}strong{font-size:28px;display:block}nav{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0 12px}#question{flex:1;min-width:0}.panel{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}article,aside{background:white;border:1px solid #dae2df;border-radius:13px;padding:20px;min-width:0}article button{width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;margin-bottom:7px}.bad{color:#a04220}.good{color:#006e64}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 system-ui;background:#f4f6f4;border-radius:6px;padding:12px}#paper{position:relative;margin-top:10px;cursor:zoom-in}img{width:100%;display:block}i{position:absolute;border:2px solid #008674;background:#0bb18b23}i.val{background:#f782203d;border-color:#e85a05}aside.wide{grid-column:1/-1;grid-row:1}aside.wide #paper{cursor:zoom-out}footer{margin-top:22px;color:#536868}a{color:#006e64}#source{overflow-wrap:anywhere}button:disabled{opacity:.5}#qtext{overflow-wrap:anywhere}
+@media(max-width:800px){.panel{grid-template-columns:1fr}#stats{grid-template-columns:1fr 1fr}main{padding:16px 12px}#stats button,article,aside{padding:11px}#question{flex-basis:100%;order:-1}nav select{flex:1}small{font-size:12px}strong{font-size:24px}}
+</style>
+<main><header><b>SPEC GUARD　 /　证据实验室</b><select id="group" aria-label="测试集"><option value="transfer7">七个新品牌 · 70 题</option><option value="fresh">上轮回归 · 16 题</option><option value="repair20">已见表格修复 · 20 题</option><option value="last">Orion 首测与返修 · 10 题</option></select></header>
+<h1>同一份规格表，四种核查结果</h1>
+<p id="subtitle"></p><div id="stats"></div><small>选卡片查看方案。误放指冲突或缺证却判一致。待核包含正确识别的缺证题。</small>
+<nav><select id="product" aria-label="品牌"></select><select id="filter" aria-label="筛选"><option value="all">全部题目</option><option value="win">比全文多判对</option><option value="loss">比全文少判对</option><option value="bad">错误放行</option><option value="wrong">全部错题</option></select><select id="question" aria-label="文案"></select><button id="prev">上一题</button><button id="next">下一题</button></nav>
+<div id="empty" hidden>此筛选下没有题目。请更换方案或筛选条件。</div>
+<div class="panel"><article><b id="source"></b><h2 id="qtext"></h2><p id="gold"></p><div id="answers"></div><p id="details"></p><pre id="quote"></pre><p id="reason"></p><small id="timing"></small></article>
+<aside><div class="line"><b id="page"></b><button id="toggle">查看参考页</button><button id="zoom">放大</button></div><small id="legend"></small><div id="paper"><img id="sheet" alt="规格书原页"><div id="boxes"></div></div><a id="link" target="_blank" rel="noopener noreferrer">访问来源 PDF ↗</a></aside></div>
+<footer>离线回放 · 使用文本层，不含图像推理。确定性比较复用结构化输入的同一次回答，耗时仅计模型调用。橙框表示选中值，绿框表示推断出的上下文，均可能出错。正确率按三分类计算，判对仍需核对证据。所有结果仅供复核。</footer></main>
+<script>
+const data=/*DATA*/null, $=id=>document.getElementById(id), arms=['flat','scope','checked','mask'], names=['全文直读','结构化输入','再做数值比较','先遮值再比较'], labels={match:'一致',conflict:'冲突',unknown:'待核',invalid:'无效'};
+arms.push('first','repair');names.push('首次迁移','看题后修复');let arm='checked', ref=false, current=[], selected;
+function put(id,t){$(id).textContent=t}
+function options(id,pairs){$(id).replaceChildren(...pairs.map(([v,t])=>new Option(t,v)))}
+function group(){return data.rows.filter(r=>r.group===$('group').value)}
+function init(){arm=['last','repair20'].includes($('group').value)?'repair':'checked';options('product',[['ALL','全部产品'],...[...new Set(group().map(r=>r.product))].map(k=>[k,data.sources[k].model])]);$('filter').value='all';refresh($('group').value==='fresh'?14:16)}
+function refresh(id){
+ const gs=group(),p=$('product').value, stats=data.stats.filter(s=>s.group===$('group').value&&s.product===p);
+ put('subtitle',data.meta.model+'　·　'+stats[0].n+' 条文案　·　每种方法使用相同来源页');
+ $('stats').replaceChildren(...stats.map((s,j)=>{let b=document.createElement('button');b.className=s.arm===arm?'on':'';b.innerHTML=names[arms.indexOf(s.arm)]+'<strong>'+s.correct+' / '+s.n+'</strong><small>误放 '+s.false_pass+'　待核 '+s.review+'<br>较全文多对 '+s.wins+'　少对 '+s.losses+'</small>';b.onclick=()=>{arm=s.arm;refresh(+$('question').value)};return b}));
+ current=gs.filter(r=>{if(r.arm!==arm||p!=='ALL'&&p!==r.product)return false;let f=gs.find(x=>x.id===r.id&&x.arm==='flat');return {all:true,win:r.correct&&!f.correct,loss:!r.correct&&f.correct,bad:r.false_pass,wrong:!r.correct}[$('filter').value]});
+ options('question',current.map(r=>[r.id,r.id+' · '+r.claim]));if(current.some(r=>r.id===id))$('question').value=id;
+ $('empty').hidden=!!current.length;document.querySelector('.panel').style.display=current.length?'':'none';$('prev').disabled=$('next').disabled=current.length<2;show()
+}
+function show(){
+ if(!current.length)return;ref=false;const r=selected=current[$('question').selectedIndex];put('source',data.sources[r.product].model+'　/　'+r.id);put('qtext',r.claim);
+ put('gold','参考结论　'+(r.gold==='unknown'?'资料不足':labels[r.gold]+'　·　第 '+r.reference_page+' 页　·　'+r.reference_value));
+ $('answers').replaceChildren(...group().filter(x=>x.id===r.id).map((x,i)=>{let b=document.createElement('button');b.className=arm===x.arm?'on':'';b.textContent=names[arms.indexOf(x.arm)];let t=document.createElement('span');t.className=x.correct?'good':'bad';t.textContent=labels[x.label]+(x.correct?'　✓':'　✕');b.append(t);b.onclick=()=>{arm=x.arm;refresh(r.id)};return b}));
+ put('details',names[arms.indexOf(arm)]+' · '+(r.line?'证据编号 '+r.line:'未选择证据'));put('quote',r.row?r.row.text.trim():'未返回证据行');put('reason',(r.reason||'模型直接判断')+(r.group==='last'&&r.id===9?'。注意，冻结评分依据文本层，原页图纸另标有 300 mm ±10。':'')+(r.group==='transfer7'&&[15,16].includes(r.id)&&r.arm!=='flat'?'。首次测试错继承了 OUTPUT，应为 INPUT。切换到已见表格修复查看。':''));put('timing',r.stop==='no_candidate'?'未绑定型号，未调用模型':'输入 '+r.tokens+' tokens　输出 '+r.output+' tokens　耗时 '+r.ms+' ms');sheet()
+}
+function sheet(){const r=selected,n=(ref?r.reference_page:r.selected_page)||r.reference_page||1+(data.sources[r.product].offset||0),im=data.images[r.product+'-'+n];
+ $('paper').hidden=!im;put('page',im?'原册第 '+n+' 页':'无定位页');$('toggle').hidden=!(r.reference_page&&r.selected_page&&r.reference_page!==r.selected_page);put('toggle',ref?'查看选中页':'查看参考页');$('link').href=data.sources[r.product].url+'#page='+n;
+ const marked=im&&n===r.selected_page&&r.row?.box;put('legend',marked?'橙色为选中值，绿色为推断上下文':'仅展示原页，未框选证据');
+ $('boxes').replaceChildren();if(!im)return;$('sheet').src=im.src;
+ if(marked)for(const b of [...r.row.anchors,r.row.box]){let e=document.createElement('i');if(b===r.row.box)e.className='val';Object.assign(e.style,{left:b.x/im.width*100+'%',top:b.y/im.height*100+'%',width:b.w/im.width*100+'%',height:b.h/im.height*100+'%'});$('boxes').append(e)}
+}
+$('toggle').onclick=()=>{ref=!ref;sheet()};$('zoom').onclick=$('paper').onclick=()=>{let a=document.querySelector('aside');put('zoom',a.classList.toggle('wide')?'缩小':'放大');a.scrollIntoView()};
+$('group').onchange=init;$('filter').onchange=$('product').onchange=()=>refresh();$('question').onchange=show;
+for(let [id,d] of [['prev',-1],['next',1]])$(id).onclick=()=>{$('question').selectedIndex=($('question').selectedIndex+d+current.length)%current.length;show()};init()
+</script></html>

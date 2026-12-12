@@ -76,7 +76,57 @@ def ruled_groups(bands, gray, scale):
         yield b, lo, hi
 
 
-def parse(path):
+def staggered(bands):
+    """Infer column positions from a repeated numeric body, not header baselines."""
+
+    def center(b):
+        return b.x + b.w / 2
+
+    i = 0
+    while i < len(bands) - 1:
+        start = i
+        r = bands[i]
+        i += 1
+        if (
+            len(r) < 4
+            or not IDENTIFIER.search(r[0].text)
+            or not all(layout.is_numeric(b) for b in r[1:])
+        ):
+            continue
+        xs = list(map(center, r[1:]))
+        pitch = min(np.diff(xs))
+        if pitch < 12:
+            continue
+        while (
+            i < len(bands)
+            and len(bands[i]) == len(r)
+            and IDENTIFIER.search(bands[i][0].text)
+            and all(
+                abs(center(b) - x) < pitch * 0.28 and layout.is_numeric(b)
+                for b, x in zip(bands[i][1:], xs)
+            )
+        ):
+            i += 1
+        if i - start < 2:
+            continue
+        above = [
+            b for band in bands[:start] for b in band if 0 < r[0].y - b.y <= 7 * r[0].h
+        ]
+        for j, x in enumerate(xs, 1):
+            heads = [
+                b
+                for b in above
+                if abs(center(b) - x) < pitch * 0.42
+                and b.w < pitch * 1.1
+                and not layout.is_numeric(b)
+            ]
+            if len(heads) < 2 or not re.fullmatch(r"\(.+\)", heads[-1].text):
+                continue
+            for band in bands[start:i]:
+                yield (band[j].x, band[j].y), [band[0], *heads]
+
+
+def parse(path, *, infer_tracks=False):
     path = Path(path)
     doc = scoped.parse(path)
     xml = subprocess.check_output(
@@ -99,6 +149,8 @@ def parse(path):
         for p, page in enumerate(pages, 1):
             bands = list(layout.rows(page))
             overrides = dict(columns(bands))
+            if infer_tracks:
+                overrides.update(staggered(bands))
             layer = source[p - 1]
             if layer.get_width() * layer.get_height() > 3000000:
                 raise ValueError("page too large")
@@ -131,7 +183,7 @@ def parse(path):
     return doc
 
 
-def review(doc, model, claim):
+def review(doc, model, claim, *, infer_tracks=False):
     codes = set(IDENTIFIER.findall(claim.casefold()))
     rows = doc["rows"]
     if codes:
@@ -166,6 +218,11 @@ def review(doc, model, claim):
         # when every matching unit has the same conversion factor.
         r = result["row"]
         unit = r["anchors"][-1]["text"]
+        if infer_tracks:
+            unit = unit.strip("() ")
+            unit = {"amps": "A", "volts dc": "V", "watts": "W"}.get(
+                unit.casefold(), unit
+            )
         matches = [u for u in scoped.UNITS if u.casefold() == unit.casefold()]
         if len({scoped.UNITS[u] for u in matches}) == 1:
             normalized = dict(

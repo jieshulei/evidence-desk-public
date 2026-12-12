@@ -34,3 +34,18 @@ def test_missing_owner():
         "R123456-2 功率为 5 W",
     )
     assert r["checked"] == "unknown" and r["call"] is None
+
+
+def test_staggered_units():
+    from guard.matrix import staggered
+
+    rows = [
+        band(5, "Code", "Power", "Speed", "Mass"),
+        [Box(60, 12, 16, 6, "(W)")],
+        [Box(110, 15, 16, 6, "(RPM)"), Box(160, 15, 16, 6, "(kg)")],
+        band(28, "AB12345", "2", "300", "1"),
+        band(38, "AB12346", "4", "600", "3"),
+    ]
+    assert [b.text for b in dict(staggered(rows))[110, 38]] == [
+        "AB12346", "Speed", "(RPM)"
+    ]
