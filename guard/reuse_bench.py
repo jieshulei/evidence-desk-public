@@ -50,6 +50,7 @@ def run(folder, out):
                 "reuse_sources.json",
                 "reuse_queries.json",
                 "matrix.py",
+                "scope_mask.py",
                 "scoped.py",
             )
         },

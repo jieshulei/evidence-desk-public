@@ -183,7 +183,7 @@ def parse(path, *, infer_tracks=False):
     return doc
 
 
-def review(doc, model, claim, *, infer_tracks=False):
+def review(doc, model, claim, *, infer_tracks=False, selector=select):
     codes = set(IDENTIFIER.findall(claim.casefold()))
     rows = doc["rows"]
     if codes:
@@ -208,7 +208,7 @@ def review(doc, model, claim, *, infer_tracks=False):
             call=None,
             review_required=True,
         )
-    result = select(rows, model, claim)
+    result = selector(rows, model, claim)
     if (
         result["row"]
         and result["row"]["kind"] == "matrix"

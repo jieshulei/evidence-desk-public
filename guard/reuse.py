@@ -94,29 +94,29 @@ def decode(value):
     )
 
 
-def infer(source, images, title, queries):
-    message = dict(
-        role="user",
-        content="产品 " + title + "\n" + source + "\n逐条审核\n" + "\n".join(queries),
+def ask(system, content, schema, limit, images=()):
+    # Ollama's Qwen3-VL Thinking chat renderer ignores think=False. Use the same
+    # completed empty reasoning prefix for every arm, including evidence selection.
+    if any(token in content for token in ("<|im_", "<|vision_", "[img-")):
+        raise ValueError("reserved template marker")
+    markers = "".join(
+        f"<|vision_start|>[img-{i}]<|vision_end|>" for i in range(len(images))
     )
-    if images:
-        message["images"] = images
-    schema = {
-        "type": "array",
-        "minItems": len(queries),
-        "maxItems": len(queries),
-        "items": {"type": "string"},
-    }
+    prompt = (
+        f"<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n"
+        f"{markers}{content}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    )
     result = kb.api(
-        "chat",
+        "generate",
         model=kb.MODEL,
+        prompt=prompt,
+        images=list(images),
+        raw=True,
         stream=False,
-        think=False,
         format=schema,
-        options=dict(num_ctx=CTX, num_predict=320, seed=42, temperature=0),
-        messages=[dict(role="system", content=SYSTEM), message],
+        options=dict(num_ctx=CTX, num_predict=limit, temperature=0, seed=42),
     )
-    raw = result["message"]["content"]
+    raw = result["response"]
     call = dict(
         tokens=result["prompt_eval_count"],
         output=result["eval_count"],
@@ -132,6 +132,24 @@ def infer(source, images, title, queries):
         answers = json.loads(raw)
     except ValueError:
         answers = []
+    return answers if call["stop"] == "stop" else None, call
+
+
+def pick(rows, title, claim):
+    from guard.scope_mask import select
+
+    return select(rows, title, claim, ask=ask)
+
+
+def infer(source, images, title, queries):
+    content = "产品 " + title + "\n" + source + "\n逐条审核\n" + "\n".join(queries)
+    schema = {
+        "type": "array",
+        "minItems": len(queries),
+        "maxItems": len(queries),
+        "items": {"type": "string"},
+    }
+    answers, call = ask(SYSTEM, content, schema, 320, images)
     if (
         call["stop"] != "stop"
         or not isinstance(answers, list)
@@ -209,7 +227,9 @@ class Batch:
             if self.arm == "desk":
                 key = ownership.masked(q)
                 if key not in self.fields:
-                    result = matrix.review(self.doc, self.title, q, infer_tracks=True)
+                    result = matrix.review(
+                        self.doc, self.title, q, infer_tracks=True, selector=pick
+                    )
                     if result["call"]:
                         calls.append(dict(result["call"], images=0))
                     self.fields[key] = result["row"]

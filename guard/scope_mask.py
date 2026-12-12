@@ -11,7 +11,7 @@ PROMPT = (
 )
 
 
-def select(rows, model, claim):
+def select(rows, model, claim, *, ask=None):
     prompt = "\n".join(f"[{i}] {r['text']}" for i, r in enumerate(rows, 1))
     schema = {
         "type": "object",
@@ -21,7 +21,7 @@ def select(rows, model, claim):
         "required": ["evidence"],
         "additionalProperties": False,
     }
-    result, call = g.ask(
+    result, call = (ask or g.ask)(
         PROMPT, f"产品 {model}\n{prompt}\n查找 {masked(claim)}", schema, 48
     )
     n = result.get("evidence", 0) if isinstance(result, dict) else 0
