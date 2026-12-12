@@ -2,6 +2,7 @@ import speed from "./speed.json";
 import depth from "./depth.json";
 import { Trial, type Finding } from "./Trial";
 import React, { useState, useRef } from "react";
+import Catalog from "./Catalog";
 import { createRoot } from "react-dom/client";
 import {
   ScanLine,
@@ -386,7 +387,13 @@ function App() {
           </span>
           SpecGuard
         </div>
-        <span className="title">产品物料审核</span>
+        {publicDemo ? (
+          <a className="home" href="#catalog">
+            ← 通用核查
+          </a>
+        ) : (
+          <span className="title">产品物料审核</span>
+        )}
         <div className="spacer" />
         <a href={repo} target="_blank" rel="noreferrer">
           项目源码 <ArrowUpRight size={15} />
@@ -845,4 +852,26 @@ function App() {
     </div>
   );
 }
-createRoot(document.getElementById("root")!).render(<App />);
+function Studio() {
+  const [camera, setCamera] = useState(location.hash === "#camera");
+  React.useEffect(() => {
+    const route = () => {
+      setCamera(location.hash === "#camera");
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener("hashchange", route);
+    return () => window.removeEventListener("hashchange", route);
+  }, []);
+  if (!publicDemo) return <App />;
+  return (
+    <>
+      <div hidden={camera}>
+        <Catalog />
+      </div>
+      <div hidden={!camera}>
+        <App />
+      </div>
+    </>
+  );
+}
+createRoot(document.getElementById("root")!).render(<Studio />);

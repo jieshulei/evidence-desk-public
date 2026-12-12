@@ -1,6 +1,6 @@
 # SpecGuard 的验证方法与边界
 
-[交互样例](https://jieshulei.github.io/evidence-desk-public/) · [自制原图](../studio/public/sample.png) · [评测题](../guard/checks.json) · [逐题运行结果](../results/specguard-local.json)
+[交互样例](https://jieshulei.github.io/evidence-desk-public/#camera) · [自制原图](../studio/public/sample.png) · [评测题](../guard/checks.json) · [逐题运行结果](../results/specguard-local.json)
 
 ### 为什么只扩大候选数不够
 

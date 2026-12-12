@@ -18,3 +18,4 @@ studio/*
 !studio/public/
 studio/public/*
 !studio/public/sample.png
+!studio/*.ts

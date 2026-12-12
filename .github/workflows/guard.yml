@@ -19,6 +19,7 @@ jobs:
           node-version: "24"
       - run: python -m pip install -r requirements-guard.txt
       - run: npm ci --prefix studio
+      - run: node --test studio/checks.mjs
       - run: npm run build --prefix studio
       - run: python -m pytest guard -q
       - run: python -B run_tests.py
