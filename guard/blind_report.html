@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpecGuard · 新品牌核查</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1100px;padding:32px 4%;background:#f3f5f6;color:#152f38;font:15px/1.6 system-ui,sans-serif}
+header,.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+h1{font-size:clamp(22px,4vw,33px);line-height:1.35;margin:18px 0 8px}h2{font-size:19px;margin:10px 0}
+section{padding:20px;margin-top:18px;border:1px solid #d7e0df;border-radius:14px;background:white}
+p{margin:6px 0 12px;color:#4c656d}small{display:block;color:#52646b;margin-top:9px}
+b,a,summary{color:#006555}label{font-weight:600}
+button,select{padding:8px 12px;font:inherit;color:inherit;border:1px solid #b2c9c8;background:#fff;border-radius:8px;max-width:100%}
+button,summary,select{cursor:pointer}button{background:#006655;color:white;border:0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{padding:9px 6px;text-align:right;border-bottom:1px solid #e6eeeb}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:#556d70}tr.focus{background:#eef6f4}
+#pick{min-width:0;flex:1}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.box{padding:13px;background:#f3f6f6;overflow-wrap:anywhere;border-radius:9px}#proof{background:#e9f5ef}
+.bad{font-weight:600;color:#99391a}details{margin-top:14px}summary{font-weight:600}
+details p{border-bottom:1px solid #e0e8e9;padding-bottom:6px;overflow-wrap:anywhere}
+@media(max-width:640px){body{padding:15px 3%;font-size:14px}section{padding:12px}.grid{grid-template-columns:1fr}th,td{font-size:12px;padding:8px 2px}#pick{flex-basis:100%}h2{font-size:17px}}
+</style>
+<header><b>SpecGuard　/　新品牌实验室</b><small>本地实测回放 · 原文仅供本机复核</small></header>
+<h1>判对了，能指回正确的原文吗？</h1>
+<p>四个新品牌，32 条文案。12 条一致、12 条冲突、8 条资料缺证。抽取程序在选择产品前冻结。</p>
+<section><div class="row"><label for="model">同一模型，不同审核方式</label><select id="model"></select></div>
+<table><thead><tr><th>审核方式</th><th>判对<br>/32</th><th>有依据题<br>判对 /24</th><th>误放<br>/20</th><th>待复核<br>/32</th></tr></thead><tbody id="totals"></tbody></table>
+<small>误放指把冲突或缺证判为一致。无效或无法校验的回答转复核。待复核在缺证题上计为正确。全文引用校验要求所引片段含数字且出现在模型指定行，抽取校验还要求引用包含已核对的数值和单位。选行是追加实验，程序取回模型所选行，不保证这行选对。</small>
+</section>
+<section><div class="row"><b id="count"></b><select id="pick" aria-label="选择文案"></select><button id="next">下一题 →</button></div>
+<h2 id="title"></h2><p id="status"></p><div class="box" id="proof"></div>
+<div class="grid" id="answers"></div>
+<a id="pdf" target="_blank" rel="noopener">打开厂商 PDF ↗</a>
+<details><summary id="kept"></summary><div id="facts"></div></details>
+<details><summary id="dropped"></summary><div id="rejects"></div></details>
+<small>同一行中的数值和单位可以核实，表头错配、字段含义和跨行条件仍需单独检查。候选被拒收只表示格式或原文校验未通过。</small></section>
+<script>
+const runs=/*DATA*/null;
+const $=id=>document.getElementById(id),labels={match:'一致',conflict:'冲突',unknown:'待复核',invalid:'无效'};
+const arms={full:'直接读全文',quoted:'全文＋引用校验',index:'只读入库行',checked:'入库行＋校验',fallback:'未决回查全文¹',select:'直接选行²'};
+const issues={schema:'格式',field:'字段未对上',condition:'条件未对上',unit:'单位',number:'不是单个数值',line:'行号',pair:'数值与单位未对上','invalid response':'响应无效'};
+let run;
+runs.forEach((x,i)=>$('model').add(new Option(x.model.name.includes('8b')?'Qwen3 · 8B':'Qwen3 · 4B',i)));
+$('model').selectedIndex=runs.length-1;
+function model(){
+run=runs[$('model').selectedIndex];$('totals').replaceChildren();
+for(const [key,name] of Object.entries(arms)){const s=run.scores[key],tr=$('totals').insertRow();if(key==='checked')tr.className='focus';[name,s.right,s.correct_known,s.false_pass,s.manual].forEach(x=>tr.insertCell().textContent=x)}
+draw()}
+function draw(){
+const i=$('pick').selectedIndex,r=run.rows[i],p=run.products[r.product],idx=p.index;
+$('count').textContent=(i+1)+' / '+run.rows.length;
+$('title').textContent=p.model+'　'+r.claim;
+$('status').textContent='参考答案 · '+(r.gold==='unknown'?'资料缺证':labels[r.gold])+'　'+(r.ref.length?(r.covered?'指定证据行已入库':'指定证据行未入库'):'没有指定证据行');
+$('proof').textContent=r.ref.length?'PDF 第 2 页，文档行 '+r.ref[0]+' 行　'+p.lines[r.ref[0]][1]:'该版本未找到依据。不能仅凭缺证断言文案错误。';
+$('answers').replaceChildren();
+for(const a of ['full','index','checked','select']){
+const el=document.createElement('div'),heading=document.createElement('strong'),txt=document.createElement('div');
+el.className='box';heading.textContent=arms[a]+' · '+labels[r[a]];if(r[a]!==r.gold)heading.className='bad';
+let n=r[a+'_line'];
+if(a==='checked')txt.textContent='全文引用校验为'+labels[r.quoted]+'，未决回查全文后为'+labels[r.fallback]+'。';
+else if(a==='select')txt.textContent=n&&p.lines[n]?'第 '+n+' 行　'+p.lines[n][1]:'未选择有效原文行';
+else txt.textContent=(n?'引用第 '+n+' 行　':'无行号　')+(r[a+'_basis']||'无引文')+'　'+(r[a+'_valid']?'字面命中，不保证字段正确':'引文未验证');
+el.append(heading,txt);$('answers').append(el)}
+$('pdf').href=p.url+(r.ref.length?'#page=2':'');
+$('kept').textContent='查看本产品入库参数 · '+idx.accepted.length+' 条';
+$('dropped').textContent='查看被拦截的候选 · '+idx.rejected.length+' 条';
+$('facts').replaceChildren();$('rejects').replaceChildren();
+for(const f of idx.accepted){const el=document.createElement('p');el.textContent='第 '+f.page+' 页 / 行 '+f.line+'　'+f.field+'　'+f.value+' '+f.unit+'　'+f.condition;const small=document.createElement('small');small.textContent=f.source;el.append(small);$('facts').append(el)}
+for(const item of idx.rejected){const el=document.createElement('p');el.textContent=(issues[item.reason]||item.reason)+'　'+JSON.stringify(item.row||item.block);$('rejects').append(el)}
+}
+runs[0].rows.forEach((r,i)=>$('pick').add(new Option(r.product+' · '+r.claim,i)));
+$('pick').selectedIndex=9;$('pick').onchange=draw;$('model').onchange=model;$('next').onclick=()=>{$('pick').selectedIndex=($('pick').selectedIndex+1)%run.rows.length;draw()};model()
+</script>
+<small>¹ 使用同题已记录的全文回答重算，保留引用校验。² 模型只选原文编号的追加对照。所有判断均为固定回放，未调用远端服务。</small></html>

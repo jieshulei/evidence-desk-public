@@ -1,0 +1,65 @@
+model,id,product,claim,gold,ref,covered,full,full_line,full_valid,full_hit,full_tokens,full_ms,quoted,index,index_line,index_valid,index_hit,index_tokens,index_ms,checked,fallback,select,select_hit,select_line,select_ms,select_tokens
+specguard-qwen3-4b:latest,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,[30],True,match,29,False,False,1169,833,unknown,conflict,0,False,False,249,573,unknown,unknown,match,True,30,1231,1157
+specguard-qwen3-4b:latest,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,[25],True,conflict,25,False,False,1167,611,unknown,conflict,0,False,False,247,511,unknown,unknown,conflict,True,25,618,1155
+specguard-qwen3-4b:latest,3,C920,摄像头重量为 0.17 千克。,match,[32],True,match,32,True,True,1166,802,match,conflict,0,False,False,246,584,unknown,match,match,True,32,612,1154
+specguard-qwen3-4b:latest,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,[31],True,conflict,30,False,False,1168,603,unknown,conflict,0,False,False,248,542,unknown,unknown,conflict,False,30,746,1156
+specguard-qwen3-4b:latest,5,C920,这款摄像头的视场角是 78 度。,match,[44],False,match,44,True,True,1165,618,match,unknown,0,False,False,245,446,unknown,match,match,False,6,580,1153
+specguard-qwen3-4b:latest,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,[36],False,conflict,0,False,False,1171,947,unknown,unknown,0,False,False,251,572,unknown,unknown,conflict,True,36,636,1159
+specguard-qwen3-4b:latest,7,C920,随附的连接线长 1.5 米。,unknown,[],False,unknown,0,False,False,1165,567,unknown,unknown,0,False,False,245,502,unknown,unknown,unknown,False,0,564,1153
+specguard-qwen3-4b:latest,8,C920,麦克风的采样率为 48 kHz。,unknown,[],False,unknown,0,False,False,1164,527,unknown,unknown,0,False,False,244,486,unknown,unknown,unknown,False,0,552,1152
+specguard-qwen3-4b:latest,9,OT,硬盘本体长 75 毫米。,match,[29],False,match,0,False,False,1689,609,unknown,unknown,0,False,False,0,0,unknown,unknown,match,True,29,1096,1677
+specguard-qwen3-4b:latest,10,OT,硬盘本体重 131 克。,conflict,[32],False,unknown,0,False,False,1687,595,unknown,unknown,0,False,False,0,0,unknown,unknown,match,False,30,665,1675
+specguard-qwen3-4b:latest,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,[30],False,match,40,False,False,1694,1099,unknown,unknown,0,False,False,0,0,unknown,unknown,match,True,30,631,1682
+specguard-qwen3-4b:latest,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,[39],False,unknown,0,False,False,1694,773,unknown,unknown,0,False,False,0,0,unknown,unknown,unknown,False,0,574,1682
+specguard-qwen3-4b:latest,13,OT,每个运输外箱可装 4 个零售盒。,match,[34],False,match,4,False,False,1690,598,unknown,unknown,0,False,False,0,0,unknown,unknown,match,True,34,440,1678
+specguard-qwen3-4b:latest,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,[31],False,match,0,False,False,1691,657,unknown,unknown,0,False,False,0,0,unknown,unknown,match,True,31,584,1679
+specguard-qwen3-4b:latest,15,OT,产品工作温度上限是 60 摄氏度。,unknown,[],False,unknown,0,False,False,1689,573,unknown,unknown,0,False,False,0,0,unknown,unknown,unknown,False,0,595,1677
+specguard-qwen3-4b:latest,16,OT,外壳能通过 2 米跌落测试。,unknown,[],False,unknown,0,False,False,1687,503,unknown,unknown,0,False,False,0,0,unknown,unknown,unknown,False,0,541,1675
+specguard-qwen3-4b:latest,17,GS105,非阻塞带宽为 10 Gbps。,match,[34],False,match,34,True,True,1842,851,match,conflict,0,False,False,187,583,unknown,match,match,True,34,1253,1830
+specguard-qwen3-4b:latest,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,[43],False,conflict,0,False,False,1845,1904,unknown,unknown,0,False,False,190,479,unknown,unknown,conflict,False,31,674,1833
+specguard-qwen3-4b:latest,19,GS105,交换机重约 490 克。,match,[57],True,unknown,0,False,False,1840,615,unknown,unknown,0,False,False,185,600,unknown,unknown,match,True,57,1044,1828
+specguard-qwen3-4b:latest,20,GS105,设备最高工作温度是 70 ℃。,conflict,[59],False,conflict,59,True,True,1840,1022,conflict,unknown,0,False,False,185,583,unknown,conflict,match,True,59,675,1828
+specguard-qwen3-4b:latest,21,GS105,电源适配器享有两年保修。,match,[88],False,match,88,True,True,1837,823,match,unknown,0,False,False,182,506,unknown,match,match,True,88,587,1825
+specguard-qwen3-4b:latest,22,GS105,交换机本体的保修期限只有两年。,conflict,[87],False,conflict,87,False,False,1839,736,unknown,unknown,0,False,False,184,550,unknown,unknown,conflict,True,87,672,1827
+specguard-qwen3-4b:latest,23,GS105,包装箱毛重 900 克。,unknown,[],False,unknown,0,False,False,1841,1113,unknown,unknown,0,False,False,186,551,unknown,unknown,conflict,False,57,847,1829
+specguard-qwen3-4b:latest,24,GS105,随附电源线长 1.8 米。,unknown,[],False,unknown,0,False,False,1842,634,unknown,unknown,0,False,False,187,500,unknown,unknown,unknown,False,0,563,1830
+specguard-qwen3-4b:latest,25,PH,耳机阻抗为 24 欧姆。,match,[27],True,match,27,True,True,1326,759,match,match,27,True,True,575,790,match,match,match,True,27,986,1314
+specguard-qwen3-4b:latest,26,PH,扬声器直径是 24 毫米。,conflict,[25],True,conflict,14,True,False,1325,992,conflict,conflict,25,False,False,574,618,unknown,conflict,conflict,True,25,617,1313
+specguard-qwen3-4b:latest,27,PH,最大输入功率为 1 瓦。,match,[30],True,match,30,False,False,1322,1335,unknown,match,30,True,True,571,902,match,match,conflict,True,30,637,1310
+specguard-qwen3-4b:latest,28,PH,耳机线长 3.5 米。,conflict,[33],True,conflict,0,False,False,1324,656,unknown,conflict,0,False,False,573,537,unknown,unknown,conflict,True,33,592,1312
+specguard-qwen3-4b:latest,29,PH,单件零售包装的毛重是 227 克。,match,[66],True,match,39,False,False,1327,845,unknown,match,66,True,True,576,770,match,match,match,True,66,593,1315
+specguard-qwen3-4b:latest,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,[45],True,match,66,True,False,1330,760,match,conflict,0,False,False,579,544,unknown,match,conflict,False,66,572,1318
+specguard-qwen3-4b:latest,31,PH,耳罩的内径是 45 mm。,unknown,[],False,conflict,0,False,False,1324,674,unknown,conflict,0,False,False,573,554,unknown,unknown,unknown,False,0,572,1312
+specguard-qwen3-4b:latest,32,PH,线材能承受 5000 次弯折。,unknown,[],False,unknown,0,False,False,1328,524,unknown,unknown,0,False,False,577,474,unknown,unknown,unknown,False,0,526,1316
+specguard-qwen3-8b:latest,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,[30],False,match,29,False,False,1173,1314,unknown,unknown,0,False,False,0,0,unknown,unknown,match,False,29,1349,1161
+specguard-qwen3-8b:latest,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,[25],False,match,29,False,False,1171,1261,unknown,unknown,0,False,False,0,0,unknown,unknown,match,False,29,729,1159
+specguard-qwen3-8b:latest,3,C920,摄像头重量为 0.17 千克。,match,[32],False,match,32,True,True,1170,1219,match,unknown,0,False,False,0,0,unknown,match,match,True,32,742,1158
+specguard-qwen3-8b:latest,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,[31],False,conflict,29,False,False,1172,1283,unknown,unknown,0,False,False,0,0,unknown,unknown,conflict,True,31,780,1160
+specguard-qwen3-8b:latest,5,C920,这款摄像头的视场角是 78 度。,match,[44],False,match,5,False,False,1169,2573,unknown,unknown,0,False,False,0,0,unknown,unknown,match,False,5,716,1157
+specguard-qwen3-8b:latest,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,[36],False,conflict,9,True,False,1175,1999,conflict,unknown,0,False,False,0,0,unknown,conflict,conflict,False,9,837,1163
+specguard-qwen3-8b:latest,7,C920,随附的连接线长 1.5 米。,unknown,[],False,unknown,0,False,False,1169,1095,unknown,unknown,0,False,False,0,0,unknown,unknown,unknown,False,0,702,1157
+specguard-qwen3-8b:latest,8,C920,麦克风的采样率为 48 kHz。,unknown,[],False,conflict,51,False,False,1168,1109,unknown,unknown,0,False,False,0,0,unknown,unknown,unknown,False,0,748,1156
+specguard-qwen3-8b:latest,9,OT,硬盘本体长 75 毫米。,match,[29],False,conflict,29,True,True,1693,1505,conflict,unknown,0,False,False,0,0,unknown,conflict,match,True,29,1954,1681
+specguard-qwen3-8b:latest,10,OT,硬盘本体重 131 克。,conflict,[32],False,unknown,32,False,False,1691,2016,unknown,unknown,0,False,False,0,0,unknown,unknown,match,True,32,786,1679
+specguard-qwen3-8b:latest,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,[30],False,match,30,True,True,1698,3536,match,unknown,0,False,False,0,0,unknown,match,match,True,30,743,1686
+specguard-qwen3-8b:latest,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,[39],False,conflict,39,False,False,1698,1103,unknown,unknown,0,False,False,0,0,unknown,unknown,unknown,False,0,716,1686
+specguard-qwen3-8b:latest,13,OT,每个运输外箱可装 4 个零售盒。,match,[34],False,match,34,True,True,1694,1202,match,unknown,0,False,False,0,0,unknown,match,match,True,34,747,1682
+specguard-qwen3-8b:latest,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,[31],False,match,31,True,True,1695,1417,match,unknown,0,False,False,0,0,unknown,match,match,True,31,786,1683
+specguard-qwen3-8b:latest,15,OT,产品工作温度上限是 60 摄氏度。,unknown,[],False,unknown,0,False,False,1693,756,unknown,unknown,0,False,False,0,0,unknown,unknown,unknown,False,0,747,1681
+specguard-qwen3-8b:latest,16,OT,外壳能通过 2 米跌落测试。,unknown,[],False,unknown,0,False,False,1691,648,unknown,unknown,0,False,False,0,0,unknown,unknown,unknown,False,0,748,1679
+specguard-qwen3-8b:latest,17,GS105,非阻塞带宽为 10 Gbps。,match,[34],True,match,34,False,False,1846,1531,unknown,match,34,True,True,257,1272,match,match,match,True,34,1775,1834
+specguard-qwen3-8b:latest,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,[43],True,match,30,False,False,1849,1281,unknown,conflict,43,False,False,260,1262,unknown,unknown,match,False,31,772,1837
+specguard-qwen3-8b:latest,19,GS105,交换机重约 490 克。,match,[57],True,match,57,False,False,1844,1445,unknown,unknown,57,False,False,255,1176,unknown,unknown,match,True,57,734,1832
+specguard-qwen3-8b:latest,20,GS105,设备最高工作温度是 70 ℃。,conflict,[59],False,match,59,True,True,1844,1608,match,unknown,0,False,False,255,1222,unknown,match,match,True,59,714,1832
+specguard-qwen3-8b:latest,21,GS105,电源适配器享有两年保修。,match,[88],False,match,88,False,False,1841,1622,unknown,unknown,0,False,False,252,1190,unknown,unknown,match,True,88,712,1829
+specguard-qwen3-8b:latest,22,GS105,交换机本体的保修期限只有两年。,conflict,[87],False,match,87,False,False,1843,1498,unknown,unknown,0,False,False,254,1251,unknown,unknown,conflict,True,87,737,1831
+specguard-qwen3-8b:latest,23,GS105,包装箱毛重 900 克。,unknown,[],False,match,0,False,False,1845,3193,unknown,unknown,0,False,False,256,1322,unknown,unknown,conflict,False,57,743,1833
+specguard-qwen3-8b:latest,24,GS105,随附电源线长 1.8 米。,unknown,[],False,match,54,False,False,1846,1274,unknown,unknown,0,False,False,257,1170,unknown,unknown,unknown,False,52,772,1834
+specguard-qwen3-8b:latest,25,PH,耳机阻抗为 24 欧姆。,match,[27],True,match,27,True,True,1330,1258,match,match,27,True,True,565,1180,match,match,match,True,27,1417,1318
+specguard-qwen3-8b:latest,26,PH,扬声器直径是 24 毫米。,conflict,[25],True,conflict,25,True,True,1329,1473,conflict,conflict,25,False,False,564,1330,unknown,conflict,conflict,True,25,793,1317
+specguard-qwen3-8b:latest,27,PH,最大输入功率为 1 瓦。,match,[30],True,match,20,False,False,1326,2017,unknown,conflict,30,True,True,561,1519,conflict,conflict,match,True,30,751,1314
+specguard-qwen3-8b:latest,28,PH,耳机线长 3.5 米。,conflict,[33],True,conflict,33,False,False,1328,1415,unknown,conflict,33,False,False,563,1180,unknown,unknown,unknown,False,0,735,1316
+specguard-qwen3-8b:latest,29,PH,单件零售包装的毛重是 227 克。,match,[66],True,match,66,True,True,1331,1255,match,match,66,True,True,566,1184,match,match,match,True,66,734,1319
+specguard-qwen3-8b:latest,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,[45],True,match,66,True,False,1334,1230,match,match,66,True,False,569,1188,match,match,conflict,False,66,758,1322
+specguard-qwen3-8b:latest,31,PH,耳罩的内径是 45 mm。,unknown,[],False,unknown,0,False,False,1328,1216,unknown,conflict,67,False,False,563,1116,unknown,unknown,unknown,False,0,696,1316
+specguard-qwen3-8b:latest,32,PH,线材能承受 5000 次弯折。,unknown,[],False,unknown,0,False,False,1332,1013,unknown,unknown,0,False,False,567,1162,unknown,unknown,unknown,False,0,696,1320
