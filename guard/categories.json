@@ -1,0 +1,17 @@
+{
+  "JBL": {
+    "model": "JBL Tune 770NC",
+    "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5d2126ce/pdfs/JBL%20Tune%20770NC_Specsheet_EN.pdf",
+    "sha256": "d686ac945374b4c8bb758c70557cfde9b64fb3c2aff6ae2855b5386e2594fc8b"
+  },
+  "C6": {
+    "model": "TP-Link Archer C6 V6",
+    "url": "https://static.tp-link.com/upload/product-overview/2026/202601/20260116/Archer%20C6%28EU%26US%296.0_Datasheet.pdf",
+    "sha256": "7bc7650790ca26ab12c1e490847958a9cda9839aad1f0b3c9c19595e8804bde0"
+  },
+  "NV3": {
+    "model": "Kingston NV3",
+    "url": "https://www.kingston.com/datasheets/SNV3S_en.pdf",
+    "sha256": "0c867c80ac52b042b8c13b965ca18606bb581aeb13d7872a43a91e9428e7843b"
+  }
+}

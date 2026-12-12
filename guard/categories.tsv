@@ -1,0 +1,37 @@
+source	claim	gold	page	anchor
+JBL	蓝牙开启、降噪开启时音乐播放最长 44 小时	match	2	44 hrs
+JBL	蓝牙开启、降噪开启时音乐播放最长 70 小时	conflict	2	44 hrs
+JBL	降噪关闭时通话最长 39 小时	match	2	39 hrs
+JBL	降噪开启时通话最长 44 小时	conflict	2	30 hrs
+JBL	蓝牙关闭、降噪开启时音乐播放最长 30 小时	match	2	30 hrs
+JBL	充电时间 120 分钟	match	2	2 hrs
+JBL	重量 0.232 kg	match	2	232 g
+JBL	驱动单元直径 32 mm	conflict	2	40 mm
+JBL	阻抗 40 Ω	conflict	2	32 ohm
+JBL	蓝牙开启、降噪关闭时音乐播放最长 44 小时	conflict	2	70 hrs
+JBL	防护等级 IP54	unknown	0	-
+JBL	净包装盒重量 150 g	unknown	0	-
+C6	5 GHz 频段标称无线速率 867 Mbps	match	6	867 Mbps on 5 GHz
+C6	2.4 GHz 频段标称无线速率 867 Mbps	conflict	6	300 Mbps on 2.4 GHz
+C6	2.4 GHz 频段标称无线速率 300 Mbps	match	6	300 Mbps on 2.4 GHz
+C6	5 GHz 频段标称无线速率 300 Mbps	conflict	6	867 Mbps on 5 GHz
+C6	配有 4 个千兆 LAN 口	match	6	4×10/100/1000
+C6	配有 4 个千兆 WAN 口	conflict	6	1× 10/100/1000
+C6	外置天线 4 根	match	6	4 External Antennas
+C6	工作温度上限 40 ℃	match	7	40℃
+C6	机身宽度 117 mm	conflict	6	215 × 117
+C6	机身高度 215 mm	conflict	6	32 mm
+C6	整机重量 500 g	unknown	0	-
+C6	内存容量 256 MB	unknown	0	-
+NV3	M.2 2280 版 1TB 顺序写入标称 4000 MB/s	match	1	6,000/4,000MB/s
+NV3	M.2 2280 版 1TB 顺序写入标称 6000 MB/s	conflict	1	6,000/4,000MB/s
+NV3	M.2 2230 版 500GB 顺序读取标称 5000 MB/s	match	2	5,000/3,000MB/s
+NV3	M.2 2230 版 500GB 顺序写入标称 4000 MB/s	conflict	2	5,000/3,000MB/s
+NV3	M.2 2280 版 2TB 耐久度 640 TBW	match	1	640TB
+NV3	M.2 2230 版 1TB 耐久度 640 TBW	conflict	2	320TB
+NV3	M.2 2230 版 500GB 重量 2.6 g	match	2	2.6g
+NV3	M.2 2230 版 1TB 重量 7 g	conflict	2	2.8g
+NV3	M.2 2280 版工作温度上限 70 ℃	match	1	70°C
+NV3	M.2 2280 版工作温度上限 85 ℃	conflict	1	70°C
+NV3	M.2 2280 版 1TB 随机读取 800000 IOPS	unknown	0	-
+NV3	M.2 2230 版 1TB 空闲功耗 0.1 W	unknown	0	-
