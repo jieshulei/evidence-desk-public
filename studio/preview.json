@@ -1,0 +1,225 @@
+{
+  "id": "example",
+  "name": "X4 Air · 宣传样稿.png",
+  "state": "done",
+  "created": 0,
+  "progress": "核对完成",
+  "revision": "42736ff6e52e12aeb430147bb67ef974e5e64f928ed34ca2a50da2a83ea9669c",
+  "assets": [
+    "./sample.png"
+  ],
+  "items": [
+    {
+      "text": "传感器尺寸1/1.28英寸",
+      "box": [
+        0.07692307692307693,
+        0.5344262295081967,
+        0.4798076923076923,
+        0.5672131147540984
+      ],
+      "confidence": 0.999,
+      "page": 0,
+      "model": "x4air",
+      "parts": [
+        {
+          "claim": "传感器尺寸1/1.28英寸",
+          "model": "x4air",
+          "field": "传感器尺寸",
+          "verdict": "conflict",
+          "note": "手册标注为 1/1.8 英寸。",
+          "evidence": {
+            "id": "p-3176ac1d5a388fbdbbbbc44a",
+            "document_id": "x5-hardware-specs",
+            "document_hash": "2584d5befa95b6496cd4021a8ce29f8e9fca0887ebb6cb3aa097be06e0d8db26",
+            "title": "X5 服务与支持｜specs/hardware",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 4,
+            "text": "硬件｜传感器尺寸｜Insta360 X4 Air｜1/1.8 英寸",
+            "start": 87,
+            "end": 120,
+            "source_family": "x5-hardware-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/hardware"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "conflict",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "全景视频支持5.7K@60fps",
+      "box": [
+        0.07307692307692308,
+        0.6237704918032787,
+        0.5394230769230769,
+        0.6655737704918033
+      ],
+      "confidence": 0.997,
+      "page": 0,
+      "model": "x4air",
+      "parts": [
+        {
+          "claim": "全景视频支持5.7K@60fps",
+          "model": "x4air",
+          "field": "全景模式视频支持分辨率&帧率",
+          "verdict": "conflict",
+          "note": "全景规格为 8K @ 30/25/24 fps、6K @ 50/48/30/25/24 fps、4K @ 50/48/30/25/24 fps。",
+          "evidence": {
+            "id": "p-00bc49e6d2b682107139d277",
+            "document_id": "x5-shooting-specs",
+            "document_hash": "4fac81e4eff332f57eef69776d59f8f8331e7959d8afea935cb5222a55b69153",
+            "title": "X5 服务与支持｜specs/shooting-specs",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 5,
+            "text": "拍摄｜全景模式视频支持分辨率&帧率｜Insta360 X4 Air｜8K：7680 × 3840@30/25/24fps 6K：6016 × 3008@50/48/30/25/24fps 4K：3840 × 1920@50/48/30/25/24fps",
+            "start": 264,
+            "end": 390,
+            "source_family": "x5-shooting-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/shooting-specs"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "conflict",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "裸机防水15米",
+      "box": [
+        0.07596153846153846,
+        0.7221311475409836,
+        0.33365384615384613,
+        0.7549180327868853
+      ],
+      "confidence": 0.999,
+      "page": 0,
+      "model": "x4air",
+      "parts": [
+        {
+          "claim": "裸机防水15米",
+          "model": "x4air",
+          "field": "防水深度",
+          "verdict": "match",
+          "note": "手册标注为 15 米。",
+          "evidence": {
+            "id": "p-c2545d09bba95674e2995a37",
+            "document_id": "x5-hardware-specs",
+            "document_hash": "2584d5befa95b6496cd4021a8ce29f8e9fca0887ebb6cb3aa097be06e0d8db26",
+            "title": "X5 服务与支持｜specs/hardware",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 6,
+            "text": "温度/防水/防尘｜防水深度｜Insta360 X4 Air｜裸机：15 米 搭配潜水壳：60 米",
+            "start": 174,
+            "end": 222,
+            "source_family": "x5-hardware-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/hardware"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "match",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "支持App导出 8K 视频",
+      "box": [
+        0.075,
+        0.8139344262295082,
+        0.47596153846153844,
+        0.851639344262295
+      ],
+      "confidence": 0.933,
+      "page": 0,
+      "model": "x4air",
+      "parts": [
+        {
+          "claim": "支持App导出 8K 视频",
+          "model": "x4air",
+          "field": "App 内导出",
+          "verdict": "conflict",
+          "note": "手册将 8K 素材列为 App 内不支持导出。",
+          "evidence": {
+            "id": "p-01b7fa0a20e3989314cb3430",
+            "document_id": "app-hfr-limits",
+            "document_hash": "5c60799c47aa7b9050c6386ad2f1931255f0c69f14ec54425304e4dd744c57a4",
+            "title": "Insta360 App 服务与支持｜problem_troubleshooting/edit-issue/hfr",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 6,
+            "text": "X4 Air｜8K｜Insta360 App 内导出 / 不支持导出素材｜8K 素材",
+            "start": 250,
+            "end": 292,
+            "source_family": "app-hfr-limits",
+            "source_url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/edit-issue/hfr"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "conflict",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    }
+  ],
+  "ignored": [
+    {
+      "text": "X4 Air",
+      "box": [
+        0.07019230769230769,
+        0.1040983606557377,
+        0.4721153846153846,
+        0.19754098360655736
+      ],
+      "confidence": 0.919,
+      "page": 0,
+      "model": "x4air"
+    },
+    {
+      "text": "轻装看世界",
+      "box": [
+        0.075,
+        0.22540983606557377,
+        0.35192307692307695,
+        0.26885245901639343
+      ],
+      "confidence": 0.997,
+      "page": 0,
+      "model": "x4air"
+    },
+    {
+      "text": "SPEC / 04",
+      "box": [
+        0.07211538461538461,
+        0.9360655737704918,
+        0.19615384615384615,
+        0.9557377049180328
+      ],
+      "confidence": 0.918,
+      "page": 0,
+      "model": "x4air"
+    },
+    {
+      "text": "概念样稿·含待核对参数",
+      "box": [
+        0.6663461538461538,
+        0.9368852459016394,
+        0.9259615384615385,
+        0.9606557377049181
+      ],
+      "confidence": 0.999,
+      "page": 0,
+      "model": "x4air"
+    }
+  ],
+  "remote": false,
+  "model": ""
+}

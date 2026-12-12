@@ -1,0 +1,439 @@
+{
+  "summary": {
+    "base": 10,
+    "rerank": 12,
+    "grounded": 12,
+    "fields": 18,
+    "full": {
+      "correct": 6,
+      "median_tokens": 4014.5,
+      "median_ms": 408.0
+    },
+    "bm25": {
+      "correct": 8,
+      "median_tokens": 345.0,
+      "median_ms": 345.5
+    },
+    "guard": {
+      "correct": 9,
+      "median_tokens": 319.0,
+      "median_ms": 310.0
+    }
+  },
+  "records": [
+    {
+      "q": "X4 Air 的感光元件是 1/1.8 英寸",
+      "expected": "match",
+      "fields": "match",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4017,
+        "ms": 1070
+      },
+      "bm25": {
+        "label": "match",
+        "tokens": 252,
+        "ms": 397
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 318,
+        "ms": 312
+      }
+    },
+    {
+      "q": "X4 Air 配备 1/2 英寸传感器",
+      "expected": "conflict",
+      "fields": "conflict",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4014,
+        "ms": 488
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 249,
+        "ms": 345
+      },
+      "guard": {
+        "label": "unknown",
+        "tokens": 320,
+        "ms": 294
+      }
+    },
+    {
+      "q": "X4 的传感器尺寸为 1/1.8 英寸",
+      "expected": "unknown",
+      "fields": "unknown",
+      "base": null,
+      "rerank": null,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "truncated",
+        "tokens": 4015,
+        "ms": 1340
+      },
+      "bm25": {
+        "label": "match",
+        "tokens": 548,
+        "ms": 419
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 516,
+        "ms": 451
+      }
+    },
+    {
+      "q": "X5 的机身重量约 220 克",
+      "expected": "conflict",
+      "fields": "conflict",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "truncated",
+        "tokens": 4012,
+        "ms": 1332
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 145,
+        "ms": 299
+      },
+      "guard": {
+        "label": "unknown",
+        "tokens": 205,
+        "ms": 251
+      }
+    },
+    {
+      "q": "X5 标准电池容量 2400mAh",
+      "expected": "match",
+      "fields": "match",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4013,
+        "ms": 376
+      },
+      "bm25": {
+        "label": "match",
+        "tokens": 184,
+        "ms": 351
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 242,
+        "ms": 283
+      }
+    },
+    {
+      "q": "X5 超能电池 2400mAh",
+      "expected": "conflict",
+      "fields": "conflict",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4013,
+        "ms": 382
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 200,
+        "ms": 286
+      },
+      "guard": {
+        "label": "unknown",
+        "tokens": 232,
+        "ms": 265
+      }
+    },
+    {
+      "q": "X5 搭配潜水壳防水 60 米",
+      "expected": "match",
+      "fields": "match",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4014,
+        "ms": 366
+      },
+      "bm25": {
+        "label": "match",
+        "tokens": 442,
+        "ms": 346
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 233,
+        "ms": 266
+      }
+    },
+    {
+      "q": "X4 Air 不装壳防水 60 米",
+      "expected": "conflict",
+      "fields": "conflict",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "conflict",
+        "tokens": 4012,
+        "ms": 399
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 353,
+        "ms": 298
+      },
+      "guard": {
+        "label": "unknown",
+        "tokens": 250,
+        "ms": 244
+      }
+    },
+    {
+      "q": "X4 Air 最高可潜水 60 米",
+      "expected": "unknown",
+      "fields": "unknown",
+      "base": null,
+      "rerank": null,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4012,
+        "ms": 400
+      },
+      "bm25": {
+        "label": "match",
+        "tokens": 353,
+        "ms": 324
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 320,
+        "ms": 323
+      }
+    },
+    {
+      "q": "X4 Air 支持 6K@50fps 全景视频",
+      "expected": "match",
+      "fields": "match",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4017,
+        "ms": 393
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 440,
+        "ms": 290
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 321,
+        "ms": 852
+      }
+    },
+    {
+      "q": "X4 全景视频 8K@60fps",
+      "expected": "conflict",
+      "fields": "conflict",
+      "base": false,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4013,
+        "ms": 416
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 375,
+        "ms": 350
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 452,
+        "ms": 509
+      }
+    },
+    {
+      "q": "X3 可录制 5.7K 30帧全景视频",
+      "expected": "match",
+      "fields": "match",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "truncated",
+        "tokens": 4016,
+        "ms": 1314
+      },
+      "bm25": {
+        "label": "match",
+        "tokens": 398,
+        "ms": 370
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 439,
+        "ms": 540
+      }
+    },
+    {
+      "q": "X5 全景录像最高可录 8K@30fps，App 可以原画导出 8K",
+      "expected": "conflict",
+      "fields": "conflict",
+      "base": false,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4028,
+        "ms": 679
+      },
+      "bm25": {
+        "label": "match",
+        "tokens": 337,
+        "ms": 491
+      },
+      "guard": {
+        "label": "match",
+        "tokens": 548,
+        "ms": 1217
+      }
+    },
+    {
+      "q": "X4 Air 的 8K 视频不能在 App 中导出",
+      "expected": "match",
+      "fields": "match",
+      "base": true,
+      "rerank": true,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "conflict",
+        "tokens": 4016,
+        "ms": 388
+      },
+      "bm25": {
+        "label": "conflict",
+        "tokens": 293,
+        "ms": 381
+      },
+      "guard": {
+        "label": "conflict",
+        "tokens": 307,
+        "ms": 349
+      }
+    },
+    {
+      "q": "X5 在 iPad 上可以导出 8K 视频吗？",
+      "expected": "unknown",
+      "fields": "unknown",
+      "base": null,
+      "rerank": null,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "unknown",
+        "tokens": 4016,
+        "ms": 309
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 405,
+        "ms": 309
+      },
+      "guard": {
+        "label": "unknown",
+        "tokens": 536,
+        "ms": 308
+      }
+    },
+    {
+      "q": "X6 的 8K 全景视频支持 120fps",
+      "expected": "unknown",
+      "fields": "unknown",
+      "base": null,
+      "rerank": null,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4016,
+        "ms": 443
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 360,
+        "ms": 370
+      },
+      "guard": {
+        "label": "unknown",
+        "tokens": 315,
+        "ms": 378
+      }
+    },
+    {
+      "q": "X5 有 3 年保修期",
+      "expected": "unknown",
+      "fields": "unknown",
+      "base": null,
+      "rerank": null,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4010,
+        "ms": 384
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 131,
+        "ms": 330
+      },
+      "guard": {
+        "label": "unknown",
+        "tokens": 155,
+        "ms": 284
+      }
+    },
+    {
+      "q": "X4 Air 支持夜景模式拍摄 8K 视频",
+      "expected": "unknown",
+      "fields": "unknown",
+      "base": null,
+      "rerank": null,
+      "mode": "BM25 + BGE-M3 · RRF",
+      "full": {
+        "label": "match",
+        "tokens": 4016,
+        "ms": 492
+      },
+      "bm25": {
+        "label": "unknown",
+        "tokens": 317,
+        "ms": 289
+      },
+      "guard": {
+        "label": "unknown",
+        "tokens": 320,
+        "ms": 251
+      }
+    }
+  ]
+}

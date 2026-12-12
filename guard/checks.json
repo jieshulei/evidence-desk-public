@@ -1,0 +1,20 @@
+[
+ ["X4 Air 的感光元件是 1/1.8 英寸","match","传感器尺寸｜Insta360 X4 Air"],
+ ["X4 Air 配备 1/2 英寸传感器","conflict","传感器尺寸｜Insta360 X4 Air"],
+ ["X4 的传感器尺寸为 1/1.8 英寸","unknown",""],
+ ["X5 的机身重量约 220 克","conflict","相机重量｜Insta360 X5"],
+ ["X5 标准电池容量 2400mAh","match","电池容量｜Insta360 X5"],
+ ["X5 超能电池 2400mAh","conflict","电池容量｜Insta360 X5"],
+ ["X5 搭配潜水壳防水 60 米","match","防水深度｜Insta360 X5"],
+ ["X4 Air 不装壳防水 60 米","conflict","防水深度｜Insta360 X4 Air"],
+ ["X4 Air 最高可潜水 60 米","unknown",""],
+ ["X4 Air 支持 6K@50fps 全景视频","match","全景模式视频支持分辨率&帧率｜Insta360 X4 Air"],
+ ["X4 全景视频 8K@60fps","conflict","全景模式视频支持分辨率&帧率｜Insta360 X4｜"],
+ ["X3 可录制 5.7K 30帧全景视频","match","全景模式视频支持分辨率&帧率｜Insta360 X3"],
+ ["X5 全景录像最高可录 8K@30fps，App 可以原画导出 8K","conflict","全景模式视频支持分辨率&帧率｜Insta360 X5","X5｜8K / 延时摄影模式下支持 11K｜Insta360 App 内导出 / 不支持导出素材"],
+ ["X4 Air 的 8K 视频不能在 App 中导出","match","X4 Air｜8K｜Insta360 App 内导出 / 不支持导出素材"],
+ ["X5 在 iPad 上可以导出 8K 视频吗？","unknown",""],
+ ["X6 的 8K 全景视频支持 120fps","unknown",""],
+ ["X5 有 3 年保修期","unknown",""],
+ ["X4 Air 支持夜景模式拍摄 8K 视频","unknown",""]
+]

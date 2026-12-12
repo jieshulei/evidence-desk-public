@@ -1,4 +1,50 @@
-# 证据核对台
+# SpecGuard · 产品海报与文案审核
+
+**X4 能拍的规格，X4 Air 也能写吗？** 点击海报第 2 个标注。手册里确实出现过 5.7K@60fps，但那一行属于另一款相机。工作台把文案、原图位置和对应机型的手册原文放在一起，供发布前逐条复核。
+
+[**直接体验 · 无需登录**](https://jieshulei.github.io/evidence-desk-public/)　[本机操作录像 · 20 秒](docs/specguard.mp4)　[评测与反例](docs/specguard.md)　[原证据核对台](#classic)
+
+[![自制海报的四个参数标注和右侧逐项核查结果](docs/images/specguard.png)](https://jieshulei.github.io/evidence-desk-public/)
+
+**试用**　点击红框 → 查看手册原文 → 选择「需修改」并编辑建议 → 保存 → 导出 CSV。绿色的「裸机防水 15 米」也可以改判。海报为自制样稿，故意放入三处参数冲突，与厂商没有合作关系。
+
+**在线演示**　浏览器加载一次本地实跑的识别和检索结果。复核仅保留到刷新，导出在浏览器中完成。网页没有上传入口。处理自己的文件请运行本地版。
+
+## 我负责的部分
+
+从课程项目「证据核对台」延伸出设计物料审核场景。我负责审核流程、检索选型和验收方向，使用 AI 辅助开发。新版的代码实现、样例构造和自动化验证由 Codex 协作完成。关键取舍是把找依据、判参数、给建议和人工确认分开，便于追查出错位置。
+
+- [React + TypeScript](studio/src.tsx) 按页面坐标绘制标注，支持缩放、纠正 OCR、补核漏选文字和逐条复核。
+- [FastAPI + Pydantic](guard/app.py) 通过后台队列和进度查询处理上传，SQLite 保存复核记录。保存与导出检查资料指纹，旧版本写入返回 409。
+- [RapidOCR + PDFium](guard/scan.py) 本地识别图片和 PDF，保留相对坐标与识别置信度。
+- [检索和核查](guard/audit.py) 拆分拍摄、导出等事实。BM25 可单独工作，也可融合 BGE-M3 向量排名，再按型号和字段重排。核查覆盖部分传感器、全景视频规格、重量、电池容量、防水深度与 App 导出条件。模型建议需通过引文校验，不能替代人工决定。
+
+## 一次对照
+
+18 条自拟文案中，12 条有明确依据。相同的前五段预算下，基础 BM25 找齐依据 **10/12**，启用查询补充、拆分、混合检索和重排后 **12/12**。本地 Qwen2.5 1.5B 在全文、BM25 和新版候选下分别判对 **6/18、8/18、9/18**。其中一个错误是模型读到了「不支持导出」仍选择支持。演示里的标签来自字段规则。这个开发集只用于排错，未测真实用户节时。
+
+<a id="local"></a>
+## 本地运行
+
+Python 3.11、Node.js 24。在仓库根目录执行。首次安装需要联网，基础核查无需密钥。Windows PowerShell 示例如下。
+
+```powershell
+python -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements-guard.txt
+npm ci --prefix studio
+npm run build --prefix studio
+.venv/Scripts/python.exe -m uvicorn guard.app:app --host 127.0.0.1 --port 8912
+```
+
+在 Linux 上将 Python 路径替换为 `.venv/bin/python`。也可通过 `docker compose up --build` 运行基础版。打开 [本地审核台](http://127.0.0.1:8912/)，点「重新识别样例」可重跑整条链路。支持 PNG、JPEG、WebP、最多 5 页的 PDF（单文件 ≤12 MB）或最多 40 条逐行文案。只在本机使用，不对公网暴露服务。
+
+可选的向量与模型配置、审阅数据保留方式、测试及复跑命令见 [技术说明](docs/specguard.md)。本地版和下方原版是两个独立入口。
+
+---
+
+<a id="classic"></a>
+## 原版 · 证据核对台
+
 
 输入一句待核查的文档表述，找到对应原文，对照条件和数值，再导出带出处与版本的人工核对记录。
 

@@ -1,0 +1,9 @@
+services:
+  review:
+    build: .
+    ports:
+      - "127.0.0.1:8912:8912"
+    volumes:
+      - reviews:/opt/specguard/.runtime
+volumes:
+  reviews:
