@@ -23,8 +23,8 @@ jobs:
       - run: python -m pytest guard -q
       - run: python -B run_tests.py
       - run: |
-          docker compose up -d --build
-          curl --retry 20 --retry-connrefused -fsS http://127.0.0.1:8912/ | grep SpecGuard
+          docker compose up -d --build --wait --wait-timeout 75
+          curl -fsS http://127.0.0.1:8912/ | grep SpecGuard
           curl -fsS -F file=@studio/public/sample.png http://127.0.0.1:8912/api/upload > task.json
           python - <<'PY'
           import json,time,urllib.request
@@ -36,5 +36,7 @@ jobs:
           assert result['state']=='done',result['progress']
           assert [r['verdict'] for r in result['items']]==['conflict','conflict','match','conflict']
           PY
+      - if: failure()
+        run: docker compose logs --tail 70
       - if: always()
         run: docker compose down
