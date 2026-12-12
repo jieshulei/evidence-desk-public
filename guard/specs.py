@@ -180,7 +180,7 @@ def parse(claim):
     prefix = r"(?:(蓝牙(?:开启|关闭)、)?(降噪(?:开启|关闭))时|([\d.]+GHz)频段|(M\.2\d{4})版(\d+(?:GB|TB))?)?"
     m = re.fullmatch(
         prefix
-        + r"(音乐播放最长|通话最长|充电时间|驱动单元直径|重量|阻抗|电阻抗|推荐负载阻抗|标称无线速率|外置天线|工作温度上限|机身[宽深高]度|顺序读取|顺序写入|耐久度)(?:标称|为)?(\d+(?:\.\d+)?)([a-zA-Z/Ω℃°克分钟小时根欧姆厘米]+)",
+        + r"(音乐播放最长|通话最长|充电时间|驱动单元直径|重量|阻抗|电阻抗|推荐负载阻抗|标称无线速率|外置天线|工作温度上限|机身[宽深高]度|顺序读取|顺序写入|耐久度)(?:标称|为|是)?(\d+(?:\.\d+)?)([a-zA-Z/Ω℃°克分钟小时根欧姆厘米]+)",
         s,
     )
     if not m:
@@ -215,19 +215,40 @@ def review(index, claim):
     )
 
 
-if __name__ == "__main__":
-    path = Path(sys.argv[1])
-    doc = extract(path, sys.argv[2])
+def audit_doc(doc, claims, suggest=False):
+    from guard.manuals import judge
+
     index = list(facts(doc))
+    checks = []
+    for q in claims:
+        decision = review(index, q)
+        if suggest and decision["label"] == "unknown":
+            decision["suggestion"] = judge(doc["model"], q, doc["rows"])
+        checks.append(dict(claim=q, **decision))
+    return dict(
+        model=doc["model"],
+        sha256=doc["sha256"],
+        facts=[asdict(f) for f in index],
+        checks=checks,
+    )
+
+
+if __name__ == "__main__":
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("file", type=Path)
+    ap.add_argument("model")
+    ap.add_argument("claims", nargs="*")
+    ap.add_argument(
+        "--suggest",
+        action="store_true",
+        help="Ask local Ollama about unresolved rows only",
+    )
+    args = ap.parse_args()
+    doc = extract(args.file, args.model)
     print(
         json.dumps(
-            dict(
-                model=doc["model"],
-                sha256=doc["sha256"],
-                facts=[asdict(f) for f in index],
-                checks=[dict(claim=q, **review(index, q)) for q in sys.argv[3:]],
-            ),
-            ensure_ascii=False,
-            indent=2,
+            audit_doc(doc, args.claims, args.suggest), ensure_ascii=False, indent=2
         )
     )

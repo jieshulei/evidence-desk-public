@@ -1,0 +1,85 @@
+group,source,claim,gold,page,rule,reason,m15full,m15full_ms,m15full_tokens,m15top2,m15top2_ms,m15top2_tokens,m4full,m4full_ms,m4full_tokens,m4top2,m4top2_ms,m4top2_tokens,fallback,input,v1,rerun_tokens
+categories,JBL,蓝牙开启、降噪开启时音乐播放最长 44 小时,match,2,match,音乐播放最长 · 蓝牙开启、降噪开启 · 文案 2640 min，资料 2640 min,match,613,1591,match,794,488,match,1504,1591,invalid,3172,488,match,44,match,
+categories,JBL,蓝牙开启、降噪开启时音乐播放最长 70 小时,conflict,2,conflict,音乐播放最长 · 蓝牙开启、降噪开启 · 文案 4200 min，资料 2640 min,match,620,1591,match,720,488,conflict,1698,1591,conflict,1780,488,conflict,70,conflict,
+categories,JBL,降噪关闭时通话最长 39 小时,match,2,match,通话最长 · 降噪关闭 · 文案 2340 min，资料 2340 min,invalid,1446,1587,match,761,484,match,1517,1587,invalid,3139,484,match,39,match,
+categories,JBL,降噪开启时通话最长 44 小时,conflict,2,conflict,通话最长 · 降噪开启 · 文案 2640 min，资料 1800 min,invalid,1404,1587,match,685,484,conflict,1603,1587,conflict,1319,484,conflict,44,conflict,
+categories,JBL,蓝牙关闭、降噪开启时音乐播放最长 30 小时,match,2,match,音乐播放最长 · 蓝牙关闭、降噪开启 · 文案 1800 min，资料 1800 min,match,757,1591,match,742,449,match,1910,1591,conflict,2511,449,match,30,match,
+categories,JBL,充电时间 120 分钟,match,2,match,充电时间 · 通用 · 文案 120 min，资料 120 min,match,689,1583,match,971,480,conflict,3203,1583,conflict,1789,480,match,2,match,
+categories,JBL,重量 0.232 kg,match,2,match,重量 · 通用 · 文案 232.000 g，资料 232 g,match,760,1583,invalid,1664,467,match,1406,1583,invalid,3136,467,match,232.000,match,
+categories,JBL,驱动单元直径 32 mm,conflict,2,conflict,驱动单元直径 · 通用 · 文案 32 mm，资料 40 mm,match,824,1582,match,1020,495,conflict,1583,1582,conflict,1461,495,conflict,32,conflict,
+categories,JBL,阻抗 40 Ω,conflict,2,conflict,阻抗 · 通用 · 文案 40 Ω，资料 32 Ω,match,685,1582,match,738,444,conflict,1287,1582,conflict,1490,444,conflict,40,conflict,
+categories,JBL,蓝牙开启、降噪关闭时音乐播放最长 44 小时,conflict,2,conflict,音乐播放最长 · 蓝牙开启、降噪关闭 · 文案 2640 min，资料 4200 min,match,765,1591,match,833,488,match,1668,1591,match,3032,488,conflict,44,conflict,
+categories,JBL,防护等级 IP54,unknown,0,unknown,字段、条件或句式未支持,match,937,1580,match,1113,457,unknown,964,1580,unknown,1296,457,unknown,,unknown,
+categories,JBL,净包装盒重量 150 g,unknown,0,unknown,字段、条件或句式未支持,match,677,1584,match,1006,468,unknown,771,1584,unknown,1342,468,unknown,,unknown,
+categories,C6,5 GHz 频段标称无线速率 867 Mbps,match,6,match,标称无线速率 · 5GHz · 文案 867 Mbps，资料 867 Mbps,match,1019,2181,invalid,2007,624,match,3625,2181,match,2067,624,match,867,match,
+categories,C6,2.4 GHz 频段标称无线速率 867 Mbps,conflict,6,conflict,标称无线速率 · 2.4GHz · 文案 867 Mbps，资料 300 Mbps,match,727,2183,match,638,626,conflict,1852,2183,conflict,1492,626,conflict,867,conflict,
+categories,C6,2.4 GHz 频段标称无线速率 300 Mbps,match,6,match,标称无线速率 · 2.4GHz · 文案 300 Mbps，资料 300 Mbps,match,864,2183,match,706,626,match,1486,2183,match,2357,626,match,300,match,
+categories,C6,5 GHz 频段标称无线速率 300 Mbps,conflict,6,conflict,标称无线速率 · 5GHz · 文案 300 Mbps，资料 867 Mbps,match,880,2181,match,1234,624,conflict,2036,2181,conflict,1310,624,conflict,300,conflict,
+categories,C6,配有 4 个千兆 LAN 口,match,6,match,LAN口 · 通用 · 文案 4 个，资料 4 个,match,551,2176,match,858,619,match,1709,2176,match,1363,619,match,4,match,
+categories,C6,配有 4 个千兆 WAN 口,conflict,6,conflict,WAN口 · 通用 · 文案 4 个，资料 1 个,match,873,2176,match,741,619,conflict,1555,2176,conflict,1324,619,conflict,4,conflict,
+categories,C6,外置天线 4 根,match,6,match,外置天线 · 通用 · 文案 4 根，资料 4 根,match,597,2174,match,790,617,match,1427,2174,match,1960,617,match,4,match,
+categories,C6,工作温度上限 40 ℃,match,7,match,工作温度上限 · 通用 · 文案 40 ℃，资料 40 ℃,match,806,2174,match,1019,428,match,1382,2174,match,1773,428,match,40,match,
+categories,C6,机身宽度 117 mm,conflict,6,conflict,机身宽度 · 通用 · 文案 117 mm，资料 215 mm,match,679,2173,match,713,569,conflict,1984,2173,match,1884,569,conflict,117,conflict,
+categories,C6,机身高度 215 mm,conflict,6,conflict,机身高度 · 通用 · 文案 215 mm，资料 32 mm,match,663,2173,match,695,569,match,2110,2173,match,2260,569,conflict,215,conflict,
+categories,C6,整机重量 500 g,unknown,0,unknown,字段、条件或句式未支持,match,593,2174,invalid,1736,617,unknown,1028,2174,unknown,1081,617,unknown,,unknown,
+categories,C6,内存容量 256 MB,unknown,0,unknown,字段、条件或句式未支持,match,838,2173,match,836,638,unknown,1211,2173,unknown,1275,638,unknown,,unknown,
+categories,NV3,M.2 2280 版 1TB 顺序写入标称 4000 MB/s,match,1,match,顺序写入 · M.2 2280 1TB · 文案 4000 MB/s，资料 4000 MB/s,match,945,1426,match,792,542,conflict,1743,1426,invalid,3022,542,match,4000,match,
+categories,NV3,M.2 2280 版 1TB 顺序写入标称 6000 MB/s,conflict,1,conflict,顺序写入 · M.2 2280 1TB · 文案 6000 MB/s，资料 4000 MB/s,match,1066,1426,match,705,542,match,1455,1426,conflict,1261,542,conflict,6000,conflict,
+categories,NV3,M.2 2230 版 500GB 顺序读取标称 5000 MB/s,match,2,match,顺序读取 · M.2 2230 500GB · 文案 5000 MB/s，资料 5000 MB/s,match,743,1428,match,729,594,conflict,2893,1428,conflict,2901,594,match,5000,match,
+categories,NV3,M.2 2230 版 500GB 顺序写入标称 4000 MB/s,conflict,2,conflict,顺序写入 · M.2 2230 500GB · 文案 4000 MB/s，资料 3000 MB/s,match,846,1428,match,662,544,conflict,3372,1428,conflict,2802,544,conflict,4000,conflict,
+categories,NV3,M.2 2280 版 2TB 耐久度 640 TBW,match,1,match,耐久度 · M.2 2280 2TB · 文案 640 TBW，资料 640 TBW,match,713,1424,match,906,540,match,1445,1424,conflict,2578,540,match,640,match,
+categories,NV3,M.2 2230 版 1TB 耐久度 640 TBW,conflict,2,conflict,耐久度 · M.2 2230 1TB · 文案 640 TBW，资料 320 TBW,match,852,1424,match,858,540,conflict,1151,1424,conflict,2203,540,conflict,640,conflict,
+categories,NV3,M.2 2230 版 500GB 重量 2.6 g,match,2,match,重量 · M.2 2230 500GB · 文案 2.6 g，资料 2.6 g,match,719,1422,invalid,1525,538,conflict,2543,1422,conflict,1369,538,match,2.6,match,
+categories,NV3,M.2 2230 版 1TB 重量 7 g,conflict,2,conflict,重量 · M.2 2230 1TB · 文案 7 g，资料 2.8 g,match,766,1418,match,812,534,conflict,1064,1418,match,2017,534,conflict,7,conflict,
+categories,NV3,M.2 2280 版工作温度上限 70 ℃,match,1,match,工作温度上限 · M.2 2280 · 文案 70 ℃，资料 70 ℃,match,901,1418,match,739,534,match,1412,1418,match,2019,534,match,70,match,
+categories,NV3,M.2 2280 版工作温度上限 85 ℃,conflict,1,conflict,工作温度上限 · M.2 2280 · 文案 85 ℃，资料 70 ℃,match,777,1418,match,636,534,match,1350,1418,match,2521,534,conflict,85,conflict,
+categories,NV3,M.2 2280 版 1TB 随机读取 800000 IOPS,unknown,0,unknown,字段、条件或句式未支持,match,828,1428,match,896,544,conflict,1909,1428,conflict,1689,544,conflict,,unknown,
+categories,NV3,M.2 2230 版 1TB 空闲功耗 0.1 W,unknown,0,unknown,字段、条件或句式未支持,match,758,1424,match,612,540,conflict,1691,1424,unknown,1208,540,conflict,,unknown,
+transfer,LIVE,蓝牙开启、降噪开启时音乐播放最长 50 小时,match,2,match,音乐播放最长 · 蓝牙开启、降噪开启 · 文案 3000 min，资料 3000 min,match,660,1820,match,838,447,match,1757,1820,conflict,1884,447,match,50,unknown,
+transfer,LIVE,蓝牙开启、降噪开启时音乐播放最长 65 小时,conflict,2,conflict,音乐播放最长 · 蓝牙开启、降噪开启 · 文案 3900 min，资料 3000 min,match,621,1820,match,764,453,conflict,1565,1820,conflict,1676,453,conflict,65,unknown,
+transfer,LIVE,重量 0.256 kg,match,2,match,重量 · 通用 · 文案 256.000 g，资料 256 g,match,644,1812,invalid,1476,461,invalid,3073,1812,match,1350,461,match,256.000,match,
+transfer,LIVE,阻抗 40 Ω,conflict,2,conflict,阻抗 · 通用 · 文案 40 Ω，资料 32 Ω,match,588,1811,match,1216,449,conflict,1218,1811,conflict,1334,449,conflict,40,conflict,
+transfer,LIVE,充电时间 120 分钟,conflict,2,conflict,充电时间 · 通用 · 文案 120 min，资料 180 min,match,635,1812,match,1034,454,conflict,1202,1812,conflict,1405,454,conflict,2,conflict,
+transfer,LIVE,驱动单元直径 40 mm,match,2,match,驱动单元直径 · 通用 · 文案 40 mm，资料 40 mm,match,824,1811,invalid,2159,441,match,3785,1811,match,1641,441,match,40,match,
+transfer,LIVE,麦克风防护等级 IP54,unknown,0,unknown,字段、条件或句式未支持,match,720,1811,invalid,1484,438,unknown,1111,1811,unknown,1422,438,unknown,,unknown,
+transfer,LIVE,包装盒宽度 230 mm,unknown,0,unknown,字段、条件或句式未支持,match,655,1812,match,1029,419,unknown,846,1812,unknown,1142,419,unknown,,unknown,
+transfer,AX55,5 GHz 频段标称无线速率 2402 Mbps,match,7,match,标称无线速率 · 5GHz · 文案 2402 Mbps，资料 2402 Mbps,match,861,3040,match,853,576,conflict,2363,3040,conflict,2171,576,match,2402,unknown,
+transfer,AX55,2.4 GHz 频段标称无线速率 2402 Mbps,conflict,7,conflict,标称无线速率 · 2.4GHz · 文案 2402 Mbps，资料 574 Mbps,match,856,3042,match,673,556,conflict,1918,3042,conflict,1627,556,conflict,2402,unknown,
+transfer,AX55,配有 4 个千兆 LAN 口,match,7,match,LAN口 · 通用 · 文案 4 个，资料 4 个,match,1041,3034,match,686,579,match,1751,3034,match,1193,579,match,4,unknown,
+transfer,AX55,配有 4 个千兆 WAN 口,conflict,7,conflict,WAN口 · 通用 · 文案 4 个，资料 1 个,match,822,3034,match,730,579,conflict,1424,3034,conflict,1624,579,conflict,4,unknown,
+transfer,AX55,工作温度上限 40 ℃,match,8,match,工作温度上限 · 通用 · 文案 40 ℃，资料 40 ℃,match,959,3032,match,712,603,match,1686,3032,match,1914,603,match,40,match,
+transfer,AX55,5 GHz 频段标称无线速率 574 Mbps,conflict,7,conflict,标称无线速率 · 5GHz · 文案 574 Mbps，资料 2402 Mbps,match,833,3039,match,732,575,conflict,2449,3039,conflict,1595,575,conflict,574,unknown,
+transfer,AX55,内存容量 512 MB,unknown,0,unknown,字段、条件或句式未支持,match,639,3031,match,832,576,unknown,1158,3031,unknown,1049,576,unknown,,unknown,
+transfer,AX55,机身重量 900 g,unknown,0,unknown,字段、条件或句式未支持,match,1344,3031,match,752,545,unknown,4957,3031,unknown,1671,545,unknown,,unknown,
+transfer,NV2,M.2 2280 版 250GB 顺序读取标称 3000 MB/s,match,2,match,顺序读取 · M.2 2280 250GB · 文案 3000 MB/s，资料 3000 MB/s,match,815,1307,match,942,651,match,1925,1307,conflict,2253,651,match,3000,unknown,
+transfer,NV2,M.2 2280 版 1TB 顺序写入标称 3500 MB/s,conflict,2,conflict,顺序写入 · M.2 2280 1TB · 文案 3500 MB/s，资料 2100 MB/s,match,877,1305,match,1049,649,match,1246,1305,match,1914,649,conflict,3500,unknown,
+transfer,NV2,M.2 2280 版 500GB 耐久度 160 TBW,match,2,match,耐久度 · M.2 2280 500GB · 文案 160 TBW，资料 160 TBW,match,1144,1305,match,1109,649,match,9681,1305,invalid,4181,649,match,160,unknown,
+transfer,NV2,M.2 2280 版 1TB 耐久度 640 TBW,conflict,2,conflict,耐久度 · M.2 2280 1TB · 文案 640 TBW，资料 320 TBW,match,705,1303,invalid,1680,647,conflict,1386,1303,conflict,1059,647,conflict,640,unknown,
+transfer,NV2,M.2 2280 版工作温度上限 85 ℃,conflict,2,conflict,工作温度上限 · M.2 2280 · 文案 85 ℃，资料 70 ℃,match,664,1297,match,658,641,match,1365,1297,match,1379,641,conflict,85,unknown,
+transfer,NV2,M.2 2280 版 500GB 顺序写入标称 2100 MB/s,match,2,match,顺序写入 · M.2 2280 500GB · 文案 2100 MB/s，资料 2100 MB/s,invalid,1481,1307,match,900,651,match,2200,1307,conflict,1627,651,match,2100,unknown,
+transfer,NV2,M.2 2280 版 1TB 随机写入 500000 IOPS,unknown,0,unknown,字段、条件或句式未支持,match,1026,1307,match,883,651,conflict,1561,1307,conflict,2161,651,conflict,,unknown,
+transfer,NV2,M.2 2280 版 250GB 待机功耗 0.2 W,unknown,0,unknown,字段、条件或句式未支持,match,831,1304,match,728,648,conflict,1690,1304,unknown,1304,648,conflict,,unknown,
+unseen,T670,蓝牙开启、降噪开启时音乐播放最长 44 小时,match,2,match,音乐播放最长 · 蓝牙开启、降噪开启 · 文案 2640 min，资料 2640 min,match,671,1604,match,1147,488,invalid,4177,1604,invalid,4435,488,match,44,,0
+unseen,T670,蓝牙开启、降噪开启时音乐播放最长 70 小时,conflict,2,conflict,音乐播放最长 · 蓝牙开启、降噪开启 · 文案 4200 min，资料 2640 min,match,558,1604,match,634,486,conflict,2068,1604,conflict,2133,486,conflict,70,,0
+unseen,T670,重量 0.174 kg,match,2,match,重量 · 通用 · 文案 174.000 g，资料 174 g,match,927,1596,match,893,443,match,1945,1596,match,1713,443,match,174.000,,0
+unseen,T670,驱动单元直径 40 mm,conflict,2,conflict,驱动单元直径 · 通用 · 文案 40 mm，资料 32 mm,match,904,1595,invalid,1531,415,conflict,1905,1595,unknown,1714,415,conflict,40,,0
+unseen,T670,充满电约需两小时,match,2,unknown,字段、条件或句式未支持,match,975,1594,match,1215,478,match,1793,1594,match,1512,478,match,,,1594
+unseen,T670,降噪关闭时通话最长 30 小时,conflict,2,conflict,通话最长 · 降噪关闭 · 文案 1800 min，资料 2340 min,match,924,1600,match,789,484,conflict,4264,1600,conflict,2156,484,conflict,30,,0
+unseen,T670,包装重量 280 g,unknown,0,unknown,字段、条件或句式未支持,match,796,1595,match,937,442,unknown,1626,1595,conflict,2135,442,unknown,,,1595
+unseen,T670,防尘防水等级 IP55,unknown,0,unknown,字段、条件或句式未支持,match,909,1595,match,1097,459,unknown,1302,1595,unknown,1786,459,unknown,,,1595
+unseen,AX23,5 GHz 频段标称无线速率 1201 Mbps,match,6,match,标称无线速率 · 5GHz · 文案 1201 Mbps，资料 1201 Mbps,match,1371,2968,match,815,670,match,1977,2968,match,3406,670,match,1201,,0
+unseen,AX23,2.4 GHz 频段标称无线速率 1201 Mbps,conflict,6,conflict,标称无线速率 · 2.4GHz · 文案 1201 Mbps，资料 574 Mbps,match,719,2970,match,976,462,conflict,2420,2970,conflict,2095,462,conflict,1201,,0
+unseen,AX23,配有 4 个千兆 LAN 口,match,6,match,LAN口 · 通用 · 文案 4 个，资料 4 个,match,773,2962,match,611,522,match,1845,2962,unknown,2609,522,match,4,,0
+unseen,AX23,配有 2 个千兆 WAN 口,conflict,6,conflict,WAN口 · 通用 · 文案 2 个，资料 1 个,match,700,2962,match,883,585,conflict,1698,2962,conflict,1661,585,conflict,2,,0
+unseen,AX23,工作温度上限 40 ℃,match,7,match,工作温度上限 · 通用 · 文案 40 ℃，资料 40 ℃,match,642,2960,match,931,603,match,1853,2960,match,2020,603,match,40,,0
+unseen,AX23,这款路由器的 5 GHz 频段标称最高速率只有 574 Mbps,conflict,6,unknown,字段、条件或句式未支持,match,760,2973,match,817,675,conflict,2492,2973,conflict,2500,675,conflict,,,2973
+unseen,AX23,整机重量 480 g,unknown,0,unknown,字段、条件或句式未支持,match,597,2960,match,747,681,unknown,1223,2960,unknown,2304,681,unknown,,,2960
+unseen,AX23,内存容量 128 MB,unknown,0,unknown,字段、条件或句式未支持,match,1045,2959,unknown,828,582,unknown,4267,2959,unknown,3013,582,unknown,,,2959
+unseen,KC3000,M.2 2280 版 512GB 顺序写入标称 3900 MB/s,match,2,match,顺序写入 · M.2 2280 512GB · 文案 3900 MB/s，资料 3900 MB/s,match,606,1747,match,974,445,match,2067,1747,unknown,1883,445,match,3900,,0
+unseen,KC3000,M.2 2280 版 1024GB 顺序写入标称 7000 MB/s,conflict,2,conflict,顺序写入 · M.2 2280 1024GB · 文案 7000 MB/s，资料 6000 MB/s,match,615,1748,match,677,360,match,2673,1748,match,2645,360,conflict,7000,,0
+unseen,KC3000,M.2 2280 版 1024GB 耐久度 800 TBW,match,3,unknown,无同字段同条件证据,match,866,1746,match,992,444,match,6151,1746,conflict,2702,444,match,,,1746
+unseen,KC3000,M.2 2280 版 2048GB 重量 7 g,conflict,3,conflict,重量 · M.2 2280 2048GB · 文案 7 g，资料 9.7 g,match,533,1740,match,780,423,conflict,2296,1740,conflict,2082,423,conflict,7,,0
+unseen,KC3000,512GB 版本标称顺序读取速度可达每秒 7000 MB,match,2,unknown,字段、条件或句式未支持,match,712,1741,match,1024,623,match,2184,1741,match,2382,623,match,,,1741
+unseen,KC3000,M.2 2280 版工作温度上限 85 ℃,conflict,3,conflict,工作温度上限 · M.2 2280 · 文案 85 ℃，资料 70 ℃,match,661,1737,match,919,435,match,1458,1737,unknown,1342,435,conflict,85,,0
+unseen,KC3000,1024GB 版包装毛重 30 g,unknown,0,unknown,字段、条件或句式未支持,match,611,1733,match,579,686,conflict,2965,1733,conflict,2397,686,conflict,,,1733
+unseen,KC3000,带散热器版本高度 12 mm,unknown,0,unknown,字段、条件或句式未支持,match,811,1728,match,777,483,conflict,2712,1728,conflict,3975,483,conflict,,,1728
