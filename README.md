@@ -6,6 +6,8 @@
 
 [![通用核查示例，降噪开启条件对应的参考行已高亮](docs/images/catalog.png)](https://jieshulei.github.io/evidence-desk-public/)
 
+[版面与参数归属实验](docs/layout.md)　新品牌判对 15/16，为什么仍需逐条复核？查看原页对照和误放案例。
+
 [新品牌测试](docs/blind.md)　模型引用的 0.227 kg 确实在原文里，为什么仍是错的？查看四个新品牌的原文校验与失败案例。
 
 [跨品类实验](docs/categories.md)　同一行写着读取 7000、写入 6000。模型为什么放行了错误文案？查看 9 款产品的逐题对照。

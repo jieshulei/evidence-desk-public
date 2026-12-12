@@ -1,0 +1,32 @@
+match	2	73mm	Height	With clip
+conflict	2	29mm	Height	Without clip
+match	2	170g	Weight	-
+conflict	2	45mm	Depth	With clip
+match	2	78-degree	field of view	-
+conflict	2	30 frames	frames per second	1080p
+unknown	0	-	-	-
+unknown	0	-	-	-
+match	2	75mm	Length	Product Dimensions
+conflict	2	0.065kg	Weight	Product Dimensions
+match	2	104.5mm	Width	Box Dimensions
+conflict	2	20cm	cable	-
+match	2	4	Boxes per Master Carton	-
+conflict	2	29.5mm	Depth	Box Dimensions
+unknown	0	-	-	-
+unknown	0	-	-	-
+match	2	10 Gbps	Bandwidth	-
+conflict	2	12 kbytes	Queue Buffer Memory	-
+match	2	0.49 kg	Weight	-
+conflict	2	40º C	Operating Temperature	-
+match	2	2 year	Power adapter	-
+conflict	2	5 year	Switch:	-
+unknown	0	-	-	-
+unknown	0	-	-	-
+match	2	24 Ohm	Impedance	-
+conflict	2	32 mm	Speaker diameter	-
+match	2	1000 mW	Maximum power	-
+conflict	2	1.2 m	Cable length	-
+match	2	0.227 kg	Gross weight	Packaging dimensions
+conflict	2	1.56 kg	Gross weight	Outer Carton
+unknown	0	-	-	-
+unknown	0	-	-	-

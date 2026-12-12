@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpecGuard · 原页归属实验</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6f5;color:#172f35;font:15px/1.55 system-ui,sans-serif;max-width:1250px;padding:26px 4%;margin:auto}
+header,.bar,.pick{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+b,a{color:#006959}h1{font-size:clamp(23px,4vw,34px);line-height:1.25;margin:24px 0 10px}h2{font-size:20px;margin:10px 0}p{margin:7px 0;color:#435b61}small{display:block;color:#566d72}section{background:#fff;border:1px solid #d9e2df;border-radius:14px;padding:18px;margin:16px 0}
+select,button{font:inherit;border-radius:8px;border:1px solid #b4c7c3;background:white;padding:8px;color:inherit;cursor:pointer;max-width:100%}button{background:#006758;color:white;border:none;padding:9px 15px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:10px 0}
+th,td{text-align:right;padding:8px 5px;border-bottom:1px solid #dde7e6}th{color:#496267;font-weight:500}td:first-child,th:first-child{text-align:left}tr.active{background:#e3f4ef}
+#question{min-width:0;flex:1}.compare{display:grid;gap:20px;grid-template-columns:2fr 3fr;margin-top:16px}.side{min-width:0}.note{background:#eef4f4;padding:12px;border-radius:8px;margin:12px 0;overflow-wrap:anywhere}
+.bad{color:#a43a14}.ok{color:#006959}#frame{position:relative;line-height:0}img{width:100%;display:block}.tag{position:absolute;outline:2px solid #007470;background:#19d7b64a}.value{outline-color:#cd5406;background:#ffaf0040}#viewport{max-height:720px;overflow:auto;border:1px solid #cdd9d8;margin-top:10px}#frame.zoom{width:175%}#frame.zoom img{width:100%}
+@media(max-width:720px){body{padding:14px 3%;font-size:14px}section{padding:11px}th,td{font-size:12px;padding:7px 2px}#question{flex-basis:100%}.compare{grid-template-columns:1fr;gap:10px}h2{font-size:17px}.bar select{width:100%}#frame.zoom{width:265%}}
+</style>
+<header><b>SpecGuard　/　原页归属实验</b><small>本地回放 · 10 个品牌 · 80 条文案</small></header>
+<h1>这个数，究竟属于哪一款产品？</h1>
+<p>先看判定，再看原页。绿色框标出程序关联的表头或条件，橙色框标出模型选中的内容。选错的证据也按原样显示。</p>
+<section><div class="bar"><select id="group" aria-label="样本组"><option value="fresh">第二轮新品牌 · 东芝 / 合勤</option><option value="novel">第一轮新品牌 · 四个品牌</option><option value="blind">旧版回归 · 四个品牌</option></select>
+<select id="size" aria-label="模型"><option value="4">Qwen3 · 4B</option><option value="8">Qwen3 · 8B</option></select></div><p id="summary"></p>
+<table><thead><tr><th>方法</th><th>判对</th><th>证据<br>齐全</th><th>选对<br>证据</th><th>两者<br>皆对</th><th>误放</th><th>复核</th></tr></thead><tbody id="scores"></tbody></table>
+<small id="def"></small></section>
+<section><div class="pick"><b id="count"></b><select id="question" aria-label="选题"></select><button id="next">下一题 →</button></div>
+<div class="compare"><div class="side"><select id="arm" aria-label="审核方法"></select><h2 id="title"></h2>
+<div id="verdict"></div><div class="note"><b>参考依据</b><p id="gold"></p></div>
+<div class="note"><b>模型实际选择</b><p id="picked"></p><small id="why"></small></div>
+<p id="details"></p><a id="pdf" target="_blank" rel="noopener">查看厂商 PDF ↗</a></div>
+<div class="side"><div class="bar"><b id="page"></b><button id="zoom">放大 / 还原</button></div>
+<div id="viewport"><div id="frame"><img id="sheet" alt="厂商规格原页"></div></div><small>框选仅表示程序关联的位置。平铺文本没有坐标。未选择证据时优先显示参考页。</small></div></div></section>
+<script>
+const {rows,products}=/*DATA*/null;
+const $=id=>document.getElementById(id),arms={flat:'平铺全文',plain:'仅数字块',layout:'版面一版',masked:'遮值换算',v2:'版面二版'},labels={match:'一致',conflict:'冲突',unknown:'待复核',invalid:'无效'};
+let batch;
+function load(){
+const g=$('group').value;if(g==='fresh')$('size').value='4';$('size').disabled=g==='fresh';
+batch=rows.filter(r=>r.group===g&&r.model===$('size').value);
+$('summary').textContent={fresh:'二版冻结后另找两个品牌，仅测试 4B。二版事后核对选中 9/12 个正确单元格，完整归属为 0/12。东芝取原册第 20–23 页。',novel:'一版冻结后首次测试。二版已参考这些文件的解析失败，属于修复回测。',blind:'旧案例用于开发和回归。二版仅跑 4B。'}[g];
+const methods=Object.keys(arms).filter(k=>batch.some(r=>r.arm===k));
+$('arm').replaceChildren();$('scores').replaceChildren();
+methods.forEach(k=>{const a=batch.filter(r=>r.arm===k),n=fn=>a.filter(fn).length,tr=$('scores').insertRow();tr.dataset.arm=k;$('arm').add(new Option(arms[k],k));[arms[k],n(r=>r.correct),n(r=>r.available),n(r=>r.hit),n(r=>r.grounded),n(r=>r.gold!=='match'&&r.label==='match'),n(r=>['unknown','invalid'].includes(r.label))].forEach(t=>tr.insertCell().textContent=t)});
+$('arm').value=methods.includes('v2')?'v2':'layout';
+const qs=batch.filter(r=>r.arm==='flat');$('def').textContent='共 '+qs.length+' 题。证据三列只计有依据的 '+qs.filter(r=>r.page).length+' 题，按同一条记录内页码、字段、条件和数值同时命中打分。误放指冲突或缺证被判为一致。缺证转复核计对。';
+$('question').replaceChildren();qs.forEach(r=>$('question').add(new Option(products[r.product].model+' · '+r.claim,r.id)));
+$('question').selectedIndex=g==='blind'?9:1;draw()}
+function draw(){
+const r=batch.find(a=>a.id===+$('question').value&&a.arm===$('arm').value),d=products[r.product],off=d.offset||0;
+$('count').textContent=r.id+' / '+$('question').length;
+for(const t of $('scores').rows)t.classList.toggle('active',t.dataset.arm===r.arm);
+$('title').textContent=d.model+'　'+r.claim;
+$('verdict').textContent='参考 · '+(r.page?labels[r.gold]:'缺证')+'　模型 · '+labels[r.label];
+$('verdict').className=r.correct?'ok':'bad';
+$('gold').textContent=r.page?['PDF 第 '+(r.page+off)+' 页',r.owner,r.field,r.value].filter(x=>x!=='-').join(' · '):'本版资料中未找到依据';
+$('picked').textContent=r.source||'没有选择原文';
+$('why').textContent=r.note||r.reason||'';
+$('details').textContent=!r.page?'没有指定的正确证据行。':r.hit?'命中指定证据。':r.available?'资料已恢复该证据，但模型没有选中。':'没有单条记录同时包含指定的字段、条件和数值。';
+$('pdf').href=d.url+(r.page?'#page='+(r.page+off):'');
+let p=r.selected_page||r.page||+Object.keys(d.images)[0];$('page').textContent='原册第 '+(p+off)+' 页';
+$('frame').classList.remove('zoom');$('sheet').src=d.images[p];
+$('frame').querySelectorAll('.tag').forEach(e=>e.remove());
+const [w,h]=d.sizes[p];r.boxes.forEach((b,i)=>{const el=document.createElement('div');el.className=i===r.boxes.length-1?'tag value':'tag';el.title=b.text;Object.assign(el.style,{left:100*b.x/w+'%',top:100*b.y/h+'%',width:100*b.w/w+'%',height:100*b.h/h+'%'});$('frame').append(el)});
+$('viewport').scrollTo(0,0)}
+$('zoom').onclick=()=>{$('frame').classList.toggle('zoom');const v=$('frame').querySelector('.value');if(v)$('viewport').scrollTo(Math.max(0,v.offsetLeft-$('viewport').clientWidth/2),Math.max(0,v.offsetTop-170))};
+$('group').onchange=$('size').onchange=load;$('arm').onchange=$('question').onchange=draw;
+$('next').onclick=()=>{$('question').selectedIndex=($('question').selectedIndex+1)%$('question').length;draw()};load()
+</script></html>

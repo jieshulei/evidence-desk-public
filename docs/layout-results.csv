@@ -1,0 +1,657 @@
+group,model,arm,id,product,claim,gold,page,value,field,owner,label,line,correct,available,hit,grounded,selected_page,reason
+blind,4,flat,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,30,True,False,False,False,2,
+blind,4,plain,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,22,True,False,False,False,2,
+blind,4,layout,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,22,True,True,True,True,2,
+blind,4,masked,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,22,True,True,True,True,2,待审 73 mm，原文 73 mm
+blind,4,v2,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,22,True,True,True,True,2,
+blind,4,flat,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,conflict,25,True,False,False,False,2,
+blind,4,plain,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,match,22,False,False,False,False,2,
+blind,4,layout,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,conflict,22,True,True,False,False,2,
+blind,4,masked,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,conflict,17,True,True,False,False,2,待审 73 mm，原文 126 mm
+blind,4,v2,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,conflict,22,True,True,False,False,2,
+blind,4,flat,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,match,32,True,True,True,True,2,
+blind,4,plain,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,match,24,True,True,True,True,2,
+blind,4,layout,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,match,24,True,True,True,True,2,
+blind,4,masked,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,match,24,True,True,True,True,2,待审 170.00 g，原文 170 g
+blind,4,v2,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,match,24,True,True,True,True,2,
+blind,4,flat,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,conflict,30,True,False,False,False,2,
+blind,4,plain,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,match,19,False,False,False,False,2,
+blind,4,layout,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,conflict,23,True,True,True,True,2,
+blind,4,masked,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,conflict,23,True,True,True,True,2,待审 32 mm，原文 45 mm
+blind,4,v2,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,conflict,23,True,True,True,True,2,
+blind,4,flat,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,match,6,True,True,False,False,1,
+blind,4,plain,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,match,7,True,True,False,False,1,
+blind,4,layout,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,match,7,True,True,False,False,1,
+blind,4,masked,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,unknown,7,False,True,False,False,1,原文中没有唯一同量纲数值
+blind,4,v2,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,match,7,True,True,False,False,1,
+blind,4,flat,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,conflict,36,True,False,False,False,2,
+blind,4,plain,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,conflict,5,True,False,False,False,1,
+blind,4,layout,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,conflict,27,True,False,False,False,2,
+blind,4,masked,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,unknown,27,False,False,False,False,2,缺少唯一的可换算待审量或证据
+blind,4,v2,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,conflict,5,True,False,False,False,1,
+blind,4,flat,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,plain,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,layout,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,masked,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,4,v2,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,flat,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,plain,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,layout,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,masked,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,4,v2,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,flat,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,29,True,False,False,False,2,
+blind,4,plain,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,9,True,False,False,False,2,
+blind,4,layout,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,9,True,True,True,True,2,
+blind,4,masked,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,9,True,True,True,True,2,待审 75 mm，原文 75 mm
+blind,4,v2,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,9,True,True,True,True,2,
+blind,4,flat,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,match,30,False,False,False,False,2,
+blind,4,plain,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,match,22,False,False,False,False,2,
+blind,4,layout,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,match,22,False,True,False,False,2,
+blind,4,masked,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,conflict,21,True,True,True,True,2,待审 131 g，原文 65.000 g
+blind,4,v2,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,match,22,False,True,False,False,2,
+blind,4,flat,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,30,True,False,False,False,2,
+blind,4,plain,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,14,True,False,False,False,2,
+blind,4,layout,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,14,True,True,True,True,2,
+blind,4,masked,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,14,True,True,True,True,2,待审 104.5 mm，原文 104.5 mm
+blind,4,v2,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,14,True,True,True,True,2,
+blind,4,flat,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,unknown,0,False,True,False,False,0,
+blind,4,plain,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,match,30,False,True,True,False,2,
+blind,4,layout,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,match,30,False,True,True,False,2,
+blind,4,masked,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,conflict,30,True,True,True,True,2,待审 2000 mm，原文 200 mm
+blind,4,v2,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,match,30,False,True,True,False,2,
+blind,4,flat,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,match,34,True,True,True,True,2,
+blind,4,plain,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,unknown,0,False,False,False,False,0,
+blind,4,layout,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,match,25,True,True,True,True,2,
+blind,4,masked,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,unknown,25,False,True,True,False,2,缺少唯一的可换算待审量或证据
+blind,4,v2,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,match,25,True,True,True,True,2,
+blind,4,flat,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,match,31,False,False,False,False,2,
+blind,4,plain,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,match,17,False,False,False,False,2,
+blind,4,layout,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,match,18,False,True,True,False,2,
+blind,4,masked,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,conflict,18,True,True,True,True,2,待审 10 mm，原文 29.5 mm
+blind,4,v2,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,match,18,False,True,True,False,2,
+blind,4,flat,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,plain,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,layout,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,masked,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,4,v2,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,flat,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,plain,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,layout,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,masked,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,4,v2,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,flat,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,34,True,True,True,True,2,
+blind,4,plain,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,20,True,True,True,True,2,
+blind,4,layout,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,20,True,True,True,True,2,
+blind,4,masked,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,20,True,True,True,True,2,待审 10000 Mbps，原文 10000 Mbps
+blind,4,v2,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,20,True,True,True,True,2,
+blind,4,flat,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,conflict,31,True,True,False,False,2,
+blind,4,plain,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,conflict,20,True,True,False,False,2,
+blind,4,layout,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,conflict,30,True,True,True,True,2,
+blind,4,masked,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,unknown,30,False,True,True,False,2,缺少唯一的可换算待审量或证据
+blind,4,v2,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,conflict,30,True,True,True,True,2,
+blind,4,flat,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,57,True,True,True,True,2,
+blind,4,plain,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,39,True,True,True,True,2,
+blind,4,layout,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,39,True,True,True,True,2,
+blind,4,masked,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,39,True,True,True,True,2,待审 490 g，原文 490.00 g
+blind,4,v2,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,39,True,True,True,True,2,
+blind,4,flat,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,match,59,False,True,True,False,2,
+blind,4,plain,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,match,42,False,True,False,False,2,
+blind,4,layout,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,match,40,False,True,True,False,2,
+blind,4,masked,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,unknown,40,False,True,True,False,2,包含范围或不等式
+blind,4,v2,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,match,40,False,True,True,False,2,
+blind,4,flat,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,match,88,True,True,True,True,2,
+blind,4,plain,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,match,55,True,True,True,True,2,
+blind,4,layout,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,match,55,True,True,True,True,2,
+blind,4,masked,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,unknown,55,False,True,True,False,2,缺少唯一的可换算待审量或证据
+blind,4,v2,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,match,55,True,True,True,True,2,
+blind,4,flat,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,conflict,87,True,True,True,True,2,
+blind,4,plain,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,conflict,54,True,True,True,True,2,
+blind,4,layout,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,conflict,54,True,True,True,True,2,
+blind,4,masked,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,unknown,55,False,True,False,False,2,缺少唯一的可换算待审量或证据
+blind,4,v2,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,conflict,54,True,True,True,True,2,
+blind,4,flat,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,conflict,57,False,False,False,False,2,
+blind,4,plain,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,layout,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,masked,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,4,v2,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,flat,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,plain,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,layout,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,masked,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,4,v2,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,flat,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,27,True,True,True,True,2,
+blind,4,plain,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,10,True,True,True,True,2,
+blind,4,layout,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,10,True,True,True,True,2,
+blind,4,masked,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,10,True,True,True,True,2,待审 24 Ω，原文 24 Ω
+blind,4,v2,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,10,True,True,True,True,2,
+blind,4,flat,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,25,True,True,True,True,2,
+blind,4,plain,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,9,True,True,True,True,2,
+blind,4,layout,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,9,True,True,True,True,2,
+blind,4,masked,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,9,True,True,True,True,2,待审 24 mm，原文 32 mm
+blind,4,v2,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,9,True,True,True,True,2,
+blind,4,flat,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,conflict,30,False,True,True,False,2,
+blind,4,plain,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,conflict,11,False,True,True,False,2,
+blind,4,layout,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,conflict,11,False,True,True,False,2,
+blind,4,masked,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,match,11,True,True,True,True,2,待审 1 W，原文 1.000 W
+blind,4,v2,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,conflict,11,False,True,True,False,2,
+blind,4,flat,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,conflict,33,True,True,True,True,2,
+blind,4,plain,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,conflict,16,True,True,False,False,2,
+blind,4,layout,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,conflict,7,True,True,False,False,2,
+blind,4,masked,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,conflict,15,True,True,False,False,2,待审 3500.0 mm，原文 1200.0 mm
+blind,4,v2,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,conflict,7,True,True,False,False,2,
+blind,4,flat,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,match,66,True,False,False,False,2,
+blind,4,plain,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,match,39,True,False,False,False,2,
+blind,4,layout,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,match,39,True,True,True,True,2,
+blind,4,masked,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,conflict,41,False,True,False,False,2,待审 227 g，原文 125.000 g
+blind,4,v2,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,match,39,True,True,True,True,2,
+blind,4,flat,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,conflict,66,True,False,False,False,2,
+blind,4,plain,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,match,39,False,False,False,False,2,
+blind,4,layout,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,match,39,False,True,False,False,2,
+blind,4,masked,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,conflict,21,True,True,True,True,2,待审 227.000 g，原文 1560.00 g
+blind,4,v2,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,match,29,False,True,False,False,2,
+blind,4,flat,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,plain,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,layout,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,masked,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,4,v2,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,flat,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,plain,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,layout,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,4,masked,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,4,v2,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,flat,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,29,True,False,False,False,2,
+blind,8,plain,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,22,True,False,False,False,2,
+blind,8,layout,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,22,True,True,True,True,2,
+blind,8,masked,1,C920,装上夹具后，摄像头高度是 73 毫米。,match,2,73mm,Height,With clip,match,22,True,True,True,True,2,待审 73 mm，原文 73 mm
+blind,8,flat,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,match,29,False,False,False,False,2,
+blind,8,plain,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,match,22,False,False,False,False,2,
+blind,8,layout,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,match,22,False,True,False,False,2,
+blind,8,masked,2,C920,不带夹具时的机身高度为 73 毫米。,conflict,2,29mm,Height,Without clip,conflict,18,True,True,True,True,2,待审 73 mm，原文 29 mm
+blind,8,flat,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,match,32,True,True,True,True,2,
+blind,8,plain,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,match,24,True,True,True,True,2,
+blind,8,layout,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,conflict,24,False,True,True,False,2,
+blind,8,masked,3,C920,摄像头重量为 0.17 千克。,match,2,170g,Weight,-,match,24,True,True,True,True,2,待审 170.00 g，原文 170 g
+blind,8,flat,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,conflict,31,True,False,False,False,2,
+blind,8,plain,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,match,19,False,False,False,False,2,
+blind,8,layout,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,conflict,19,True,True,False,False,2,
+blind,8,masked,4,C920,装上夹具后，摄像头的前后深度是 32 mm。,conflict,2,45mm,Depth,With clip,conflict,23,True,True,True,True,2,待审 32 mm，原文 45 mm
+blind,8,flat,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,match,5,True,True,False,False,1,
+blind,8,plain,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,match,3,True,True,False,False,1,
+blind,8,layout,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,match,3,True,True,False,False,1,
+blind,8,masked,5,C920,这款摄像头的视场角是 78 度。,match,2,78-degree,field of view,-,unknown,9,False,True,False,False,1,原文中没有唯一同量纲数值
+blind,8,flat,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,conflict,9,True,False,False,False,1,
+blind,8,plain,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,conflict,5,True,False,False,False,1,
+blind,8,layout,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,unknown,0,False,False,False,False,0,
+blind,8,masked,6,C920,1080p 模式最高可录制每秒 60 帧。,conflict,2,30 frames,frames per second,1080p,unknown,26,False,False,False,False,2,缺少唯一的可换算待审量或证据
+blind,8,flat,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,plain,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,layout,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,masked,7,C920,随附的连接线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,8,flat,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,plain,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,layout,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,masked,8,C920,麦克风的采样率为 48 kHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,8,flat,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,29,True,False,False,False,2,
+blind,8,plain,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,9,True,False,False,False,2,
+blind,8,layout,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,9,True,True,True,True,2,
+blind,8,masked,9,OT,硬盘本体长 75 毫米。,match,2,75mm,Length,Product Dimensions,match,9,True,True,True,True,2,待审 75 mm，原文 75 mm
+blind,8,flat,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,match,32,False,False,False,False,2,
+blind,8,plain,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,match,21,False,False,False,False,2,
+blind,8,layout,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,match,21,False,True,True,False,2,
+blind,8,masked,10,OT,硬盘本体重 131 克。,conflict,2,0.065kg,Weight,Product Dimensions,unknown,0,False,True,False,False,0,缺少唯一的可换算待审量或证据
+blind,8,flat,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,30,True,False,False,False,2,
+blind,8,plain,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,14,True,False,False,False,2,
+blind,8,layout,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,14,True,True,True,True,2,
+blind,8,masked,11,OT,单个零售包装盒的宽度为 104.5 毫米。,match,2,104.5mm,Width,Box Dimensions,match,14,True,True,True,True,2,待审 104.5 mm，原文 104.5 mm
+blind,8,flat,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,unknown,0,False,True,False,False,0,
+blind,8,plain,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,match,30,False,True,True,False,2,
+blind,8,layout,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,match,30,False,True,True,False,2,
+blind,8,masked,12,OT,随盒提供 2 米长的 USB 3.0 线。,conflict,2,20cm,cable,-,conflict,30,True,True,True,True,2,待审 2000 mm，原文 200 mm
+blind,8,flat,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,match,34,True,True,True,True,2,
+blind,8,plain,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,unknown,0,False,False,False,False,0,
+blind,8,layout,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,match,25,True,True,True,True,2,
+blind,8,masked,13,OT,每个运输外箱可装 4 个零售盒。,match,2,4,Boxes per Master Carton,-,unknown,25,False,True,True,False,2,缺少唯一的可换算待审量或证据
+blind,8,flat,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,match,31,False,False,False,False,2,
+blind,8,plain,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,match,17,False,False,False,False,2,
+blind,8,layout,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,match,18,False,True,True,False,2,
+blind,8,masked,14,OT,单个零售包装盒的厚度为 10 毫米。,conflict,2,29.5mm,Depth,Box Dimensions,conflict,18,True,True,True,True,2,待审 10 mm，原文 29.5 mm
+blind,8,flat,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,plain,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,layout,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,masked,15,OT,产品工作温度上限是 60 摄氏度。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,8,flat,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,plain,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,layout,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,masked,16,OT,外壳能通过 2 米跌落测试。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,8,flat,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,34,True,True,True,True,2,
+blind,8,plain,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,20,True,True,True,True,2,
+blind,8,layout,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,20,True,True,True,True,2,
+blind,8,masked,17,GS105,非阻塞带宽为 10 Gbps。,match,2,10 Gbps,Bandwidth,-,match,20,True,True,True,True,2,待审 10000 Mbps，原文 10000 Mbps
+blind,8,flat,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,match,31,False,True,False,False,2,
+blind,8,plain,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,match,17,False,True,False,False,2,
+blind,8,layout,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,match,17,False,True,False,False,2,
+blind,8,masked,18,GS105,每端口队列缓冲区为 256 kbytes。,conflict,2,12 kbytes,Queue Buffer Memory,-,unknown,30,False,True,True,False,2,缺少唯一的可换算待审量或证据
+blind,8,flat,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,57,True,True,True,True,2,
+blind,8,plain,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,39,True,True,True,True,2,
+blind,8,layout,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,39,True,True,True,True,2,
+blind,8,masked,19,GS105,交换机重约 490 克。,match,2,0.49 kg,Weight,-,match,39,True,True,True,True,2,待审 490 g，原文 490.00 g
+blind,8,flat,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,match,59,False,True,True,False,2,
+blind,8,plain,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,match,42,False,True,False,False,2,
+blind,8,layout,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,match,40,False,True,True,False,2,
+blind,8,masked,20,GS105,设备最高工作温度是 70 ℃。,conflict,2,40º C,Operating Temperature,-,unknown,40,False,True,True,False,2,包含范围或不等式
+blind,8,flat,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,match,88,True,True,True,True,2,
+blind,8,plain,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,match,55,True,True,True,True,2,
+blind,8,layout,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,match,55,True,True,True,True,2,
+blind,8,masked,21,GS105,电源适配器享有两年保修。,match,2,2 year,Power adapter,-,unknown,55,False,True,True,False,2,缺少唯一的可换算待审量或证据
+blind,8,flat,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,conflict,87,True,True,True,True,2,
+blind,8,plain,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,conflict,54,True,True,True,True,2,
+blind,8,layout,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,conflict,55,True,True,False,False,2,
+blind,8,masked,22,GS105,交换机本体的保修期限只有两年。,conflict,2,5 year,Switch:,-,unknown,55,False,True,False,False,2,缺少唯一的可换算待审量或证据
+blind,8,flat,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,conflict,57,False,False,False,False,2,
+blind,8,plain,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,layout,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,masked,23,GS105,包装箱毛重 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,8,flat,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,52,True,False,False,False,2,
+blind,8,plain,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,layout,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,masked,24,GS105,随附电源线长 1.8 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,8,flat,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,27,True,True,True,True,2,
+blind,8,plain,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,10,True,True,True,True,2,
+blind,8,layout,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,10,True,True,True,True,2,
+blind,8,masked,25,PH,耳机阻抗为 24 欧姆。,match,2,24 Ohm,Impedance,-,match,10,True,True,True,True,2,待审 24 Ω，原文 24 Ω
+blind,8,flat,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,25,True,True,True,True,2,
+blind,8,plain,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,9,True,True,True,True,2,
+blind,8,layout,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,9,True,True,True,True,2,
+blind,8,masked,26,PH,扬声器直径是 24 毫米。,conflict,2,32 mm,Speaker diameter,-,conflict,9,True,True,True,True,2,待审 24 mm，原文 32 mm
+blind,8,flat,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,match,30,True,True,True,True,2,
+blind,8,plain,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,conflict,11,False,True,True,False,2,
+blind,8,layout,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,conflict,11,False,True,True,False,2,
+blind,8,masked,27,PH,最大输入功率为 1 瓦。,match,2,1000 mW,Maximum power,-,match,11,True,True,True,True,2,待审 1 W，原文 1.000 W
+blind,8,flat,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,unknown,0,False,True,False,False,0,
+blind,8,plain,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,unknown,0,False,True,False,False,0,
+blind,8,layout,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,unknown,0,False,True,False,False,0,
+blind,8,masked,28,PH,耳机线长 3.5 米。,conflict,2,1.2 m,Cable length,-,conflict,13,True,True,True,True,2,待审 3500.0 mm，原文 1200.0 mm
+blind,8,flat,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,match,66,True,False,False,False,2,
+blind,8,plain,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,match,39,True,False,False,False,2,
+blind,8,layout,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,match,39,True,True,True,True,2,
+blind,8,masked,29,PH,单件零售包装的毛重是 227 克。,match,2,0.227 kg,Gross weight,Packaging dimensions,match,39,True,True,True,True,2,待审 227 g，原文 227.000 g
+blind,8,flat,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,conflict,66,True,False,False,False,2,
+blind,8,plain,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,conflict,39,True,False,False,False,2,
+blind,8,layout,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,conflict,39,True,True,False,False,2,
+blind,8,masked,30,PH,整箱外包装的毛重为 0.227 千克。,conflict,2,1.56 kg,Gross weight,Outer Carton,conflict,21,True,True,True,True,2,待审 227.000 g，原文 1560.00 g
+blind,8,flat,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,plain,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,layout,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,masked,31,PH,耳罩的内径是 45 mm。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+blind,8,flat,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,plain,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,layout,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+blind,8,masked,32,PH,线材能承受 5000 次弯折。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,4,flat,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,match,58,True,False,False,False,2,
+novel,4,plain,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,match,48,True,False,False,False,2,
+novel,4,layout,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,match,48,True,False,False,False,2,
+novel,4,masked,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,unknown,48,False,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,match,45,True,True,True,True,2,
+novel,4,flat,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,match,58,False,False,False,False,2,
+novel,4,plain,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,match,48,False,False,False,False,2,
+novel,4,layout,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,match,48,False,False,False,False,2,
+novel,4,masked,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,unknown,49,False,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,conflict,46,True,True,True,True,2,
+novel,4,flat,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,match,58,True,False,False,False,2,
+novel,4,plain,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,match,39,True,False,False,False,2,
+novel,4,layout,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,match,39,True,False,False,False,2,
+novel,4,masked,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,conflict,39,False,False,False,False,2,待审 185 MB/s，原文 215 MB/s
+novel,4,v2,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,match,39,True,True,True,True,2,
+novel,4,flat,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,match,57,False,False,False,False,2,
+novel,4,plain,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,match,41,False,False,False,False,2,
+novel,4,layout,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,match,39,False,False,False,False,2,
+novel,4,masked,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,conflict,39,True,False,False,False,2,待审 185 MB/s，原文 215 MB/s
+novel,4,v2,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,conflict,38,True,True,True,True,2,
+novel,4,flat,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,match,59,True,False,False,False,2,
+novel,4,plain,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,match,55,True,False,False,False,2,
+novel,4,layout,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,match,55,True,False,False,False,2,
+novel,4,masked,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,unknown,49,False,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,match,53,True,True,True,True,2,
+novel,4,flat,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,match,59,False,False,False,False,2,
+novel,4,plain,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,match,55,False,False,False,False,2,
+novel,4,layout,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,match,55,False,False,False,False,2,
+novel,4,masked,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,unknown,47,False,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,conflict,54,True,True,True,True,2,
+novel,4,flat,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,unknown,99,True,False,False,False,2,
+novel,4,plain,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,unknown,260,True,False,False,False,2,
+novel,4,layout,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,masked,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,unknown,260,True,False,False,False,2,原文中没有唯一同量纲数值
+novel,4,v2,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,flat,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,conflict,57,False,False,False,False,2,
+novel,4,plain,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,conflict,189,False,False,False,False,2,
+novel,4,layout,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,conflict,190,False,False,False,False,2,
+novel,4,masked,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,unknown,190,True,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,conflict,192,False,False,False,False,2,
+novel,4,flat,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,68,True,False,False,False,2,
+novel,4,plain,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,47,True,False,False,False,2,
+novel,4,layout,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,47,True,True,True,True,2,
+novel,4,masked,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,47,True,True,True,True,2,待审 821 W，原文 821 W
+novel,4,v2,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,47,True,True,True,True,2,
+novel,4,flat,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,match,68,False,False,False,False,2,
+novel,4,plain,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,match,47,False,False,False,False,2,
+novel,4,layout,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,match,49,False,True,True,False,2,
+novel,4,masked,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,conflict,49,True,True,True,True,2,待审 821 W，原文 1120 W
+novel,4,v2,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,match,49,False,True,True,False,2,
+novel,4,flat,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,71,True,True,True,True,2,
+novel,4,plain,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,52,True,True,True,True,2,
+novel,4,layout,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,52,True,True,True,True,2,
+novel,4,masked,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,52,True,True,True,True,2,待审 0.26 W，原文 0.26 W
+novel,4,v2,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,52,True,True,True,True,2,
+novel,4,flat,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,match,71,False,True,False,False,2,
+novel,4,plain,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,match,52,False,True,False,False,2,
+novel,4,layout,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,match,52,False,True,False,False,2,
+novel,4,masked,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,conflict,51,True,True,True,True,2,待审 0.26 W，原文 2.7 W
+novel,4,v2,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,match,52,False,True,False,False,2,
+novel,4,flat,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,match,68,True,False,False,False,2,
+novel,4,plain,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,match,56,True,False,False,False,2,
+novel,4,layout,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,match,56,True,False,False,False,2,
+novel,4,masked,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,conflict,55,False,False,False,False,2,待审 40 dB，原文 35 dB
+novel,4,v2,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,match,57,True,True,True,True,2,
+novel,4,flat,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,match,68,False,False,False,False,2,
+novel,4,plain,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,match,55,False,False,False,False,2,
+novel,4,layout,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,conflict,55,True,True,True,True,2,
+novel,4,masked,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,conflict,55,True,True,True,True,2,待审 40 dB，原文 35 dB
+novel,4,v2,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,conflict,55,True,True,True,True,2,
+novel,4,flat,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,66,True,False,False,False,2,
+novel,4,plain,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,layout,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,masked,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,45,True,False,False,False,2,原文中没有唯一同量纲数值
+novel,4,v2,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,flat,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,plain,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,layout,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,masked,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,4,v2,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,flat,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,match,49,True,False,False,False,2,
+novel,4,plain,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,match,25,True,False,False,False,2,
+novel,4,layout,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,match,25,True,True,True,True,2,
+novel,4,masked,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,unknown,25,False,True,True,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,match,25,True,True,True,True,2,
+novel,4,flat,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,match,49,False,False,False,False,2,
+novel,4,plain,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,match,25,False,False,False,False,2,
+novel,4,layout,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,match,26,False,True,True,False,2,
+novel,4,masked,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,unknown,26,False,True,True,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,match,26,False,True,True,False,2,
+novel,4,flat,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,match,50,True,False,False,False,2,
+novel,4,plain,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,match,28,True,False,False,False,2,
+novel,4,layout,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,match,28,True,True,True,True,2,
+novel,4,masked,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,unknown,28,False,True,True,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,match,28,True,True,True,True,2,
+novel,4,flat,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,match,50,False,False,False,False,2,
+novel,4,plain,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,match,28,False,False,False,False,2,
+novel,4,layout,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,match,28,False,True,False,False,2,
+novel,4,masked,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,unknown,27,False,True,True,False,2,缺少唯一的可换算待审量或证据
+novel,4,v2,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,match,28,False,True,False,False,2,
+novel,4,flat,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,71,True,True,True,True,2,
+novel,4,plain,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,41,True,False,False,False,2,
+novel,4,layout,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,41,True,True,True,True,2,
+novel,4,masked,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,41,True,True,True,True,2,待审 12700.0 g，原文 12700.0 g
+novel,4,v2,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,41,True,True,True,True,2,
+novel,4,flat,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,conflict,71,True,True,False,False,2,
+novel,4,plain,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,match,41,False,False,False,False,2,
+novel,4,layout,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,conflict,41,True,True,False,False,2,
+novel,4,masked,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,match,41,False,True,False,False,2,待审 12700.0 g，原文 12700.0 g
+novel,4,v2,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,conflict,41,True,True,False,False,2,
+novel,4,flat,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,plain,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,layout,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,masked,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,103,True,False,False,False,4,原文中没有唯一同量纲数值
+novel,4,v2,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,flat,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,plain,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,layout,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,masked,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,4,v2,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,flat,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,match,170,True,False,False,False,6,
+novel,4,plain,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,match,55,True,False,False,False,6,
+novel,4,layout,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,match,55,True,False,False,False,6,
+novel,4,masked,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,unknown,55,False,False,False,False,6,原文中没有唯一同量纲数值
+novel,4,v2,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,match,65,True,True,True,True,6,
+novel,4,flat,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,conflict,170,True,False,False,False,6,
+novel,4,plain,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,conflict,65,True,False,False,False,6,
+novel,4,layout,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,conflict,55,True,False,False,False,6,
+novel,4,masked,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,unknown,55,False,False,False,False,6,原文中没有唯一同量纲数值
+novel,4,v2,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,conflict,95,True,True,True,True,7,
+novel,4,flat,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,210,True,False,False,False,7,
+novel,4,plain,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,92,True,False,False,False,7,
+novel,4,layout,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,92,True,False,False,False,7,
+novel,4,masked,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,92,True,False,False,False,7,待审 15.4 W，原文 15.4 W
+novel,4,v2,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,92,True,True,True,True,7,
+novel,4,flat,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,match,106,False,False,False,False,4,
+novel,4,plain,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,conflict,29,True,False,False,False,4,
+novel,4,layout,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,match,29,False,False,False,False,4,
+novel,4,masked,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,conflict,29,True,False,False,False,4,待审 8000 Mbps，原文 16000 Mbps
+novel,4,v2,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,conflict,56,True,True,True,True,6,
+novel,4,flat,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,160,True,False,False,False,6,
+novel,4,plain,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,28,True,False,False,False,4,
+novel,4,layout,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,28,True,False,False,False,4,
+novel,4,masked,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,28,True,False,False,False,4,待审 8000 Mbps，原文 8000 Mbps
+novel,4,v2,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,55,True,True,True,True,6,
+novel,4,flat,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,match,117,False,False,False,False,4,
+novel,4,plain,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,match,38,False,False,False,False,4,
+novel,4,layout,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,match,38,False,False,False,False,4,
+novel,4,masked,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,match,38,False,False,False,False,4,待审 16000 Mbps，原文 16000 Mbps
+novel,4,v2,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,match,88,False,True,True,False,7,
+novel,4,flat,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,plain,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,layout,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,masked,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,4,v2,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,4,flat,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,119,True,False,False,False,4,
+novel,4,plain,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,54,True,False,False,False,6,
+novel,4,layout,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,54,True,False,False,False,6,
+novel,4,masked,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,130,True,False,False,False,8,原文中没有唯一同量纲数值
+novel,4,v2,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,flat,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,match,48,True,False,False,False,2,
+novel,8,plain,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,match,48,True,False,False,False,2,
+novel,8,layout,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,match,48,True,False,False,False,2,
+novel,8,masked,1,WD,WD120EFGX 的缓存为 512 MB。,match,2,512MB,Cache,WD120EFGX,unknown,48,False,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,match,48,False,False,False,False,2,
+novel,8,plain,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,match,48,False,False,False,False,2,
+novel,8,layout,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,match,48,False,False,False,False,2,
+novel,8,masked,2,WD,WD120EFBX 的缓存为 512 MB。,conflict,2,256MB,Cache,WD120EFBX,unknown,59,False,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,match,57,True,False,False,False,2,
+novel,8,plain,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,match,38,True,False,False,False,2,
+novel,8,layout,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,match,41,True,False,False,False,2,
+novel,8,masked,3,WD,WD80EFZZ 的最高内部传输速率为 185 MB/s。,match,2,185MB/s,Internal transfer rate,WD80EFZZ,unknown,263,False,False,False,False,2,原文中没有唯一同量纲数值
+novel,8,flat,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,match,57,False,False,False,False,2,
+novel,8,plain,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,match,37,False,False,False,False,2,
+novel,8,layout,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,match,41,False,False,False,False,2,
+novel,8,masked,4,WD,WD80EFPX 的最高内部传输速率为 185 MB/s。,conflict,2,215MB/s,Internal transfer rate,WD80EFPX,unknown,35,False,False,False,False,2,原文中没有唯一同量纲数值
+novel,8,flat,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,unknown,69,False,False,False,False,2,
+novel,8,plain,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,match,53,True,False,False,False,2,
+novel,8,layout,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,match,53,True,False,False,False,2,
+novel,8,masked,5,WD,WD40EFZZ 的缓存是 128 MB。,match,2,128MB,Cache,WD40EFZZ,unknown,58,False,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,unknown,69,False,False,False,False,2,
+novel,8,plain,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,match,53,False,False,False,False,2,
+novel,8,layout,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,match,53,False,False,False,False,2,
+novel,8,masked,6,WD,WD40EFPX 的缓存为 128 MB。,conflict,2,256MB,Cache,WD40EFPX,unknown,58,False,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,conflict,89,False,False,False,False,2,
+novel,8,plain,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,unknown,260,True,False,False,False,2,
+novel,8,layout,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,unknown,260,True,False,False,False,2,
+novel,8,masked,7,WD,WD80EFPX 的包装毛重是 900 克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,8,flat,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,conflict,58,False,False,False,False,2,
+novel,8,plain,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,conflict,201,False,False,False,False,2,
+novel,8,layout,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,masked,8,WD,WD120EFBX 的随机读取性能为 200 IOPS。,unknown,0,-,-,-,unknown,189,True,False,False,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,72,True,False,False,False,2,
+novel,8,plain,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,47,True,False,False,False,2,
+novel,8,layout,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,47,True,True,True,True,2,
+novel,8,masked,9,EP,节能模式下整机功耗为 821 瓦。,match,2,821 W,Power Consumption,ECO Mode,match,47,True,True,True,True,2,待审 821 W，原文 821 W
+novel,8,flat,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,match,72,False,False,False,False,2,
+novel,8,plain,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,match,49,False,False,False,False,2,
+novel,8,layout,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,match,49,False,True,True,False,2,
+novel,8,masked,10,EP,正常模式下整机功耗为 821 瓦。,conflict,2,1120 W,Power Consumption,Normal Mode,conflict,49,True,True,True,True,2,待审 821 W，原文 1120 W
+novel,8,flat,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,72,True,True,False,False,2,
+novel,8,plain,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,52,True,True,True,True,2,
+novel,8,layout,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,52,True,True,True,True,2,
+novel,8,masked,11,EP,待机且通信功能关闭时功耗为 0.26 W。,match,2,0.26 W,standby,Communication off,match,52,True,True,True,True,2,待审 0.26 W，原文 0.26 W
+novel,8,flat,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,match,72,False,True,False,False,2,
+novel,8,plain,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,match,52,False,True,False,False,2,
+novel,8,layout,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,match,52,False,True,False,False,2,
+novel,8,masked,12,EP,待机且通信功能开启时功耗为 0.26 W。,conflict,2,2.7 W,standby,Communication on,conflict,51,True,True,True,True,2,待审 0.26 W，原文 2.7 W
+novel,8,flat,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,match,74,True,False,False,False,2,
+novel,8,plain,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,match,55,True,False,False,False,2,
+novel,8,layout,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,match,56,True,False,False,False,2,
+novel,8,masked,13,EP,正常模式下风扇噪声为 40 分贝。,match,2,40 dB,Fan Noise,Normal Mode,match,56,True,False,False,False,2,待审 40 dB，原文 40 dB
+novel,8,flat,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,match,73,False,False,False,False,2,
+novel,8,plain,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,match,55,False,False,False,False,2,
+novel,8,layout,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,conflict,56,True,True,False,False,2,
+novel,8,masked,14,EP,节能模式下风扇噪声为 40 分贝。,conflict,2,35 dB,Fan Noise,ECO Mode,conflict,55,True,True,True,True,2,待审 40 dB，原文 35 dB
+novel,8,flat,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,plain,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,layout,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,masked,15,EP,随附电源线长 5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,8,flat,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,plain,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,layout,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,masked,16,EP,运输包装的毛重为 35 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,8,flat,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,match,50,True,False,False,False,2,
+novel,8,plain,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,match,25,True,False,False,False,2,
+novel,8,layout,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,match,25,True,True,True,True,2,
+novel,8,masked,17,FC108,被动模式下 1 米处计算最大连续声压级为 115 dB。,match,2,115 dB,Continuous,Passive,unknown,25,False,True,True,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,match,50,False,False,False,False,2,
+novel,8,plain,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,match,25,False,False,False,False,2,
+novel,8,layout,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,conflict,25,True,True,False,False,2,
+novel,8,masked,18,FC108,双功放模式下 1 米处计算最大连续声压级为 115 dB。,conflict,2,116 dB,Continuous,Bi-amp,unknown,26,False,True,True,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,match,50,True,False,False,False,2,
+novel,8,plain,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,match,28,True,False,False,False,2,
+novel,8,layout,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,match,28,True,True,True,True,2,
+novel,8,masked,19,FC108,双功放模式下 1 米处计算峰值最大声压级为 122 dB。,match,2,122 dB,Peak,Bi-amp,unknown,28,False,True,True,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,match,50,False,False,False,False,2,
+novel,8,plain,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,match,28,False,False,False,False,2,
+novel,8,layout,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,match,28,False,True,False,False,2,
+novel,8,masked,20,FC108,被动模式下 1 米处计算峰值最大声压级为 122 dB。,conflict,2,121 dB,Peak,Passive,unknown,27,False,True,True,False,2,缺少唯一的可换算待审量或证据
+novel,8,flat,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,71,True,True,True,True,2,
+novel,8,plain,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,41,True,False,False,False,2,
+novel,8,layout,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,41,True,True,True,True,2,
+novel,8,masked,21,FC108,单只音箱净重 12.7 kg。,match,2,12.7 kg,Net Weight,Single,match,41,True,True,True,True,2,待审 12700.0 g，原文 12700.0 g
+novel,8,flat,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,match,71,False,True,False,False,2,
+novel,8,plain,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,match,41,False,False,False,False,2,
+novel,8,layout,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,match,41,False,True,False,False,2,
+novel,8,masked,22,FC108,运输重量为 12.7 kg。,conflict,2,14.7 kg,Shipping Weight,-,conflict,42,True,True,True,True,2,待审 12700.0 g，原文 14700.0 g
+novel,8,flat,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,plain,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,layout,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,masked,23,FC108,包装箱的宽度为 450 毫米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,8,flat,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,plain,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,layout,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,masked,24,FC108,随附的音箱线长 3 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,8,flat,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,match,171,True,False,False,False,6,
+novel,8,plain,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,match,65,True,False,False,False,6,
+novel,8,layout,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,match,65,True,False,False,False,6,
+novel,8,masked,25,UI8,US-8 外置电源适配器的直流输出电流为 0.5 A。,match,6,0.5A,Power Supply,US-8,conflict,62,False,False,False,False,6,待审 0.5 A，原文 1.25 A
+novel,8,flat,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,match,171,False,False,False,False,6,
+novel,8,plain,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,match,65,False,False,False,False,6,
+novel,8,layout,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,match,65,False,False,False,False,6,
+novel,8,masked,26,UI8,US-8-60W 外置电源适配器的直流输出电流为 0.5 A。,conflict,7,1.25A,Power Supply,US-8-60W,unknown,65,False,False,False,False,6,包含范围或不等式
+novel,8,flat,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,115,True,False,False,False,4,
+novel,8,plain,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,92,True,False,False,False,7,
+novel,8,layout,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,92,True,False,False,False,7,
+novel,8,masked,27,UI8,US-8-60W 每端口最大 PoE 功率是 15.4 W。,match,7,15.4W,Max. PoE Wattage per Port,US-8-60W,match,92,True,False,False,False,7,待审 15.4 W，原文 15.4 W
+novel,8,flat,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,match,106,False,False,False,False,4,
+novel,8,plain,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,match,25,False,False,False,False,4,
+novel,8,layout,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,match,28,False,False,False,False,4,
+novel,8,masked,28,UI8,US-8 的交换容量为 8 Gbps。,conflict,6,16 Gbps,Switching Capacity,US-8,conflict,56,True,False,False,False,6,待审 8000 Mbps，原文 16000 Mbps
+novel,8,flat,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,106,True,False,False,False,4,
+novel,8,plain,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,25,True,False,False,False,4,
+novel,8,layout,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,28,True,False,False,False,4,
+novel,8,masked,29,UI8,US-8 的总无阻塞吞吐量是 8 Gbps。,match,6,8 Gbps,Total Non-Blocking Throughput,US-8,match,55,True,False,False,False,6,待审 8000 Mbps，原文 8000 Mbps
+novel,8,flat,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,match,107,False,False,False,False,4,
+novel,8,plain,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,match,35,False,False,False,False,4,
+novel,8,layout,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,match,28,False,False,False,False,4,
+novel,8,masked,30,UI8,US-8-60W 的总无阻塞吞吐量是 16 Gbps。,conflict,7,8 Gbps,Total Non-Blocking Throughput,US-8-60W,conflict,55,True,False,False,False,6,待审 16000 Mbps，原文 8000 Mbps
+novel,8,flat,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,plain,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,layout,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,masked,31,UI8,US-8 的内存容量为 256 MB。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+novel,8,flat,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,plain,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,layout,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+novel,8,masked,32,UI8,US-8-60W 的包装毛重为 1.5 千克。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+fresh,4,flat,1,N4,6 TB 版本的硬盘本体重 730 克。,match,1,730 g,Weight,6 TB,match,51,True,False,False,False,1,
+fresh,4,plain,1,N4,6 TB 版本的硬盘本体重 730 克。,match,1,730 g,Weight,6 TB,match,32,True,False,False,False,1,
+fresh,4,layout,1,N4,6 TB 版本的硬盘本体重 730 克。,match,1,730 g,Weight,6 TB,match,32,True,False,False,False,1,
+fresh,4,masked,1,N4,6 TB 版本的硬盘本体重 730 克。,match,1,730 g,Weight,6 TB,match,32,True,False,False,False,1,待审 730 g，原文 730 g
+fresh,4,v2,1,N4,6 TB 版本的硬盘本体重 730 克。,match,1,730 g,Weight,6 TB,match,32,True,False,False,False,1,
+fresh,4,flat,2,N4,4 TB 版本的硬盘本体重 730 克。,conflict,3,710 g,Weight,4 TB,match,132,False,False,False,False,3,
+fresh,4,plain,2,N4,4 TB 版本的硬盘本体重 730 克。,conflict,3,710 g,Weight,4 TB,conflict,98,True,False,False,False,4,
+fresh,4,layout,2,N4,4 TB 版本的硬盘本体重 730 克。,conflict,3,710 g,Weight,4 TB,conflict,98,True,False,False,False,4,
+fresh,4,masked,2,N4,4 TB 版本的硬盘本体重 730 克。,conflict,3,710 g,Weight,4 TB,conflict,98,True,False,False,False,4,待审 730 g，原文 4000 g
+fresh,4,v2,2,N4,4 TB 版本的硬盘本体重 730 克。,conflict,3,710 g,Weight,4 TB,conflict,99,True,False,False,False,4,
+fresh,4,flat,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,match,3,7.43 W,operating,4 TB,match,112,True,False,False,False,3,
+fresh,4,plain,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,match,3,7.43 W,operating,4 TB,match,75,True,False,False,False,3,
+fresh,4,layout,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,match,3,7.43 W,operating,4 TB,match,75,True,False,False,False,3,
+fresh,4,masked,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,match,3,7.43 W,operating,4 TB,unknown,65,False,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,3,N4,4 TB 版本运行时典型功耗为 7.43 W。,match,3,7.43 W,operating,4 TB,match,75,True,False,False,False,3,
+fresh,4,flat,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,conflict,1,8.19 W,operating,6 TB,unknown,0,False,False,False,False,0,
+fresh,4,plain,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,conflict,1,8.19 W,operating,6 TB,conflict,19,True,False,False,False,1,
+fresh,4,layout,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,conflict,1,8.19 W,operating,6 TB,conflict,19,True,False,False,False,1,
+fresh,4,masked,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,conflict,1,8.19 W,operating,6 TB,conflict,19,True,False,False,False,1,待审 7.43 W，原文 4.92 W
+fresh,4,v2,4,N4,6 TB 版本运行时典型功耗为 7.43 W。,conflict,1,8.19 W,operating,6 TB,conflict,19,True,False,False,False,1,
+fresh,4,flat,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,match,1,4.92 W,active idle,6 TB,match,32,True,False,False,False,1,
+fresh,4,plain,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,match,1,4.92 W,active idle,6 TB,match,19,True,False,False,False,1,
+fresh,4,layout,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,match,1,4.92 W,active idle,6 TB,match,19,True,False,False,False,1,
+fresh,4,masked,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,match,1,4.92 W,active idle,6 TB,match,19,True,False,False,False,1,待审 4.92 W，原文 4.92 W
+fresh,4,v2,5,N4,6 TB 版本活动空闲时典型功耗为 4.92 W。,match,1,4.92 W,active idle,6 TB,match,19,True,False,False,False,1,
+fresh,4,flat,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,conflict,3,4.14 W,active idle,4 TB,conflict,113,True,False,False,False,3,
+fresh,4,plain,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,conflict,3,4.14 W,active idle,4 TB,match,76,False,False,False,False,3,
+fresh,4,layout,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,conflict,3,4.14 W,active idle,4 TB,match,76,False,False,False,False,3,
+fresh,4,masked,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,conflict,3,4.14 W,active idle,4 TB,unknown,65,False,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,6,N4,4 TB 版本活动空闲时典型功耗为 4.92 W。,conflict,3,4.14 W,active idle,4 TB,conflict,76,True,False,False,False,3,
+fresh,4,flat,7,N4,6 TB 版本随机写入性能为 250 IOPS。,unknown,0,-,-,-,match,18,False,False,False,False,1,
+fresh,4,plain,7,N4,6 TB 版本随机写入性能为 250 IOPS。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,layout,7,N4,6 TB 版本随机写入性能为 250 IOPS。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,masked,7,N4,6 TB 版本随机写入性能为 250 IOPS。,unknown,0,-,-,-,unknown,111,True,False,False,False,4,缺少唯一的可换算待审量或证据
+fresh,4,v2,7,N4,6 TB 版本随机写入性能为 250 IOPS。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,flat,8,N4,4 TB 版本随附数据线长 1 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,plain,8,N4,4 TB 版本随附数据线长 1 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,layout,8,N4,4 TB 版本随附数据线长 1 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,masked,8,N4,4 TB 版本随附数据线长 1 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+fresh,4,v2,8,N4,4 TB 版本随附数据线长 1 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,flat,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,match,3,2.67,Max. power consumption,GS1200-5,match,59,True,False,False,False,3,
+fresh,4,plain,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,match,3,2.67,Max. power consumption,GS1200-5,match,32,True,False,False,False,3,
+fresh,4,layout,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,match,3,2.67,Max. power consumption,GS1200-5,match,32,True,False,False,False,3,
+fresh,4,masked,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,match,3,2.67,Max. power consumption,GS1200-5,unknown,33,False,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,9,Zcopy,GS1200-5 的最大功耗为 2.67 W。,match,3,2.67,Max. power consumption,GS1200-5,match,32,True,False,False,False,3,
+fresh,4,flat,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,conflict,3,4.48,Max. power consumption,GS1200-8,conflict,59,True,False,False,False,3,
+fresh,4,plain,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,conflict,3,4.48,Max. power consumption,GS1200-8,match,32,False,False,False,False,3,
+fresh,4,layout,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,conflict,3,4.48,Max. power consumption,GS1200-8,conflict,33,True,False,False,False,3,
+fresh,4,masked,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,conflict,3,4.48,Max. power consumption,GS1200-8,unknown,33,False,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,10,Zcopy,GS1200-8 的最大功耗为 2.67 W。,conflict,3,4.48,Max. power consumption,GS1200-8,conflict,33,True,False,False,False,3,
+fresh,4,flat,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,match,3,16,Switching capacity,GS1200-8,match,48,True,False,False,False,3,
+fresh,4,plain,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,match,3,16,Switching capacity,GS1200-8,match,20,True,False,False,False,3,
+fresh,4,layout,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,match,3,16,Switching capacity,GS1200-8,match,20,True,False,False,False,3,
+fresh,4,masked,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,match,3,16,Switching capacity,GS1200-8,unknown,22,False,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,11,Zcopy,GS1200-8 的交换容量是 16 Gbps。,match,3,16,Switching capacity,GS1200-8,match,20,True,False,False,False,3,
+fresh,4,flat,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,conflict,3,10,Switching capacity,GS1200-5,conflict,48,True,False,False,False,3,
+fresh,4,plain,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,conflict,3,10,Switching capacity,GS1200-5,conflict,21,True,False,False,False,3,
+fresh,4,layout,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,conflict,3,10,Switching capacity,GS1200-5,conflict,20,True,False,False,False,3,
+fresh,4,masked,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,conflict,3,10,Switching capacity,GS1200-5,unknown,22,False,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,12,Zcopy,GS1200-5 的交换容量是 16 Gbps。,conflict,3,10,Switching capacity,GS1200-5,conflict,20,True,False,False,False,3,
+fresh,4,flat,13,Zcopy,GS1200-5 包装重量 388 克。,match,3,388,Weight,Package&GS1200-5,match,59,True,False,False,False,3,
+fresh,4,plain,13,Zcopy,GS1200-5 包装重量 388 克。,match,3,388,Weight,Package&GS1200-5,match,38,True,False,False,False,3,
+fresh,4,layout,13,Zcopy,GS1200-5 包装重量 388 克。,match,3,388,Weight,Package&GS1200-5,match,42,True,False,False,False,3,
+fresh,4,masked,13,Zcopy,GS1200-5 包装重量 388 克。,match,3,388,Weight,Package&GS1200-5,unknown,39,False,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,13,Zcopy,GS1200-5 包装重量 388 克。,match,3,388,Weight,Package&GS1200-5,match,42,True,False,False,False,3,
+fresh,4,flat,14,Zcopy,GS1200-8 设备本体重量为 497 克。,conflict,3,325,Weight,Item&GS1200-8,match,63,False,False,False,False,3,
+fresh,4,plain,14,Zcopy,GS1200-8 设备本体重量为 497 克。,conflict,3,325,Weight,Item&GS1200-8,match,39,False,False,False,False,3,
+fresh,4,layout,14,Zcopy,GS1200-8 设备本体重量为 497 克。,conflict,3,325,Weight,Item&GS1200-8,match,39,False,False,False,False,3,
+fresh,4,masked,14,Zcopy,GS1200-8 设备本体重量为 497 克。,conflict,3,325,Weight,Item&GS1200-8,unknown,39,False,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,14,Zcopy,GS1200-8 设备本体重量为 497 克。,conflict,3,325,Weight,Item&GS1200-8,match,39,False,False,False,False,3,
+fresh,4,flat,15,Zcopy,GS1200-8 的电源线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,plain,15,Zcopy,GS1200-8 的电源线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,layout,15,Zcopy,GS1200-8 的电源线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,masked,15,Zcopy,GS1200-8 的电源线长 1.5 米。,unknown,0,-,-,-,unknown,38,True,False,False,False,3,原文中没有唯一同量纲数值
+fresh,4,v2,15,Zcopy,GS1200-8 的电源线长 1.5 米。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,flat,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,plain,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,layout,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
+fresh,4,masked,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,缺少唯一的可换算待审量或证据
+fresh,4,v2,16,Zcopy,GS1200-5 内置处理器主频 800 MHz。,unknown,0,-,-,-,unknown,0,True,False,False,False,0,
