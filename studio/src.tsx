@@ -2,6 +2,7 @@ import speed from "./speed.json";
 import depth from "./depth.json";
 import { Trial, type Finding } from "./Trial";
 import React, { useState, useRef } from "react";
+import Study from "./Study";
 import Catalog from "./Catalog";
 import { createRoot } from "react-dom/client";
 import {
@@ -853,10 +854,10 @@ function App() {
   );
 }
 function Studio() {
-  const [camera, setCamera] = useState(location.hash === "#camera");
+  const [page, setPage] = useState(location.hash);
   React.useEffect(() => {
     const route = () => {
-      setCamera(location.hash === "#camera");
+      setPage(location.hash);
       window.scrollTo(0, 0);
     };
     window.addEventListener("hashchange", route);
@@ -865,12 +866,13 @@ function Studio() {
   if (!publicDemo) return <App />;
   return (
     <>
-      <div hidden={camera}>
+      <div hidden={page==="#camera" || page==="#study"}>
         <Catalog />
       </div>
-      <div hidden={!camera}>
+      <div hidden={page!=="#camera"}>
         <App />
       </div>
+      {page==="#study" && <Study />}
     </>
   );
 }

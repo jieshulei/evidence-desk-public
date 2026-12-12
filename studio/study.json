@@ -1,0 +1,720 @@
+{
+  "examples": [
+    {
+      "claim": "OD8025-12HBIP68 额定转速为 3800 转/分钟。",
+      "gold": "conflict",
+      "number": "3300",
+      "link": "https://orionfans.com/productFiles/datasheet/OD8025-IP68.pdf#page=1",
+      "results": [
+        {
+          "label": "match",
+          "value": "3800"
+        },
+        {
+          "label": "match",
+          "value": "3800"
+        },
+        {
+          "label": "conflict",
+          "value": "3300"
+        }
+      ]
+    },
+    {
+      "claim": "S8VK-G48048 增强电流 Boost Current为 10 A。",
+      "gold": "conflict",
+      "number": "12",
+      "link": "https://assets.omron.com/m/05690e574db8ac1b/original/S8VK-G-Datasheet.pdf#page=2",
+      "results": [
+        {
+          "label": "match",
+          "value": "10"
+        },
+        {
+          "label": "match",
+          "value": "10"
+        },
+        {
+          "label": "match",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "claim": "OD8025-24HBIP68 额定电流为 120 mA。",
+      "gold": "match",
+      "number": "120",
+      "link": "https://orionfans.com/productFiles/datasheet/OD8025-IP68.pdf#page=1",
+      "results": [
+        {
+          "label": "conflict",
+          "value": "0.12"
+        },
+        {
+          "label": "match",
+          "value": "0.12"
+        },
+        {
+          "label": "match",
+          "value": "120"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    [
+      [
+        {
+          "n": 50,
+          "ok": 35,
+          "bad": 10,
+          "review": 8,
+          "seconds": 20.511
+        },
+        {
+          "n": 100,
+          "ok": 70,
+          "bad": 21,
+          "review": 16,
+          "seconds": 31.369
+        },
+        {
+          "n": 150,
+          "ok": 109,
+          "bad": 29,
+          "review": 25,
+          "seconds": 38.987
+        },
+        {
+          "n": 200,
+          "ok": 150,
+          "bad": 34,
+          "review": 36,
+          "seconds": 44.975
+        },
+        {
+          "n": 250,
+          "ok": 186,
+          "bad": 43,
+          "review": 44,
+          "seconds": 52.543
+        },
+        {
+          "n": 300,
+          "ok": 228,
+          "bad": 48,
+          "review": 51,
+          "seconds": 58.934
+        },
+        {
+          "n": 350,
+          "ok": 269,
+          "bad": 49,
+          "review": 59,
+          "seconds": 66.677
+        },
+        {
+          "n": 400,
+          "ok": 310,
+          "bad": 51,
+          "review": 67,
+          "seconds": 72.722
+        },
+        {
+          "n": 450,
+          "ok": 353,
+          "bad": 54,
+          "review": 75,
+          "seconds": 80.317
+        },
+        {
+          "n": 500,
+          "ok": 397,
+          "bad": 57,
+          "review": 83,
+          "seconds": 86.494
+        }
+      ],
+      [
+        {
+          "n": 50,
+          "ok": 22,
+          "bad": 24,
+          "review": 3,
+          "seconds": 18.167
+        },
+        {
+          "n": 100,
+          "ok": 46,
+          "bad": 45,
+          "review": 5,
+          "seconds": 31.871
+        },
+        {
+          "n": 150,
+          "ok": 75,
+          "bad": 63,
+          "review": 8,
+          "seconds": 42.191
+        },
+        {
+          "n": 200,
+          "ok": 103,
+          "bad": 81,
+          "review": 10,
+          "seconds": 51.437
+        },
+        {
+          "n": 250,
+          "ok": 125,
+          "bad": 105,
+          "review": 12,
+          "seconds": 62.905
+        },
+        {
+          "n": 300,
+          "ok": 154,
+          "bad": 121,
+          "review": 13,
+          "seconds": 70.605
+        },
+        {
+          "n": 350,
+          "ok": 178,
+          "bad": 146,
+          "review": 16,
+          "seconds": 80.251
+        },
+        {
+          "n": 400,
+          "ok": 206,
+          "bad": 166,
+          "review": 18,
+          "seconds": 87.344
+        },
+        {
+          "n": 450,
+          "ok": 229,
+          "bad": 188,
+          "review": 24,
+          "seconds": 97.398
+        },
+        {
+          "n": 500,
+          "ok": 261,
+          "bad": 203,
+          "review": 26,
+          "seconds": 104.829
+        }
+      ],
+      [
+        {
+          "n": 50,
+          "ok": 39,
+          "bad": 8,
+          "review": 9,
+          "seconds": 51.706
+        },
+        {
+          "n": 100,
+          "ok": 78,
+          "bad": 16,
+          "review": 18,
+          "seconds": 58.685
+        },
+        {
+          "n": 150,
+          "ok": 117,
+          "bad": 24,
+          "review": 28,
+          "seconds": 64.296
+        },
+        {
+          "n": 200,
+          "ok": 158,
+          "bad": 29,
+          "review": 39,
+          "seconds": 68.097
+        },
+        {
+          "n": 250,
+          "ok": 192,
+          "bad": 39,
+          "review": 46,
+          "seconds": 73.772
+        },
+        {
+          "n": 300,
+          "ok": 232,
+          "bad": 45,
+          "review": 51,
+          "seconds": 77.987
+        },
+        {
+          "n": 350,
+          "ok": 276,
+          "bad": 46,
+          "review": 61,
+          "seconds": 83.558
+        },
+        {
+          "n": 400,
+          "ok": 320,
+          "bad": 48,
+          "review": 70,
+          "seconds": 87.529
+        },
+        {
+          "n": 450,
+          "ok": 364,
+          "bad": 51,
+          "review": 78,
+          "seconds": 93.231
+        },
+        {
+          "n": 500,
+          "ok": 408,
+          "bad": 54,
+          "review": 86,
+          "seconds": 97.405
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "n": 30,
+          "ok": 21,
+          "bad": 7,
+          "review": 4,
+          "seconds": 13.548
+        },
+        {
+          "n": 60,
+          "ok": 42,
+          "bad": 14,
+          "review": 8,
+          "seconds": 19.723
+        },
+        {
+          "n": 90,
+          "ok": 63,
+          "bad": 22,
+          "review": 12,
+          "seconds": 24.181
+        },
+        {
+          "n": 120,
+          "ok": 85,
+          "bad": 27,
+          "review": 18,
+          "seconds": 27.397
+        },
+        {
+          "n": 150,
+          "ok": 103,
+          "bad": 36,
+          "review": 21,
+          "seconds": 31.69
+        },
+        {
+          "n": 180,
+          "ok": 126,
+          "bad": 41,
+          "review": 23,
+          "seconds": 35.31
+        },
+        {
+          "n": 210,
+          "ok": 152,
+          "bad": 42,
+          "review": 27,
+          "seconds": 39.831
+        },
+        {
+          "n": 240,
+          "ok": 177,
+          "bad": 44,
+          "review": 31,
+          "seconds": 43.207
+        },
+        {
+          "n": 270,
+          "ok": 202,
+          "bad": 47,
+          "review": 34,
+          "seconds": 47.659
+        },
+        {
+          "n": 300,
+          "ok": 227,
+          "bad": 50,
+          "review": 37,
+          "seconds": 51.084
+        }
+      ],
+      [
+        {
+          "n": 30,
+          "ok": 12,
+          "bad": 18,
+          "review": 0,
+          "seconds": 10.68
+        },
+        {
+          "n": 60,
+          "ok": 25,
+          "bad": 34,
+          "review": 0,
+          "seconds": 19.952
+        },
+        {
+          "n": 90,
+          "ok": 41,
+          "bad": 48,
+          "review": 0,
+          "seconds": 26.369
+        },
+        {
+          "n": 120,
+          "ok": 56,
+          "bad": 62,
+          "review": 0,
+          "seconds": 32.363
+        },
+        {
+          "n": 150,
+          "ok": 68,
+          "bad": 80,
+          "review": 0,
+          "seconds": 38.924
+        },
+        {
+          "n": 180,
+          "ok": 84,
+          "bad": 93,
+          "review": 0,
+          "seconds": 43.571
+        },
+        {
+          "n": 210,
+          "ok": 96,
+          "bad": 111,
+          "review": 0,
+          "seconds": 48.783
+        },
+        {
+          "n": 240,
+          "ok": 111,
+          "bad": 125,
+          "review": 0,
+          "seconds": 52.818
+        },
+        {
+          "n": 270,
+          "ok": 124,
+          "bad": 141,
+          "review": 0,
+          "seconds": 59.006
+        },
+        {
+          "n": 300,
+          "ok": 141,
+          "bad": 152,
+          "review": 0,
+          "seconds": 63.641
+        }
+      ],
+      [
+        {
+          "n": 30,
+          "ok": 21,
+          "bad": 7,
+          "review": 4,
+          "seconds": 29.568
+        },
+        {
+          "n": 60,
+          "ok": 41,
+          "bad": 14,
+          "review": 9,
+          "seconds": 35.833
+        },
+        {
+          "n": 90,
+          "ok": 62,
+          "bad": 22,
+          "review": 13,
+          "seconds": 40.368
+        },
+        {
+          "n": 120,
+          "ok": 84,
+          "bad": 27,
+          "review": 19,
+          "seconds": 43.598
+        },
+        {
+          "n": 150,
+          "ok": 102,
+          "bad": 36,
+          "review": 22,
+          "seconds": 47.944
+        },
+        {
+          "n": 180,
+          "ok": 125,
+          "bad": 41,
+          "review": 24,
+          "seconds": 51.637
+        },
+        {
+          "n": 210,
+          "ok": 151,
+          "bad": 42,
+          "review": 28,
+          "seconds": 56.173
+        },
+        {
+          "n": 240,
+          "ok": 176,
+          "bad": 44,
+          "review": 32,
+          "seconds": 59.64
+        },
+        {
+          "n": 270,
+          "ok": 201,
+          "bad": 47,
+          "review": 35,
+          "seconds": 64.175
+        },
+        {
+          "n": 300,
+          "ok": 226,
+          "bad": 50,
+          "review": 38,
+          "seconds": 67.745
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "n": 20,
+          "ok": 14,
+          "bad": 3,
+          "review": 4,
+          "seconds": 6.963
+        },
+        {
+          "n": 40,
+          "ok": 28,
+          "bad": 7,
+          "review": 8,
+          "seconds": 11.646
+        },
+        {
+          "n": 60,
+          "ok": 46,
+          "bad": 7,
+          "review": 13,
+          "seconds": 14.805
+        },
+        {
+          "n": 80,
+          "ok": 65,
+          "bad": 7,
+          "review": 18,
+          "seconds": 17.578
+        },
+        {
+          "n": 100,
+          "ok": 83,
+          "bad": 7,
+          "review": 23,
+          "seconds": 20.854
+        },
+        {
+          "n": 120,
+          "ok": 102,
+          "bad": 7,
+          "review": 28,
+          "seconds": 23.624
+        },
+        {
+          "n": 140,
+          "ok": 117,
+          "bad": 7,
+          "review": 32,
+          "seconds": 26.846
+        },
+        {
+          "n": 160,
+          "ok": 133,
+          "bad": 7,
+          "review": 36,
+          "seconds": 29.515
+        },
+        {
+          "n": 180,
+          "ok": 151,
+          "bad": 7,
+          "review": 41,
+          "seconds": 32.658
+        },
+        {
+          "n": 200,
+          "ok": 170,
+          "bad": 7,
+          "review": 46,
+          "seconds": 35.411
+        }
+      ],
+      [
+        {
+          "n": 20,
+          "ok": 10,
+          "bad": 6,
+          "review": 3,
+          "seconds": 7.488
+        },
+        {
+          "n": 40,
+          "ok": 21,
+          "bad": 11,
+          "review": 5,
+          "seconds": 11.92
+        },
+        {
+          "n": 60,
+          "ok": 34,
+          "bad": 15,
+          "review": 8,
+          "seconds": 15.822
+        },
+        {
+          "n": 80,
+          "ok": 47,
+          "bad": 19,
+          "review": 10,
+          "seconds": 19.074
+        },
+        {
+          "n": 100,
+          "ok": 57,
+          "bad": 25,
+          "review": 12,
+          "seconds": 23.981
+        },
+        {
+          "n": 120,
+          "ok": 70,
+          "bad": 28,
+          "review": 13,
+          "seconds": 27.034
+        },
+        {
+          "n": 140,
+          "ok": 82,
+          "bad": 35,
+          "review": 16,
+          "seconds": 31.468
+        },
+        {
+          "n": 160,
+          "ok": 95,
+          "bad": 41,
+          "review": 18,
+          "seconds": 34.525
+        },
+        {
+          "n": 180,
+          "ok": 105,
+          "bad": 47,
+          "review": 24,
+          "seconds": 38.392
+        },
+        {
+          "n": 200,
+          "ok": 120,
+          "bad": 51,
+          "review": 26,
+          "seconds": 41.189
+        }
+      ],
+      [
+        {
+          "n": 20,
+          "ok": 18,
+          "bad": 1,
+          "review": 5,
+          "seconds": 22.138
+        },
+        {
+          "n": 40,
+          "ok": 37,
+          "bad": 2,
+          "review": 9,
+          "seconds": 22.852
+        },
+        {
+          "n": 60,
+          "ok": 55,
+          "bad": 2,
+          "review": 15,
+          "seconds": 23.928
+        },
+        {
+          "n": 80,
+          "ok": 74,
+          "bad": 2,
+          "review": 20,
+          "seconds": 24.498
+        },
+        {
+          "n": 100,
+          "ok": 90,
+          "bad": 3,
+          "review": 24,
+          "seconds": 25.828
+        },
+        {
+          "n": 120,
+          "ok": 107,
+          "bad": 4,
+          "review": 27,
+          "seconds": 26.35
+        },
+        {
+          "n": 140,
+          "ok": 125,
+          "bad": 4,
+          "review": 33,
+          "seconds": 27.385
+        },
+        {
+          "n": 160,
+          "ok": 144,
+          "bad": 4,
+          "review": 38,
+          "seconds": 27.889
+        },
+        {
+          "n": 180,
+          "ok": 163,
+          "bad": 4,
+          "review": 43,
+          "seconds": 29.056
+        },
+        {
+          "n": 200,
+          "ok": 182,
+          "bad": 4,
+          "review": 48,
+          "seconds": 29.661
+        }
+      ]
+    ]
+  ]
+}

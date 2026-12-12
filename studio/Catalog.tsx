@@ -48,6 +48,13 @@ export default function Catalog() {
     r = results[active];
   const update = (patch: Partial<typeof current>) =>
     setSets(sets.map((s, i) => (tab === i ? { ...s, ...patch } : s)));
+  const unresolved = results.filter(x=>x.status!=="一致").length;
+  const nextIssue=items.map((_,i)=>(active+i+1)%items.length).find(i=>i!==active && results[i].status!=="一致");
+  function selectItem(i:number){
+    update({active:i});
+    if(window.matchMedia("(max-width:840px)").matches)
+      requestAnimationFrame(()=>document.getElementById("inspector")?.scrollIntoView({block:"start"}));
+  }
   function edit(value: string) {
     update({
       items: items.map((v, i) => (i === active ? { ...v, value } : v)),
@@ -148,6 +155,7 @@ export default function Catalog() {
               </button>
             );
           })}
+          <a className="studyLink" href="#study">试判真实案例 · 看实测 <ArrowRight/></a>
           <a href="#camera">
             <Camera />
             相机海报 · OCR 与检索
@@ -164,7 +172,7 @@ export default function Catalog() {
             <p>
               {tab === 3
                 ? "使用你粘贴的两份表，数据只在当前页面处理。"
-                : "虚构样例 · 试着改动待审数值，看看哪一行规格能支持它。"}
+                : "虚构样例 · 选一条冲突，对照高亮行修正数值，最后导出报告。"}
             </p>
           </div>
           <button onClick={exportFile}>
@@ -175,7 +183,7 @@ export default function Catalog() {
         <div className="pair">
           <section>
             <div className="topline">
-              <h2>待发布参数</h2>
+              <h2>待发布参数</h2><span className="progress" aria-live="polite">{items.length-unresolved}/{items.length} 一致 · {unresolved} 条待处理</span>
               <button
                 className="text"
                 onClick={() => update({ items: original, active: 0 })}
@@ -207,7 +215,7 @@ export default function Catalog() {
                 <button
                   key={i}
                   aria-pressed={active === i}
-                  onClick={() => update({ active: i })}
+                  onClick={() => selectItem(i)}
                 >
                   <span>{selectedKey(x)}</span>
                   <strong>{x.value || "—"}</strong>
@@ -218,10 +226,10 @@ export default function Catalog() {
               ))}
             </div>
           </section>
-          <section>
+          <section id="inspector">
             <div className="topline">
               <h2>规格核对</h2>
-              <span>浏览器实时比对</span>
+              {nextIssue!==undefined?<button className="text" onClick={()=>selectItem(nextIssue)}>下一条待处理 <ArrowRight/></button>:<span>{unresolved?"请核实当前项":"本组全部一致"}</span>}
             </div>
             <strong>{selectedKey(claim)}</strong>
             <div className="modify">
@@ -245,6 +253,7 @@ export default function Catalog() {
             </div>
             <div className={"feedback result" + r.status} role="status">
               <b>{r.status}</b>　{r.why}
+              {r.status==="冲突" && rows.some(x=>x.field===claim.field && x.value===claim.value && x.model===claim.model && x.condition!==claim.condition) && <div>这个数值出现在同型号的「{rows.find(x=>x.field===claim.field && x.value===claim.value && x.model===claim.model && x.condition!==claim.condition)?.condition}」条件下。</div>}
             </div>
             <div className="topline">
               <h2>{tab === 3 ? "导入规格表" : "样例规格表"}</h2>
@@ -280,7 +289,7 @@ export default function Catalog() {
           </section>
         </div>
         <div className="under">
-          按型号、字段和条件逐项匹配，支持常见单位换算。这里不调用大模型。{" "}
+          本页按规格表实时比对，不调用模型。缺少依据的条目会保留在导出报告中。{" "}
           <a href="#camera">
             查看从海报定位到手册引文的完整案例 <ArrowRight />
           </a>

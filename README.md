@@ -1,12 +1,29 @@
-# SpecGuard · 产品物料审核
+# SpecGuard · 发布前的产品参数核查台
 
-**耳机续航 9 小时，为什么还要改？** 同款耳机在关闭降噪时可以播放 9 小时，打开降噪后只有 6 小时。SpecGuard 把宣传参数放回对应的型号和使用条件中核查，帮助内容和设计人员在发布前发现错配、修正文案、导出审阅记录。
+**风扇型号只差一个 H，转速就差了 500 转。** 文案把双 H 型号的 3800 转/分钟写给了单 H 型号。视觉模型在原页里找到了 3800，放行了错误文案。SpecGuard 先按型号定位，再比较数值，给出了 3300。换到另一张电源表，三种方案却都读错了列。
 
-[**试用自己的规格表**](https://jieshulei.github.io/evidence-desk-public/)　[**相机海报 · OCR 与 RAG 案例**](https://jieshulei.github.io/evidence-desk-public/#camera)　[本机实录](docs/specguard.mp4)　[评测与反例](docs/specguard.md)
+[**先试判这两题 →**](https://jieshulei.github.io/evidence-desk-public/#study)　[改一条耳机文案并导出](https://jieshulei.github.io/evidence-desk-public/)　[查海报原图和手册依据](https://jieshulei.github.io/evidence-desk-public/#camera)　[本机实录](docs/specguard.mp4)
 
-[![通用核查示例，降噪开启条件对应的参考行已高亮](docs/images/catalog.png)](https://jieshulei.github.io/evidence-desk-public/)
+我负责把课程 RAG 项目收窄到发布前审核，设计复核流程、选择检索方案并确定验收方向。Codex 协助实现、构造测试集和运行对照。**最重要的决定是停止扩展通用 PDF 解析器**，把自动比较限定在能确认型号、字段和条件的资料上。
 
-[视觉模型与重复审核成本](docs/reuse.md)　五份资料各审十批，首批投入能否收回？查看旧模板与新品牌的不同结果。
+| 同一台机器，5 份资料各审 10 批 | 判对 / 500 | 误放 / 300 | 含准备的累计时间 |
+|---|---:|---:|---:|
+| Qwen3-VL 8B 读原页图像和文本 | 397 | 57 | 86.49 秒 |
+| pdfplumber + BM25 + 同一模型 | 261 | 203 | 104.83 秒 |
+| SpecGuard 复用选行，失败时回退原页 | 408 | 54 | 97.41 秒 |
+
+系统多判对 11 次，累计多用约 11 秒。两份调试过的模板合计省时 16.2%，三份新品牌的 172 条不同文案都没能直接比较。误放指 300 次冲突或缺证中被判为一致的次数。500 次审核去重后共 288 条，人工耗时未测。 [逐批数据与复跑方法](docs/reuse.md) · [架构与设计取舍](docs/portfolio.md) · [本地启动](#local)
+
+[![风扇型号对照，作答后可查看三种方法的原始判断并切换批次](docs/images/trial.png)](https://jieshulei.github.io/evidence-desk-public/#study)
+
+## 继续体验
+
+通用表格在浏览器里实时核查。海报展示预先生成的识别与检索结果，真实手册试题回放本地实验。在线版无需登录或密钥，上传新海报请运行本地版。
+
+[![降噪开启时，耳机续航应从 9 小时改为 6 小时](docs/images/catalog.png)](https://jieshulei.github.io/evidence-desk-public/)
+
+<details>
+<summary>展开历史实验，查看从检索到跨品牌核查的失败案例</summary>
 
 [强模型对照](docs/scope.md)　7 个新品牌、70 条文案，结构化输入比全文多判对 3 条。查看哪些错误能拦住、多少题需要人审。
 
@@ -17,6 +34,8 @@
 [跨品类实验](docs/categories.md)　同一行写着读取 7000、写入 6000。模型为什么放行了错误文案？查看 9 款产品的逐题对照。
 
 [真实手册对照实验](docs/manuals.md)　3 个品牌、4 款麦克风、32 条文案。查到原文后，为什么还会把 600 Ω 和 2000 Ω 混为一谈？
+
+</details>
 
 ## 两种资料，两种核查方式
 
