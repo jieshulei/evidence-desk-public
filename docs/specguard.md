@@ -39,4 +39,4 @@ python -m uvicorn guard.app:app --host 127.0.0.1 --port 8912
 
 也可在启动服务前设置 `EVIDENCE_LLM_MODEL`。若另设 `EVIDENCE_LLM_BASE_URL` 与 `EVIDENCE_LLM_API_KEY`，点击模型复核并确认后会将对应文案与候选原文发送给配置的服务。避免提交敏感材料。新版未实测云端接口。原版的 DeepSeek 实测不代表新版表现。
 
-Pages 由 `cd studio` 后运行 `npx vite build --mode pages --outDir pages` 生成。静态样例数据在 [preview.json](../studio/preview.json)，只保留展示所需摘录，不含个人文档、服务密钥或模型日志。演示采用公开手册摘录和自制样稿，非厂商官方工具。
+Pages 由 `cd studio` 后运行 `npx vite build --mode pages --outDir pages` 生成。三份预先跑过识别与检索的样例保存在 studio 下的 preview.json、speed.json 和 depth.json。参数试验使用 [Trial.tsx](../studio/Trial.tsx) 从 [手册行](../studio/specs.json) 读取机型和字段，即时比较可选规格。缺失依据返回待核实。页面只保留展示所需摘录，不含个人文档、服务密钥或模型日志。演示采用公开手册摘录和自制样稿，非厂商官方工具。

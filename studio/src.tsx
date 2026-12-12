@@ -1,3 +1,6 @@
+import speed from "./speed.json";
+import depth from "./depth.json";
+import { Trial, type Finding } from "./Trial";
 import React, { useState, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -26,6 +29,7 @@ import {
 } from "lucide-react";
 import example from "./preview.json";
 import "./style.css";
+import "./tour.css";
 type Evidence = {
   text: string;
   paragraph: number;
@@ -117,7 +121,54 @@ function advice(row: Row) {
     })
     .join(" ");
 }
+const library: Job[] = [
+  example,
+  speed,
+  depth,
+  { ...example, name: "我的参数试验", items: [], assets: [], ignored: [] },
+];
 function App() {
+  const [tab, pick] = useState(0);
+  const savedTabs = useRef<Job[]>([...library]);
+  const trial = publicDemo && tab === 3;
+  function switchTo(n: number) {
+    if (n === tab) return;
+    savedTabs.current[tab] = job;
+    pick(n);
+    reset(savedTabs.current[n]);
+    document.querySelector(".panel")?.scrollTo({ top: 0 });
+  }
+  function add(part: Finding) {
+    const i = job.items.findIndex((r) => r.text === part.claim);
+    if (i >= 0) {
+      jump(i);
+      notify("已定位到清单中的相同文案");
+      return;
+    }
+    if (job.items.length >= 40) {
+      fail("本次最多 40 条，请导出后重置。");
+      return;
+    }
+    const r: Row = {
+      text: part.claim,
+      page: 0,
+      confidence: null,
+      box: null,
+      parts: [part],
+      revision: 0,
+      verdict: part.verdict,
+      decision: "",
+      memo: "",
+    };
+    const j = { ...job, items: [...job.items, r] };
+    setJob(j);
+    setFilter("");
+    select(job.items.length, j);
+    notify("已加入清单，可复核并导出");
+    requestAnimationFrame(() =>
+      document.querySelector(".open")?.scrollIntoView({ block: "nearest" }),
+    );
+  }
   const [job, setJob] = useState<Job>(example);
   const [active, setActive] = useState(0),
     [zoom, setZoom] = useState(1),
@@ -369,7 +420,7 @@ function App() {
           </>
         ) : (
           <a
-            className="solid"
+            className="install"
             href={repo + "#local"}
             target="_blank"
             rel="noreferrer"
@@ -378,22 +429,52 @@ function App() {
             本地运行
           </a>
         )}
-      </header>
-      <div className="bar">
-        <FileImage />
-        <b>{job.name}</b>
-        {demo ? (
-          <small>交互样例</small>
-        ) : (
-          <button className="text" onClick={() => reset(example)}>
-            查看样例
+        {publicDemo && (
+          <button className="solid" onClick={() => switchTo(trial ? 0 : 3)}>
+            <TextCursorInput />
+            {trial ? "返回海报" : "亲手改参数"}
           </button>
+        )}
+      </header>
+      <div className={publicDemo ? "bar tourbar" : "bar"}>
+        {publicDemo ? (
+          <nav className="samples" aria-label="切换审核物料">
+            {["X4 Air · 轻装", "X4 · 运动", "X5 · 潜水", "参数试验"].map(
+              (name, n) => (
+                <button
+                  key={name}
+                  aria-pressed={tab === n}
+                  onClick={() => switchTo(n)}
+                >
+                  {n < 3 && <img alt="" src={library[n].assets[0]} />}
+                  {name}
+                </button>
+              ),
+            )}
+          </nav>
+        ) : (
+          <>
+            {" "}
+            <FileImage />
+            <b>{job.name}</b>
+            {demo ? (
+              <small>交互样例</small>
+            ) : (
+              <button className="text" onClick={() => reset(example)}>
+                查看样例
+              </button>
+            )}
+          </>
         )}
         <span className="spacer" />
         <span className="muted count">
           {reviewed} / {job.items.length} 已复核
         </span>
-        <button onClick={exportCsv}>
+        <button
+          className="export"
+          disabled={!job.items.length}
+          onClick={exportCsv}
+        >
           <Download />
           导出报告
         </button>
@@ -407,128 +488,151 @@ function App() {
         </div>
       )}
       <main>
-        <section className="stage">
-          <div className="tools">
-            {job.assets.length > 0 ? (
-              <>
+        {trial ? (
+          <Trial add={add} />
+        ) : (
+          <section className="stage">
+            <div className="tools">
+              {job.assets.length > 0 ? (
+                <>
+                  <button
+                    aria-label="缩小"
+                    disabled={zoom <= 0.7}
+                    onClick={() => setZoom(zoom - 0.15)}
+                  >
+                    <ZoomOut />
+                  </button>
+                  <button className="percent" onClick={() => setZoom(1)}>
+                    {Math.round(zoom * 100)}%
+                  </button>
+                  <button
+                    aria-label="放大"
+                    disabled={zoom >= 2}
+                    onClick={() => setZoom(zoom + 0.15)}
+                  >
+                    <ZoomIn />
+                  </button>
+                </>
+              ) : (
+                <span>文本模式</span>
+              )}
+              <div className="spacer" />
+              {job.assets.length > 1 && (
+                <>
+                  <button
+                    aria-label="上一页"
+                    disabled={!page}
+                    onClick={() => setPage(page - 1)}
+                  >
+                    <ChevronLeft />
+                  </button>
+                  {page + 1} / {job.assets.length}
+                  <button
+                    aria-label="下一页"
+                    disabled={page + 1 === job.assets.length}
+                    onClick={() => setPage(page + 1)}
+                  >
+                    <ChevronRight />
+                  </button>
+                </>
+              )}
+              {demo && !publicDemo && (
                 <button
-                  aria-label="缩小"
-                  disabled={zoom <= 0.7}
-                  onClick={() => setZoom(zoom - 0.15)}
+                  className="rerun"
+                  onClick={() =>
+                    fetch("./sample.png")
+                      .then((r) => r.blob())
+                      .then((b) => upload(new File([b], "X4 Air.png")))
+                  }
                 >
-                  <ZoomOut />
+                  <RefreshCw />
+                  重新识别样例
                 </button>
-                <button className="percent" onClick={() => setZoom(1)}>
-                  {Math.round(zoom * 100)}%
+              )}
+              {demo && publicDemo && (
+                <button className="rerun" onClick={() => reset(library[tab])}>
+                  <RotateCcw />
+                  重置样例
                 </button>
-                <button
-                  aria-label="放大"
-                  disabled={zoom >= 2}
-                  onClick={() => setZoom(zoom + 0.15)}
-                >
-                  <ZoomIn />
-                </button>
-              </>
-            ) : (
-              <span>文本模式</span>
-            )}
-            <div className="spacer" />
-            {job.assets.length > 1 && (
-              <>
-                <button
-                  aria-label="上一页"
-                  disabled={!page}
-                  onClick={() => setPage(page - 1)}
-                >
-                  <ChevronLeft />
-                </button>
-                {page + 1} / {job.assets.length}
-                <button
-                  aria-label="下一页"
-                  disabled={page + 1 === job.assets.length}
-                  onClick={() => setPage(page + 1)}
-                >
-                  <ChevronRight />
-                </button>
-              </>
-            )}
-            {demo && !publicDemo && (
-              <button
-                className="rerun"
-                onClick={() =>
-                  fetch("./sample.png")
-                    .then((r) => r.blob())
-                    .then((b) => upload(new File([b], "X4 Air.png")))
-                }
-              >
-                <RefreshCw />
-                重新识别样例
-              </button>
-            )}
-            {demo && publicDemo && (
-              <button className="rerun" onClick={() => reset(example)}>
-                <RotateCcw />
-                重置样例
-              </button>
-            )}
-          </div>
-          <div className="viewport">
-            {job.assets.length ? (
-              <div className="paper">
-                <img
-                  alt="待审核物料原图"
-                  src={job.assets[page]}
-                  style={{ height: "calc(var(--paper) * " + zoom + ")" }}
-                />
-                {job.items.map((x, i) => {
-                  if (x.page !== page || !x.box) return null;
-                  const [a, b, c, d] = x.box;
-                  return (
+              )}
+            </div>
+            <div className="viewport">
+              {job.assets.length ? (
+                <div className="paper">
+                  <img
+                    alt="待审核物料原图"
+                    src={job.assets[page]}
+                    style={{ height: "calc(var(--paper) * " + zoom + ")" }}
+                  />
+                  {job.items.map((x, i) => {
+                    if (x.page !== page || !x.box) return null;
+                    const [a, b, c, d] = x.box;
+                    return (
+                      <button
+                        key={i}
+                        aria-label={"查看第" + (i + 1) + "条"}
+                        className={
+                          "region " + x.verdict + (i === active ? " focus" : "")
+                        }
+                        style={{
+                          left: a * 100 + "%",
+                          top: b * 100 + "%",
+                          width: (c - a) * 100 + "%",
+                          height: (d - b) * 100 + "%",
+                        }}
+                        onClick={() => jump(i)}
+                      >
+                        <em>{i + 1}</em>
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : (
+                <article>
+                  {job.items.map((x, i) => (
                     <button
                       key={i}
-                      aria-label={"查看第" + (i + 1) + "条"}
-                      className={
-                        "region " + x.verdict + (i === active ? " focus" : "")
-                      }
-                      style={{
-                        left: a * 100 + "%",
-                        top: b * 100 + "%",
-                        width: (c - a) * 100 + "%",
-                        height: (d - b) * 100 + "%",
-                      }}
+                      className={i === active ? "picked" : ""}
                       onClick={() => jump(i)}
                     >
-                      <em>{i + 1}</em>
+                      {i + 1}. {x.text}
                     </button>
-                  );
-                })}
-              </div>
-            ) : (
-              <article>
-                {job.items.map((x, i) => (
-                  <button
-                    key={i}
-                    className={i === active ? "picked" : ""}
-                    onClick={() => jump(i)}
-                  >
-                    {i + 1}. {x.text}
-                  </button>
-                ))}
-              </article>
-            )}
-          </div>
-          <footer>
-            {demo
-              ? "自制样稿 · 故意包含参数错误，点击标注查看依据"
-              : job.assets.length
-                ? "点击标注核查对应文字 · OCR 可能误读"
-                : "每行文案可单独复核"}
-          </footer>
-        </section>
+                  ))}
+                </article>
+              )}
+            </div>
+            <footer>
+              {demo
+                ? publicDemo
+                  ? [
+                      "试试第 2 条，再切到 X4 对比相同的拍摄规格",
+                      "对比 X4 Air 第 2 条，看看同样的帧率能否使用",
+                      "对比第 1、2 条，防水深度取决于是否装壳",
+                    ][tab]
+                  : "自制样稿 · 故意包含参数错误，点击标注查看依据"
+                : job.assets.length
+                  ? "点击标注核查对应文字 · OCR 可能误读"
+                  : "每行文案可单独复核"}
+            </footer>
+          </section>
+        )}
         <section className="panel">
           <div className="results">
-            <h1>核查结果</h1>
-            <span className="muted">手册摘录 · 9 份</span>
+            <h1>{trial ? "复核清单" : "核查结果"}</h1>
+            {trial ? (
+              <button
+                className="text"
+                disabled={!job.items.length}
+                onClick={() => {
+                  if (confirm("清空所有试验条目及复核记录？"))
+                    reset(library[3]);
+                }}
+              >
+                清空清单
+              </button>
+            ) : (
+              <span className="muted">手册摘录 · 9 份</span>
+            )}
           </div>
           <div className="filters">
             {["", "conflict", "match", "unknown"].map((v) => (
@@ -553,7 +657,11 @@ function App() {
             </div>
           )}
           {!items.length && (
-            <p className="empty">没有这类条目。可在下方查看其余识别文字。</p>
+            <p className="empty">
+              {trial && !job.items.length
+                ? "点「加入复核清单」，可以把修改前后的文案一起导出。"
+                : "没有这类条目，请切换筛选条件。"}
+            </p>
           )}
           {items.map((r) => (
             <div
@@ -685,9 +793,11 @@ function App() {
           )}
           <div className="footnote">
             <Layers />
-            {demo
-              ? "预先运行的样例，复核仅在本页暂存。"
-              : "保存后写入本机，导出包含未复核条目。"}
+            {trial
+              ? "浏览器根据手册字段实时比对，不调用云端模型。刷新后清空。"
+              : demo
+                ? "自制样稿，展示预先运行的识别和检索结果。复核仅在本页暂存。"
+                : "保存后写入本机，导出包含未复核条目。"}
             {publicDemo
               ? " 本地版支持上传图片、PDF 和文案。"
               : " 支持图片、PDF（最多 5 页）和逐行文案。"}

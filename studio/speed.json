@@ -1,0 +1,162 @@
+{
+  "name": "X4 · 运动拍摄海报.png",
+  "id": "example",
+  "progress": "核对完成",
+  "revision": "42736ff6e52e12aeb430147bb67ef974e5e64f928ed34ca2a50da2a83ea9669c",
+  "state": "done",
+  "assets": [
+    "./speed.png"
+  ],
+  "items": [
+    {
+      "text": "全景视频支持5.7K@60fps",
+      "box": [
+        0.07403846153846154,
+        0.530327868852459,
+        0.5394230769230769,
+        0.5721311475409836
+      ],
+      "confidence": 0.98,
+      "page": 0,
+      "model": "x4",
+      "parts": [
+        {
+          "claim": "全景视频支持5.7K@60fps",
+          "model": "x4",
+          "field": "全景模式视频支持分辨率&帧率",
+          "verdict": "match",
+          "note": "全景规格为 8K @ 30/25/24 fps、5.7K+ @ 30/25/24 fps、5.7K @ 60/50/30/25/24 fps、4K @ 100/60/50/30/25/24 fps。",
+          "evidence": {
+            "id": "p-64bd039dfed7afd2f29c7667",
+            "document_id": "x5-shooting-specs",
+            "document_hash": "4fac81e4eff332f57eef69776d59f8f8331e7959d8afea935cb5222a55b69153",
+            "title": "X5 服务与支持｜specs/shooting-specs",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 6,
+            "text": "拍摄｜全景模式视频支持分辨率&帧率｜Insta360 X4｜8K：7680 × 3840@30/25/24fps 5.7K+：5760 × 2880@30/25/24fps 5.7K：5760 × 2880@60/50/30/25/24fps 4K：3840 × 1920@100/60/50/30/25/24fps",
+            "start": 392,
+            "end": 550,
+            "source_family": "x5-shooting-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/shooting-specs"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "match",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "全景视频支持8K@60fps",
+      "box": [
+        0.07307692307692308,
+        0.6229508196721312,
+        0.5057692307692307,
+        0.6663934426229509
+      ],
+      "confidence": 0.997,
+      "page": 0,
+      "model": "x4",
+      "parts": [
+        {
+          "claim": "全景视频支持8K@60fps",
+          "model": "x4",
+          "field": "全景模式视频支持分辨率&帧率",
+          "verdict": "conflict",
+          "note": "全景规格为 8K @ 30/25/24 fps、5.7K+ @ 30/25/24 fps、5.7K @ 60/50/30/25/24 fps、4K @ 100/60/50/30/25/24 fps。",
+          "evidence": {
+            "id": "p-64bd039dfed7afd2f29c7667",
+            "document_id": "x5-shooting-specs",
+            "document_hash": "4fac81e4eff332f57eef69776d59f8f8331e7959d8afea935cb5222a55b69153",
+            "title": "X5 服务与支持｜specs/shooting-specs",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 6,
+            "text": "拍摄｜全景模式视频支持分辨率&帧率｜Insta360 X4｜8K：7680 × 3840@30/25/24fps 5.7K+：5760 × 2880@30/25/24fps 5.7K：5760 × 2880@60/50/30/25/24fps 4K：3840 × 1920@100/60/50/30/25/24fps",
+            "start": 392,
+            "end": 550,
+            "source_family": "x5-shooting-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/shooting-specs"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "conflict",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "支持 App 导出 8K 视频",
+      "box": [
+        0.07403846153846154,
+        0.7204918032786886,
+        0.47596153846153844,
+        0.7581967213114754
+      ],
+      "confidence": 0.909,
+      "page": 0,
+      "model": "x4",
+      "parts": [
+        {
+          "claim": "支持 App 导出 8K 视频",
+          "model": "x4",
+          "field": "App 内导出",
+          "verdict": "conflict",
+          "note": "手册将 8K 素材列为 App 内不支持导出。",
+          "evidence": {
+            "id": "p-ee93f6041f6978eb1046d32b",
+            "document_id": "app-hfr-limits",
+            "document_hash": "5c60799c47aa7b9050c6386ad2f1931255f0c69f14ec54425304e4dd744c57a4",
+            "title": "Insta360 App 服务与支持｜problem_troubleshooting/edit-issue/hfr",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 8,
+            "text": "X4｜8K / 延时摄影模式下支持 11K｜Insta360 App 内导出 / 不支持导出素材｜8K / 11K 素材",
+            "start": 356,
+            "end": 416,
+            "source_family": "app-hfr-limits",
+            "source_url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/edit-issue/hfr"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "conflict",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "传感器尺寸 1/1.8 英寸",
+      "box": [
+        0.075,
+        0.8139344262295082,
+        0.45865384615384613,
+        0.8491803278688524
+      ],
+      "confidence": 0.946,
+      "page": 0,
+      "model": "x4",
+      "parts": [
+        {
+          "claim": "传感器尺寸 1/1.8 英寸",
+          "model": "x4",
+          "field": "传感器尺寸",
+          "verdict": "unknown",
+          "note": "未找到条件一致的依据，需人工核实。",
+          "evidence": null,
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "unknown",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    }
+  ],
+  "ignored": [],
+  "remote": false,
+  "model": ""
+}

@@ -1,0 +1,175 @@
+{
+  "name": "X5 · 潜水装备页.png",
+  "id": "example",
+  "progress": "核对完成",
+  "revision": "42736ff6e52e12aeb430147bb67ef974e5e64f928ed34ca2a50da2a83ea9669c",
+  "state": "done",
+  "assets": [
+    "./depth.png"
+  ],
+  "items": [
+    {
+      "text": "裸机防水60米",
+      "box": [
+        0.07403846153846154,
+        0.5319672131147541,
+        0.33365384615384613,
+        0.5688524590163935
+      ],
+      "confidence": 0.999,
+      "page": 0,
+      "model": "x5",
+      "parts": [
+        {
+          "claim": "裸机防水60米",
+          "model": "x5",
+          "field": "防水深度",
+          "verdict": "conflict",
+          "note": "手册标注为 15 米。",
+          "evidence": {
+            "id": "p-d42f808f173f838aa6a899bc",
+            "document_id": "x5-hardware-specs",
+            "document_hash": "2584d5befa95b6496cd4021a8ce29f8e9fca0887ebb6cb3aa097be06e0d8db26",
+            "title": "X5 服务与支持｜specs/hardware",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 7,
+            "text": "温度/防水/防尘｜防水深度｜Insta360 X5｜裸机：15 米 搭配潜水壳：60 米",
+            "start": 224,
+            "end": 268,
+            "source_family": "x5-hardware-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/hardware"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "conflict",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "搭配潜水壳防水60米",
+      "box": [
+        0.075,
+        0.6286885245901639,
+        0.4442307692307692,
+        0.6614754098360656
+      ],
+      "confidence": 0.998,
+      "page": 0,
+      "model": "x5",
+      "parts": [
+        {
+          "claim": "搭配潜水壳防水60米",
+          "model": "x5",
+          "field": "防水深度",
+          "verdict": "match",
+          "note": "手册标注为 60 米。",
+          "evidence": {
+            "id": "p-d42f808f173f838aa6a899bc",
+            "document_id": "x5-hardware-specs",
+            "document_hash": "2584d5befa95b6496cd4021a8ce29f8e9fca0887ebb6cb3aa097be06e0d8db26",
+            "title": "X5 服务与支持｜specs/hardware",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 7,
+            "text": "温度/防水/防尘｜防水深度｜Insta360 X5｜裸机：15 米 搭配潜水壳：60 米",
+            "start": 224,
+            "end": 268,
+            "source_family": "x5-hardware-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/hardware"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "match",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "相机重量约200克",
+      "box": [
+        0.07403846153846154,
+        0.719672131147541,
+        0.39326923076923076,
+        0.7549180327868853
+      ],
+      "confidence": 0.999,
+      "page": 0,
+      "model": "x5",
+      "parts": [
+        {
+          "claim": "相机重量约200克",
+          "model": "x5",
+          "field": "相机重量",
+          "verdict": "match",
+          "note": "手册标注为 200 克（约）。",
+          "evidence": {
+            "id": "p-0d9280bceda2006cad881725",
+            "document_id": "x5-hardware-specs",
+            "document_hash": "2584d5befa95b6496cd4021a8ce29f8e9fca0887ebb6cb3aa097be06e0d8db26",
+            "title": "X5 服务与支持｜specs/hardware",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 3,
+            "text": "硬件｜相机重量｜Insta360 X5｜约 200 克 *机器实际重量依配置、制造工艺、测量方法的不同可能略有所差异。",
+            "start": 26,
+            "end": 85,
+            "source_family": "x5-hardware-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/hardware"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "match",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    },
+    {
+      "text": "标配电池容量2800mAh",
+      "box": [
+        0.075,
+        0.8139344262295082,
+        0.5048076923076923,
+        0.8483606557377049
+      ],
+      "confidence": 0.998,
+      "page": 0,
+      "model": "x5",
+      "parts": [
+        {
+          "claim": "标配电池容量2800mAh",
+          "model": "x5",
+          "field": "电池容量",
+          "verdict": "conflict",
+          "note": "手册标注为 2400 mAh。",
+          "evidence": {
+            "id": "p-bba10c4e751624d7eeecf314",
+            "document_id": "x5-hardware-specs",
+            "document_hash": "2584d5befa95b6496cd4021a8ce29f8e9fca0887ebb6cb3aa097be06e0d8db26",
+            "title": "X5 服务与支持｜specs/hardware",
+            "version": "2026-12-07",
+            "page": 1,
+            "paragraph": 5,
+            "text": "电池/充电｜电池容量｜Insta360 X5｜标配电池：2400 mAh 超能电池：2800 mAh",
+            "start": 122,
+            "end": 172,
+            "source_family": "x5-hardware-specs",
+            "source_url": "https://onlinemanual.insta360.com/x5/zh-cn/specs/hardware"
+          },
+          "mode": "BM25 + BGE-M3 · RRF"
+        }
+      ],
+      "verdict": "conflict",
+      "decision": "",
+      "memo": "",
+      "revision": 0
+    }
+  ],
+  "ignored": [],
+  "remote": false,
+  "model": ""
+}

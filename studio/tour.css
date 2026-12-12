@@ -1,0 +1,184 @@
+.samples,
+.controls,
+.presets,
+.outcome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.samples button {
+  border-color: transparent;
+  color: #51645f;
+  padding: 5px 10px;
+}
+.samples button[aria-pressed="true"],
+.samples button:hover {
+  background: #e8f4ee;
+  color: #075843;
+  border-color: #a2cbbd;
+}
+.samples img {
+  width: 27px;
+  height: 30px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 3px;
+}
+.trial {
+  overflow: auto;
+  background: #f4f8f6;
+  padding: clamp(18px, 3vw, 52px);
+  line-height: 1.65;
+}
+.trial .quote {
+  background: white;
+}
+.trial p {
+  color: #475f56;
+}
+.trial select,
+.trial input {
+  font: inherit;
+  background: white;
+  border: 1px solid #b8ccc4;
+  border-radius: 7px;
+  width: 100%;
+  height: 42px;
+  padding: 6px;
+  color: #19342d;
+}
+.controls {
+  margin: 20px 0 12px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr 1fr;
+  align-items: start;
+}
+.controls label {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  color: #405650;
+}
+.presets {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.presets button {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+.swap {
+  color: #05634f;
+  border-color: #aec9c1;
+}
+.outcome {
+  font-size: 18px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+.prior {
+  margin-top: 22px;
+  color: #586a66;
+  font-size: 13px;
+}
+.add {
+  margin-top: 22px;
+}
+@media (max-width: 1100px) {
+  .controls {
+    grid-template-columns: 1fr 1fr;
+  }
+  .samples {
+    gap: 2px;
+  }
+  .samples button {
+    padding: 5px;
+  }
+  .trial .results {
+    flex-wrap: wrap;
+  }
+  .trial h1 {
+    font-size: 18px;
+  }
+}
+@media (max-width: 900px) {
+  .samples img {
+    display: none;
+  }
+  .tourbar .count {
+    display: none;
+  }
+}
+@media (max-width: 780px) {
+  .tourbar {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 7px 12px;
+  }
+  .samples {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .samples button {
+    padding: 4px 5px;
+    font-size: 12px;
+  }
+  .tourbar .spacer {
+    display: none;
+  }
+  .tourbar .count {
+    display: inline;
+    font-size: 12px;
+  }
+  .tourbar .export {
+    margin-left: auto;
+    min-height: 28px;
+    padding: 3px 7px;
+  }
+  .trial {
+    padding: 16px;
+  }
+  .trial .results {
+    gap: 6px;
+  }
+  .trial p {
+    font-size: 13px;
+  }
+  .presets button {
+    font-size: 12px;
+    padding: 4px 7px;
+  }
+  .trial .text {
+    margin: 0;
+  }
+  .trial input,
+  .trial select {
+    font-size: 16px;
+  }
+  header a.install {
+    display: flex;
+    font-size: 12px;
+  }
+  header a.install svg {
+    display: none;
+  }
+}
+@media (max-width: 375px) {
+  .samples button {
+    font-size: 11px;
+    padding: 3px;
+  }
+  .samples {
+    gap: 0;
+  }
+  .tourbar {
+    padding: 6px;
+  }
+  .trial h1 {
+    font-size: 16px;
+  }
+  header a.install {
+    display: none;
+  }
+}
