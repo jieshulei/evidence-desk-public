@@ -6,6 +6,8 @@
 
 [![通用核查示例，降噪开启条件对应的参考行已高亮](docs/images/catalog.png)](https://jieshulei.github.io/evidence-desk-public/)
 
+[视觉模型与重复审核成本](docs/reuse.md)　五份资料各审十批，首批投入能否收回？查看旧模板与新品牌的不同结果。
+
 [强模型对照](docs/scope.md)　7 个新品牌、70 条文案，结构化输入比全文多判对 3 条。查看哪些错误能拦住、多少题需要人审。
 
 [版面与参数归属实验](docs/layout.md)　新品牌判对 15/16，为什么仍需逐条复核？查看原页对照和误放案例。

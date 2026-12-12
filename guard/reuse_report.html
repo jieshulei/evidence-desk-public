@@ -1,0 +1,37 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>SpecGuard · 同一份资料值得建库吗？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#173739;font:15px/1.65 system-ui,"Microsoft Yahei",sans-serif}main{max-width:1160px;padding:30px 22px;margin:auto}h1{font-size:clamp(26px,4vw,42px);margin:12px 0 6px;line-height:1.3}h2{font-size:20px;margin:0 0 10px}header,nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}small,footer{font-size:13px;color:#4f6d6d}b,a{color:#046f67}section,article{padding:19px;border:1px solid #d8e1dd;border-radius:13px;background:white;margin:14px 0}nav{justify-content:flex-start}select,input{font:inherit;border:1px solid #b3c7c4;background:#fff;color:inherit;border-radius:6px;padding:7px;max-width:100%}input{width:78px}input[type=range]{width:150px;vertical-align:middle;accent-color:#10796d}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}strong{display:block;font-size:30px;line-height:1.5}p{margin:8px 0}i{display:block;height:7px;background:#18847a;border-radius:3px;margin:10px 0}article:first-child i{background:#5f759c}article:last-child i{background:#bd681c}#ledger{overflow:auto;max-height:460px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;border-bottom:1px solid #e2e8e6;padding:10px;min-width:86px}th{background:#eaf2ef;position:sticky;top:0}td:first-child{min-width:245px}.bad{color:#a42e15;font-weight:bold}.tag{background:#f6f4ee;padding:12px;border-radius:6px}#examples{margin-bottom:10px}footer{margin-top:12px}label{display:inline-block} @media(max-width:740px){#cards{grid-template-columns:1fr}article,section{margin:5px 0;padding:12px}main{padding:16px 12px}strong{font-size:25px}article p{display:inline-block;margin:3px 12px 2px 0}}
+</style><main><header><b>SPEC GUARD　 /　重复审核实验</b><small>本地 Qwen3-VL 8B　·　离线实测回放</small></header>
+<h1>同一份资料，反复审核能省多少？</h1>
+<p>每份资料连续审核 10 批，每批 10 条。三组都复用完全相同的文案。下方时间含首次准备，不含人工与模型下载。</p>
+<section><nav><select id="doc" aria-label="产品"><option value="all">全部 5 份</option><option value="new">仅 3 个新品牌</option><option value="old">仅 2 份历史资料</option></select>
+<label>累计批次 <input id="round" type="range" min="1" max="10" value="10"> <b id="num"></b></label>
+<select id="view" aria-label="正确率口径"><option value="all">按实际工作量评分</option><option value="distinct">相同文案只评一次</option></select></nav>
+<small id="caption"></small></section>
+<div id="cards"></div><section><h2>从机器时间到人工复核</h2>
+<p id="delta"></p><nav><label>每条待核额外花费 <input type="number" id="sec" min="0" max="600" value="15"> 秒</label><label>假设电价 <input type="number" id="price" min="0" max="100" step="0.1" value="0.6"> 元 / kWh</label></nav>
+<p id="calc" class="tag"></p><small>情景估算。显卡读数包含同期其他 GPU 负载，未计 CPU、整机与人员工资。待核包含资料不足及格式异常，其他结果仍需复核。没有实际人工计时。</small></section>
+<section><nav id="examples"><h2>逐题查错</h2><select id="filter" aria-label="查看范围"><option value="diff">三组意见不同</option><option value="fail">任一组误放</option><option value="wrong">结论对但参考数值错</option><option value="all">全部</option></select></nav>
+<small>列中显示判断和模型报告的参考值，红色表示结论错误或参考值不符。点击产品名查看厂商或资料托管页。</small><div id="ledger"></div></section>
+<footer>直读使用原页图像和文本层。开源检索使用 pdfplumber 和 BM25。SpecGuard 复用遮值选中的参数，不能比较时转为原页批审。所有组使用相同模型。数值对齐不能证明型号、字段或坐标完全正确。</footer></main>
+<script>
+const {batches,rows,sources}=/*DATA*/null,$=id=>document.getElementById(id),arms=['direct','open','desk'],names=['原页批量直读','开源检索','SpecGuard'],labels={match:'一致',conflict:'冲突',unknown:'待核',invalid:'异常'},sum=(rs,k)=>rs.reduce((t,r)=>t+Number(r[k]),0),pct=x=>(x*100).toFixed(1)+'%',fmt=x=>x.toFixed(2);
+for(let [key,s] of Object.entries(sources))$('doc').add(new Option(s.model,key));
+function render(){
+ let doc=$('doc').value,round=+$('round').value,unique=$('view').value==='distinct',mode=$('filter').value;
+ const use=r=>+r.batch<=round&&(doc==='all'||r.product===doc||(['old','new'].includes(doc)&&(['MW2','ORI'].includes(r.product)===(doc==='old')))),work=batches.filter(use),cases=rows.filter(r=>use(r)&&(!unique||!+r.duplicate));
+ const group=arms.map((a,j)=>{let b=work.filter(r=>r.arm===a),rs=cases.filter(r=>r.arm===a);return {name:names[j],rs,b,ms:sum(b,'setup_ms')+sum(b,'ms'),wh:sum(b,'joules')/3600,reviews:sum(b,'review')}});
+ const max=Math.max(...group.map(s=>s.ms));$('num').textContent=round;$('caption').textContent='每组实际处理 '+sum(group[0].b,'n')+' 条，精确缓存命中 '+sum(group[0].b,'exact')+' 条。当前评分分母 '+group[0].rs.length+' 条。时间与能耗始终按实际处理量累计。';
+ $('cards').innerHTML=group.map(({name,rs,b,ms,wh})=>'<article><b>'+name+'</b><strong>'+fmt(ms/1000)+' 秒</strong><i style="width:'+pct(ms/max)+'"></i><p>判对 '+sum(rs,'correct')+'/'+rs.length+'　'+pct(sum(rs,'correct')/rs.length)+'</p><p>误放 '+sum(rs,'false_pass')+'/'+rs.filter(r=>r.gold!=='match').length+'　待核 '+sum(rs,'review')+'</p><p>结论及数值均对 '+sum(rs,'supported')+'/'+rs.filter(r=>r.gold!=='unknown').length+'</p><small>模型调用 '+sum(b,'calls')+' 次　'+fmt(wh)+' Wh<br>输入 '+sum(b,'tokens')+'　输出 '+sum(b,'output')+' tokens</small></article>').join('');
+ let d=group[0],s=group[2],sec=Math.min(600,Math.max(0,+$('sec').value)),price=Math.min(100,Math.max(0,+$('price').value));
+ $('delta').textContent='与直读相比，SpecGuard 机器时间'+(s.ms>d.ms?'增加':'减少')+pct(Math.abs(s.ms/d.ms-1))+'，实际待核量从 '+d.reviews+' 条变为 '+s.reviews+' 条。';
+ $('calc').textContent=group.map(x=>x.name+' '+fmt((x.ms/1000+sec*x.reviews)/60)+' 分钟，显卡电费约 '+(price*x.wh/1000).toFixed(4)+' 元').join('　 /　');
+ let t=document.createElement('table');t.innerHTML='<thead><tr><th>产品及文案</th><th>参考</th><th>直读</th><th>开源</th><th>本系统</th></tr></thead>';let body=t.createTBody();
+ group[0].rs.forEach((r,i)=>{let list=group.map(x=>x.rs[i]);if(mode==='diff'&&new Set(list.map(x=>x.label)).size===1||mode==='fail'&&!list.some(x=>+x.false_pass)||mode==='wrong'&&!list.some(x=>x.gold!=='unknown'&&+x.correct&&!+x.supported))return;
+ let tr=body.insertRow(),cell=tr.insertCell(),a=document.createElement('a');a.href=sources[r.product].url+'#page='+((sources[r.product].offset||0)+1);a.rel='noopener noreferrer';a.target='_blank';a.textContent=r.product+' · 第 '+r.batch+' 批';cell.append(a,document.createElement('br'),r.claim);
+ tr.insertCell().textContent=labels[r.gold]+' '+r.target;
+ for(let x of list){let c=tr.insertCell();c.textContent=labels[x.label]+' '+x.number;if(!+x.correct||x.gold!=='unknown'&&!+x.supported)c.className='bad';}
+ });$('ledger').replaceChildren(body.rows.length?t:'当前没有符合条件的文案。')
+}
+document.querySelectorAll('input,select').forEach(x=>x.oninput=render);render()
+</script></html>

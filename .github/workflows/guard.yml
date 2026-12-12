@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
-      - run: python -m pip install -r requirements-guard.txt
+      - run: python -m pip install -r requirements-reuse.txt
       - run: npm ci --prefix studio
       - run: node --test studio/checks.mjs
       - run: npm run build --prefix studio

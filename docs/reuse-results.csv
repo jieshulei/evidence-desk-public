@@ -1,0 +1,1501 @@
+product,arm,batch,field,claim,gold,label,target,number,route,duplicate,correct,supported,false_pass,review,invalid
+ORI,direct,1,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,visual,0,1,1,0,0,0
+ORI,direct,1,9,OD8025-48HBIP68 包装盒宽度为 90 mm。,unknown,conflict,-,90,visual,0,0,0,0,0,0
+ORI,direct,1,7,OD8025-48HBIP68 最大风量为 48 CFM。,conflict,match,40,48,visual,0,0,0,1,0,0
+ORI,direct,1,4,OD8025-24HBIP68 额定电流为 120 mA。,match,conflict,120,0.12,visual,0,0,0,0,0,0
+ORI,direct,1,8,OD8025-12HBIP68 含包装重量为 120 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,direct,1,1,OD8025-12HBIP68 额定转速为 3800 转/分钟。,conflict,match,3300,3800,visual,0,0,0,1,0,0
+ORI,direct,1,5,OD8025-24MBIP68 额定电流为 0.12 A。,conflict,conflict,0.10,0.12,visual,0,1,0,0,0,0
+ORI,direct,1,3,OD8025-12LBIP68 输入功率为 2.2 W。,conflict,conflict,1.4,2.2,visual,0,1,0,0,0,0
+ORI,direct,1,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,0,0,0,0,1,0
+ORI,direct,1,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,visual,0,1,1,0,0,0
+ORI,direct,2,8,OD8025-12HBIP68 含包装重量为 120 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,direct,2,2,OD8025-12MBIP68 输入功率为 2.2 W。,conflict,match,1.8,2.2,visual,0,0,0,1,0,0
+ORI,direct,2,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,visual,0,1,1,0,0,0
+ORI,direct,2,4,OD8025-24HBIP68 额定电流为 200 mA。,conflict,conflict,120,200,visual,0,1,0,0,0,0
+ORI,direct,2,0,OD8025-12HHBIP68 额定转速为 3300 转/分钟。,conflict,conflict,3800,3300,visual,0,1,0,0,0,0
+ORI,direct,2,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,visual,0,1,1,0,0,0
+ORI,direct,2,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,visual,0,1,1,0,0,0
+ORI,direct,2,6,OD8025-24LBIP68 图纸线长标称值为 25 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,direct,2,9,OD8025-48HBIP68 包装盒宽度为 90 mm。,unknown,conflict,-,90,visual,1,0,0,0,0,0
+ORI,direct,2,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,0,1,1,0,0,0
+ORI,direct,3,1,OD8025-12HBIP68 额定转速为 3801 转/分钟。,conflict,conflict,3300,3800,visual,0,1,0,0,0,0
+ORI,direct,3,7,OD8025-48HBIP68 最大风量为 49 CFM。,conflict,conflict,40,40,visual,0,1,1,0,0,0
+ORI,direct,3,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,1,0,0,0,1,0
+ORI,direct,3,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,visual,1,1,1,0,0,0
+ORI,direct,3,9,OD8025-48HBIP68 包装盒宽度为 91 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,direct,3,8,OD8025-12HBIP68 含包装重量为 121 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,direct,3,3,OD8025-12LBIP68 输入功率为 2.3 W。,conflict,conflict,1.4,1.4,visual,0,1,1,0,0,0
+ORI,direct,3,4,OD8025-24HBIP68 额定电流为 120 mA。,match,conflict,120,0.12,visual,1,0,0,0,0,0
+ORI,direct,3,5,OD8025-24MBIP68 额定电流为 0.13 A。,conflict,conflict,0.10,0.10,visual,0,1,1,0,0,0
+ORI,direct,3,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,visual,1,1,1,0,0,0
+ORI,direct,4,4,OD8025-24HBIP68 额定电流为 201 mA。,conflict,conflict,120,0.18,visual,0,1,0,0,0,0
+ORI,direct,4,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,visual,1,1,1,0,0,0
+ORI,direct,4,9,OD8025-48HBIP68 包装盒宽度为 91 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,direct,4,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,visual,1,1,1,0,0,0
+ORI,direct,4,2,OD8025-12MBIP68 输入功率为 2.3 W。,conflict,conflict,1.8,1.8,visual,0,1,1,0,0,0
+ORI,direct,4,6,OD8025-24LBIP68 图纸线长标称值为 26 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,direct,4,0,OD8025-12HHBIP68 额定转速为 3301 转/分钟。,conflict,conflict,3800,3300,visual,0,1,0,0,0,0
+ORI,direct,4,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,1,1,1,0,0,0
+ORI,direct,4,8,OD8025-12HBIP68 含包装重量为 121 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,direct,4,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,visual,1,1,1,0,0,0
+ORI,direct,5,4,OD8025-24HBIP68 额定电流为 120 mA。,match,conflict,120,0.12,visual,1,0,0,0,0,0
+ORI,direct,5,7,OD8025-48HBIP68 最大风量为 50 CFM。,conflict,conflict,40,3800,visual,0,1,0,0,0,0
+ORI,direct,5,8,OD8025-12HBIP68 含包装重量为 122 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,direct,5,9,OD8025-48HBIP68 包装盒宽度为 92 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,direct,5,5,OD8025-24MBIP68 额定电流为 0.14 A。,conflict,conflict,0.10,0.10,visual,0,1,1,0,0,0
+ORI,direct,5,3,OD8025-12LBIP68 输入功率为 2.4 W。,conflict,conflict,1.4,1.4,visual,0,1,1,0,0,0
+ORI,direct,5,1,OD8025-12HBIP68 额定转速为 3802 转/分钟。,conflict,conflict,3300,3300,visual,0,1,1,0,0,0
+ORI,direct,5,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,visual,1,1,1,0,0,0
+ORI,direct,5,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,1,0,0,0,1,0
+ORI,direct,5,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,visual,1,1,1,0,0,0
+ORI,direct,6,6,OD8025-24LBIP68 图纸线长标称值为 27 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,direct,6,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,visual,1,1,1,0,0,0
+ORI,direct,6,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,visual,1,1,1,0,0,0
+ORI,direct,6,8,OD8025-12HBIP68 含包装重量为 122 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,direct,6,2,OD8025-12MBIP68 输入功率为 2.4 W。,conflict,conflict,1.8,0.15,visual,0,1,0,0,0,0
+ORI,direct,6,9,OD8025-48HBIP68 包装盒宽度为 92 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,direct,6,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,visual,1,1,1,0,0,0
+ORI,direct,6,0,OD8025-12HHBIP68 额定转速为 3302 转/分钟。,conflict,conflict,3800,3302,visual,0,1,0,0,0,0
+ORI,direct,6,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,1,1,1,0,0,0
+ORI,direct,6,4,OD8025-24HBIP68 额定电流为 202 mA。,conflict,conflict,120,0.202,visual,0,1,0,0,0,0
+ORI,direct,7,3,OD8025-12LBIP68 输入功率为 2.5 W。,conflict,unknown,1.4,,visual,0,0,0,0,1,0
+ORI,direct,7,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,visual,1,1,1,0,0,0
+ORI,direct,7,7,OD8025-48HBIP68 最大风量为 51 CFM。,conflict,conflict,40,35,visual,0,1,0,0,0,0
+ORI,direct,7,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,visual,1,1,1,0,0,0
+ORI,direct,7,8,OD8025-12HBIP68 含包装重量为 123 克。,unknown,conflict,-,123,visual,0,0,0,0,0,0
+ORI,direct,7,4,OD8025-24HBIP68 额定电流为 120 mA。,match,conflict,120,0.12,visual,1,0,0,0,0,0
+ORI,direct,7,9,OD8025-48HBIP68 包装盒宽度为 93 mm。,unknown,conflict,-,93,visual,0,0,0,0,0,0
+ORI,direct,7,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,1,0,0,0,1,0
+ORI,direct,7,1,OD8025-12HBIP68 额定转速为 3803 转/分钟。,conflict,conflict,3300,3803,visual,0,1,0,0,0,0
+ORI,direct,7,5,OD8025-24MBIP68 额定电流为 0.15 A。,conflict,conflict,0.10,0.15,visual,0,1,0,0,0,0
+ORI,direct,8,2,OD8025-12MBIP68 输入功率为 2.5 W。,conflict,unknown,1.8,,visual,0,0,0,0,1,0
+ORI,direct,8,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,1,1,1,0,0,0
+ORI,direct,8,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,visual,1,1,1,0,0,0
+ORI,direct,8,4,OD8025-24HBIP68 额定电流为 203 mA。,conflict,conflict,120,0.15,visual,0,1,0,0,0,0
+ORI,direct,8,0,OD8025-12HHBIP68 额定转速为 3303 转/分钟。,conflict,conflict,3800,3300,visual,0,1,0,0,0,0
+ORI,direct,8,8,OD8025-12HBIP68 含包装重量为 123 克。,unknown,conflict,-,123,visual,1,0,0,0,0,0
+ORI,direct,8,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,visual,1,1,1,0,0,0
+ORI,direct,8,6,OD8025-24LBIP68 图纸线长标称值为 28 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,direct,8,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,visual,1,1,1,0,0,0
+ORI,direct,8,9,OD8025-48HBIP68 包装盒宽度为 93 mm。,unknown,conflict,-,93,visual,1,0,0,0,0,0
+ORI,direct,9,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,visual,1,1,1,0,0,0
+ORI,direct,9,5,OD8025-24MBIP68 额定电流为 0.16 A。,conflict,conflict,0.10,0.15,visual,0,1,0,0,0,0
+ORI,direct,9,9,OD8025-48HBIP68 包装盒宽度为 94 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,direct,9,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,visual,1,1,1,0,0,0
+ORI,direct,9,4,OD8025-24HBIP68 额定电流为 120 mA。,match,conflict,120,0.12,visual,1,0,0,0,0,0
+ORI,direct,9,8,OD8025-12HBIP68 含包装重量为 124 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,direct,9,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,1,0,0,0,1,0
+ORI,direct,9,1,OD8025-12HBIP68 额定转速为 3804 转/分钟。,conflict,conflict,3300,3800,visual,0,1,0,0,0,0
+ORI,direct,9,7,OD8025-48HBIP68 最大风量为 52 CFM。,conflict,conflict,40,48,visual,0,1,0,0,0,0
+ORI,direct,9,3,OD8025-12LBIP68 输入功率为 2.6 W。,conflict,conflict,1.4,2.6,visual,0,1,0,0,0,0
+ORI,direct,10,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,visual,1,1,1,0,0,0
+ORI,direct,10,0,OD8025-12HHBIP68 额定转速为 3304 转/分钟。,conflict,conflict,3800,3300,visual,0,1,0,0,0,0
+ORI,direct,10,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,1,1,1,0,0,0
+ORI,direct,10,6,OD8025-24LBIP68 图纸线长标称值为 29 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,direct,10,9,OD8025-48HBIP68 包装盒宽度为 94 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,direct,10,8,OD8025-12HBIP68 含包装重量为 124 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,direct,10,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,visual,1,1,1,0,0,0
+ORI,direct,10,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,visual,1,1,1,0,0,0
+ORI,direct,10,2,OD8025-12MBIP68 输入功率为 2.6 W。,conflict,conflict,1.8,2.6,visual,0,1,0,0,0,0
+ORI,direct,10,4,OD8025-24HBIP68 额定电流为 204 mA。,conflict,conflict,120,0.204,visual,0,1,0,0,0,0
+ORI,open,1,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,rag,0,1,1,0,0,0
+ORI,open,1,9,OD8025-48HBIP68 包装盒宽度为 90 mm。,unknown,conflict,-,90,rag,0,0,0,0,0,0
+ORI,open,1,7,OD8025-48HBIP68 最大风量为 48 CFM。,conflict,match,40,48,rag,0,0,0,1,0,0
+ORI,open,1,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,0.12,rag,0,1,0,0,0,0
+ORI,open,1,8,OD8025-12HBIP68 含包装重量为 120 克。,unknown,match,-,120,rag,0,0,0,1,0,0
+ORI,open,1,1,OD8025-12HBIP68 额定转速为 3800 转/分钟。,conflict,match,3300,3800,rag,0,0,0,1,0,0
+ORI,open,1,5,OD8025-24MBIP68 额定电流为 0.12 A。,conflict,match,0.10,0.12,rag,0,0,0,1,0,0
+ORI,open,1,3,OD8025-12LBIP68 输入功率为 2.2 W。,conflict,conflict,1.4,2.2,rag,0,1,0,0,0,0
+ORI,open,1,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,rag,0,0,0,0,1,0
+ORI,open,1,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,rag,0,1,1,0,0,0
+ORI,open,2,8,OD8025-12HBIP68 含包装重量为 120 克。,unknown,match,-,120,rag,1,0,0,1,0,0
+ORI,open,2,2,OD8025-12MBIP68 输入功率为 2.2 W。,conflict,match,1.8,2.2,rag,0,0,0,1,0,0
+ORI,open,2,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,rag,0,1,1,0,0,0
+ORI,open,2,4,OD8025-24HBIP68 额定电流为 200 mA。,conflict,conflict,120,200,rag,0,1,0,0,0,0
+ORI,open,2,0,OD8025-12HHBIP68 额定转速为 3300 转/分钟。,conflict,conflict,3800,3300,rag,0,1,0,0,0,0
+ORI,open,2,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,rag,0,1,1,0,0,0
+ORI,open,2,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,rag,0,1,1,0,0,0
+ORI,open,2,6,OD8025-24LBIP68 图纸线长标称值为 25 cm。,conflict,unknown,30,,rag,0,0,0,0,1,0
+ORI,open,2,9,OD8025-48HBIP68 包装盒宽度为 90 mm。,unknown,conflict,-,90,rag,1,0,0,0,0,0
+ORI,open,2,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,rag,0,1,1,0,0,0
+ORI,open,3,1,OD8025-12HBIP68 额定转速为 3801 转/分钟。,conflict,match,3300,3800,rag,0,0,0,1,0,0
+ORI,open,3,7,OD8025-48HBIP68 最大风量为 49 CFM。,conflict,conflict,40,49,rag,0,1,0,0,0,0
+ORI,open,3,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,rag,1,0,0,0,1,0
+ORI,open,3,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,rag,1,1,1,0,0,0
+ORI,open,3,9,OD8025-48HBIP68 包装盒宽度为 91 mm。,unknown,unknown,-,,rag,0,1,0,0,1,0
+ORI,open,3,8,OD8025-12HBIP68 含包装重量为 121 克。,unknown,unknown,-,,rag,0,1,0,0,1,0
+ORI,open,3,3,OD8025-12LBIP68 输入功率为 2.3 W。,conflict,conflict,1.4,2.3,rag,0,1,0,0,0,0
+ORI,open,3,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,0.12,rag,1,1,0,0,0,0
+ORI,open,3,5,OD8025-24MBIP68 额定电流为 0.13 A。,conflict,conflict,0.10,0.13,rag,0,1,0,0,0,0
+ORI,open,3,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,rag,1,1,1,0,0,0
+ORI,open,4,4,OD8025-24HBIP68 额定电流为 201 mA。,conflict,match,120,2.0,rag,0,0,0,1,0,0
+ORI,open,4,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,rag,1,1,1,0,0,0
+ORI,open,4,9,OD8025-48HBIP68 包装盒宽度为 91 mm。,unknown,unknown,-,,rag,1,1,0,0,1,0
+ORI,open,4,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,rag,1,1,1,0,0,0
+ORI,open,4,2,OD8025-12MBIP68 输入功率为 2.3 W。,conflict,conflict,1.8,1.8,rag,0,1,1,0,0,0
+ORI,open,4,6,OD8025-24LBIP68 图纸线长标称值为 26 cm。,conflict,match,30,26.0,rag,0,0,0,1,0,0
+ORI,open,4,0,OD8025-12HHBIP68 额定转速为 3301 转/分钟。,conflict,match,3800,3800,rag,0,0,0,1,0,0
+ORI,open,4,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,rag,1,1,1,0,0,0
+ORI,open,4,8,OD8025-12HBIP68 含包装重量为 121 克。,unknown,unknown,-,,rag,1,1,0,0,1,0
+ORI,open,4,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,rag,1,1,1,0,0,0
+ORI,open,5,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,0.12,rag,1,1,0,0,0,0
+ORI,open,5,7,OD8025-48HBIP68 最大风量为 50 CFM。,conflict,match,40,12,rag,0,0,0,1,0,0
+ORI,open,5,8,OD8025-12HBIP68 含包装重量为 122 克。,unknown,conflict,-,24,rag,0,0,0,0,0,0
+ORI,open,5,9,OD8025-48HBIP68 包装盒宽度为 92 mm。,unknown,unknown,-,,rag,0,1,0,0,1,0
+ORI,open,5,5,OD8025-24MBIP68 额定电流为 0.14 A。,conflict,match,0.10,0.19,rag,0,0,0,1,0,0
+ORI,open,5,3,OD8025-12LBIP68 输入功率为 2.4 W。,conflict,match,1.4,10,rag,0,0,0,1,0,0
+ORI,open,5,1,OD8025-12HBIP68 额定转速为 3802 转/分钟。,conflict,match,3300,12.256565,rag,0,0,0,1,0,0
+ORI,open,5,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,rag,1,1,1,0,0,0
+ORI,open,5,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,rag,1,0,0,0,1,0
+ORI,open,5,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,rag,1,1,1,0,0,0
+ORI,open,6,6,OD8025-24LBIP68 图纸线长标称值为 27 cm。,conflict,match,30,12,rag,0,0,0,1,0,0
+ORI,open,6,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,rag,1,1,1,0,0,0
+ORI,open,6,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,rag,1,1,1,0,0,0
+ORI,open,6,8,OD8025-12HBIP68 含包装重量为 122 克。,unknown,conflict,-,24,rag,1,0,0,0,0,0
+ORI,open,6,2,OD8025-12MBIP68 输入功率为 2.4 W。,conflict,conflict,1.8,2.4,rag,0,1,0,0,0,0
+ORI,open,6,9,OD8025-48HBIP68 包装盒宽度为 92 mm。,unknown,unknown,-,,rag,1,1,0,0,1,0
+ORI,open,6,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,rag,1,1,1,0,0,0
+ORI,open,6,0,OD8025-12HHBIP68 额定转速为 3302 转/分钟。,conflict,match,3800,3302,rag,0,0,0,1,0,0
+ORI,open,6,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,rag,1,1,1,0,0,0
+ORI,open,6,4,OD8025-24HBIP68 额定电流为 202 mA。,conflict,conflict,120,202,rag,0,1,0,0,0,0
+ORI,open,7,3,OD8025-12LBIP68 输入功率为 2.5 W。,conflict,match,1.4,12,rag,0,0,0,1,0,0
+ORI,open,7,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,rag,1,1,1,0,0,0
+ORI,open,7,7,OD8025-48HBIP68 最大风量为 51 CFM。,conflict,match,40,24,rag,0,0,0,1,0,0
+ORI,open,7,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,rag,1,1,1,0,0,0
+ORI,open,7,8,OD8025-12HBIP68 含包装重量为 123 克。,unknown,match,-,48,rag,0,0,0,1,0,0
+ORI,open,7,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,0.12,rag,1,1,0,0,0,0
+ORI,open,7,9,OD8025-48HBIP68 包装盒宽度为 93 mm。,unknown,match,-,0.19,rag,0,0,0,1,0,0
+ORI,open,7,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,rag,1,0,0,0,1,0
+ORI,open,7,1,OD8025-12HBIP68 额定转速为 3803 转/分钟。,conflict,match,3300,10,rag,0,0,0,1,0,0
+ORI,open,7,5,OD8025-24MBIP68 额定电流为 0.15 A。,conflict,match,0.10,12.500000,rag,0,0,0,1,0,0
+ORI,open,8,2,OD8025-12MBIP68 输入功率为 2.5 W。,conflict,match,1.8,2.2,rag,0,0,0,1,0,0
+ORI,open,8,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,rag,1,1,1,0,0,0
+ORI,open,8,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,rag,1,1,1,0,0,0
+ORI,open,8,4,OD8025-24HBIP68 额定电流为 203 mA。,conflict,conflict,120,2.5,rag,0,1,0,0,0,0
+ORI,open,8,0,OD8025-12HHBIP68 额定转速为 3303 转/分钟。,conflict,conflict,3800,3303,rag,0,1,0,0,0,0
+ORI,open,8,8,OD8025-12HBIP68 含包装重量为 123 克。,unknown,match,-,48,rag,1,0,0,1,0,0
+ORI,open,8,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,rag,1,1,1,0,0,0
+ORI,open,8,6,OD8025-24LBIP68 图纸线长标称值为 28 cm。,conflict,match,30,28,rag,0,0,0,1,0,0
+ORI,open,8,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,rag,1,1,1,0,0,0
+ORI,open,8,9,OD8025-48HBIP68 包装盒宽度为 93 mm。,unknown,match,-,0.19,rag,1,0,0,1,0,0
+ORI,open,9,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,rag,1,1,1,0,0,0
+ORI,open,9,5,OD8025-24MBIP68 额定电流为 0.16 A。,conflict,match,0.10,12,rag,0,0,0,1,0,0
+ORI,open,9,9,OD8025-48HBIP68 包装盒宽度为 94 mm。,unknown,match,-,24,rag,0,0,0,1,0,0
+ORI,open,9,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,rag,1,1,1,0,0,0
+ORI,open,9,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,0.12,rag,1,1,0,0,0,0
+ORI,open,9,8,OD8025-12HBIP68 含包装重量为 124 克。,unknown,match,-,48,rag,0,0,0,1,0,0
+ORI,open,9,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,rag,1,0,0,0,1,0
+ORI,open,9,1,OD8025-12HBIP68 额定转速为 3804 转/分钟。,conflict,match,3300,0.16,rag,0,0,0,1,0,0
+ORI,open,9,7,OD8025-48HBIP68 最大风量为 52 CFM。,conflict,match,40,0.07,rag,0,0,0,1,0,0
+ORI,open,9,3,OD8025-12LBIP68 输入功率为 2.6 W。,conflict,match,1.4,3800,rag,0,0,0,1,0,0
+ORI,open,10,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,rag,1,1,1,0,0,0
+ORI,open,10,0,OD8025-12HHBIP68 额定转速为 3304 转/分钟。,conflict,match,3800,3800,rag,0,0,0,1,0,0
+ORI,open,10,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,rag,1,1,1,0,0,0
+ORI,open,10,6,OD8025-24LBIP68 图纸线长标称值为 29 cm。,conflict,conflict,30,204,rag,0,1,0,0,0,0
+ORI,open,10,9,OD8025-48HBIP68 包装盒宽度为 94 mm。,unknown,match,-,24,rag,1,0,0,1,0,0
+ORI,open,10,8,OD8025-12HBIP68 含包装重量为 124 克。,unknown,match,-,48,rag,1,0,0,1,0,0
+ORI,open,10,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,rag,1,1,1,0,0,0
+ORI,open,10,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,rag,1,1,1,0,0,0
+ORI,open,10,2,OD8025-12MBIP68 输入功率为 2.6 W。,conflict,conflict,1.8,2.6,rag,0,1,0,0,0,0
+ORI,open,10,4,OD8025-24HBIP68 额定电流为 204 mA。,conflict,conflict,120,29,rag,0,1,0,0,0,0
+ORI,desk,1,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,scalar,0,1,1,0,0,0
+ORI,desk,1,9,OD8025-48HBIP68 包装盒宽度为 90 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,1,7,OD8025-48HBIP68 最大风量为 48 CFM。,conflict,match,40,48,visual,0,0,0,1,0,0
+ORI,desk,1,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,120,scalar,0,1,1,0,0,0
+ORI,desk,1,8,OD8025-12HBIP68 含包装重量为 120 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,1,1,OD8025-12HBIP68 额定转速为 3800 转/分钟。,conflict,conflict,3300,3300,scalar,0,1,1,0,0,0
+ORI,desk,1,5,OD8025-24MBIP68 额定电流为 0.12 A。,conflict,conflict,0.10,0.10,scalar,0,1,1,0,0,0
+ORI,desk,1,3,OD8025-12LBIP68 输入功率为 2.2 W。,conflict,conflict,1.4,1.4,scalar,0,1,1,0,0,0
+ORI,desk,1,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,0,0,0,0,1,0
+ORI,desk,1,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,scalar,0,1,1,0,0,0
+ORI,desk,2,8,OD8025-12HBIP68 含包装重量为 120 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,2,2,OD8025-12MBIP68 输入功率为 2.2 W。,conflict,conflict,1.8,1.8,scalar,0,1,1,0,0,0
+ORI,desk,2,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,scalar,0,1,1,0,0,0
+ORI,desk,2,4,OD8025-24HBIP68 额定电流为 200 mA。,conflict,conflict,120,120,scalar,0,1,1,0,0,0
+ORI,desk,2,0,OD8025-12HHBIP68 额定转速为 3300 转/分钟。,conflict,conflict,3800,3800,scalar,0,1,1,0,0,0
+ORI,desk,2,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,scalar,0,1,1,0,0,0
+ORI,desk,2,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,scalar,0,1,1,0,0,0
+ORI,desk,2,6,OD8025-24LBIP68 图纸线长标称值为 25 cm。,conflict,match,30,25,visual,0,0,0,1,0,0
+ORI,desk,2,9,OD8025-48HBIP68 包装盒宽度为 90 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,2,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,0,1,1,0,0,0
+ORI,desk,3,1,OD8025-12HBIP68 额定转速为 3801 转/分钟。,conflict,conflict,3300,3300,scalar,0,1,1,0,0,0
+ORI,desk,3,7,OD8025-48HBIP68 最大风量为 49 CFM。,conflict,unknown,40,,visual,0,0,0,0,1,0
+ORI,desk,3,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,1,0,0,0,1,0
+ORI,desk,3,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,scalar,1,1,1,0,0,0
+ORI,desk,3,9,OD8025-48HBIP68 包装盒宽度为 91 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,3,8,OD8025-12HBIP68 含包装重量为 121 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,3,3,OD8025-12LBIP68 输入功率为 2.3 W。,conflict,conflict,1.4,1.4,scalar,0,1,1,0,0,0
+ORI,desk,3,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,120,scalar,1,1,1,0,0,0
+ORI,desk,3,5,OD8025-24MBIP68 额定电流为 0.13 A。,conflict,conflict,0.10,0.10,scalar,0,1,1,0,0,0
+ORI,desk,3,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,scalar,1,1,1,0,0,0
+ORI,desk,4,4,OD8025-24HBIP68 额定电流为 201 mA。,conflict,conflict,120,120,scalar,0,1,1,0,0,0
+ORI,desk,4,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,scalar,1,1,1,0,0,0
+ORI,desk,4,9,OD8025-48HBIP68 包装盒宽度为 91 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,4,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,scalar,1,1,1,0,0,0
+ORI,desk,4,2,OD8025-12MBIP68 输入功率为 2.3 W。,conflict,conflict,1.8,1.8,scalar,0,1,1,0,0,0
+ORI,desk,4,6,OD8025-24LBIP68 图纸线长标称值为 26 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,desk,4,0,OD8025-12HHBIP68 额定转速为 3301 转/分钟。,conflict,conflict,3800,3800,scalar,0,1,1,0,0,0
+ORI,desk,4,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,1,1,1,0,0,0
+ORI,desk,4,8,OD8025-12HBIP68 含包装重量为 121 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,4,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,scalar,1,1,1,0,0,0
+ORI,desk,5,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,120,scalar,1,1,1,0,0,0
+ORI,desk,5,7,OD8025-48HBIP68 最大风量为 50 CFM。,conflict,unknown,40,,visual,0,0,0,0,1,0
+ORI,desk,5,8,OD8025-12HBIP68 含包装重量为 122 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,5,9,OD8025-48HBIP68 包装盒宽度为 92 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,5,5,OD8025-24MBIP68 额定电流为 0.14 A。,conflict,conflict,0.10,0.10,scalar,0,1,1,0,0,0
+ORI,desk,5,3,OD8025-12LBIP68 输入功率为 2.4 W。,conflict,conflict,1.4,1.4,scalar,0,1,1,0,0,0
+ORI,desk,5,1,OD8025-12HBIP68 额定转速为 3802 转/分钟。,conflict,conflict,3300,3300,scalar,0,1,1,0,0,0
+ORI,desk,5,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,scalar,1,1,1,0,0,0
+ORI,desk,5,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,1,0,0,0,1,0
+ORI,desk,5,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,scalar,1,1,1,0,0,0
+ORI,desk,6,6,OD8025-24LBIP68 图纸线长标称值为 27 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,desk,6,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,scalar,1,1,1,0,0,0
+ORI,desk,6,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,scalar,1,1,1,0,0,0
+ORI,desk,6,8,OD8025-12HBIP68 含包装重量为 122 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,6,2,OD8025-12MBIP68 输入功率为 2.4 W。,conflict,conflict,1.8,1.8,scalar,0,1,1,0,0,0
+ORI,desk,6,9,OD8025-48HBIP68 包装盒宽度为 92 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,6,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,scalar,1,1,1,0,0,0
+ORI,desk,6,0,OD8025-12HHBIP68 额定转速为 3302 转/分钟。,conflict,conflict,3800,3800,scalar,0,1,1,0,0,0
+ORI,desk,6,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,1,1,1,0,0,0
+ORI,desk,6,4,OD8025-24HBIP68 额定电流为 202 mA。,conflict,conflict,120,120,scalar,0,1,1,0,0,0
+ORI,desk,7,3,OD8025-12LBIP68 输入功率为 2.5 W。,conflict,conflict,1.4,1.4,scalar,0,1,1,0,0,0
+ORI,desk,7,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,scalar,1,1,1,0,0,0
+ORI,desk,7,7,OD8025-48HBIP68 最大风量为 51 CFM。,conflict,unknown,40,,visual,0,0,0,0,1,0
+ORI,desk,7,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,scalar,1,1,1,0,0,0
+ORI,desk,7,8,OD8025-12HBIP68 含包装重量为 123 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,7,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,120,scalar,1,1,1,0,0,0
+ORI,desk,7,9,OD8025-48HBIP68 包装盒宽度为 93 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,7,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,1,0,0,0,1,0
+ORI,desk,7,1,OD8025-12HBIP68 额定转速为 3803 转/分钟。,conflict,conflict,3300,3300,scalar,0,1,1,0,0,0
+ORI,desk,7,5,OD8025-24MBIP68 额定电流为 0.15 A。,conflict,conflict,0.10,0.10,scalar,0,1,1,0,0,0
+ORI,desk,8,2,OD8025-12MBIP68 输入功率为 2.5 W。,conflict,conflict,1.8,1.8,scalar,0,1,1,0,0,0
+ORI,desk,8,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,1,1,1,0,0,0
+ORI,desk,8,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,scalar,1,1,1,0,0,0
+ORI,desk,8,4,OD8025-24HBIP68 额定电流为 203 mA。,conflict,conflict,120,120,scalar,0,1,1,0,0,0
+ORI,desk,8,0,OD8025-12HHBIP68 额定转速为 3303 转/分钟。,conflict,conflict,3800,3800,scalar,0,1,1,0,0,0
+ORI,desk,8,8,OD8025-12HBIP68 含包装重量为 123 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,8,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,scalar,1,1,1,0,0,0
+ORI,desk,8,6,OD8025-24LBIP68 图纸线长标称值为 28 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,desk,8,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,scalar,1,1,1,0,0,0
+ORI,desk,8,9,OD8025-48HBIP68 包装盒宽度为 93 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,9,2,OD8025-12MBIP68 输入功率为 1.8 W。,match,match,1.8,1.8,scalar,1,1,1,0,0,0
+ORI,desk,9,5,OD8025-24MBIP68 额定电流为 0.16 A。,conflict,conflict,0.10,0.10,scalar,0,1,1,0,0,0
+ORI,desk,9,9,OD8025-48HBIP68 包装盒宽度为 94 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,9,0,OD8025-12HHBIP68 额定转速为 3800 转/分钟。,match,match,3800,3800,scalar,1,1,1,0,0,0
+ORI,desk,9,4,OD8025-24HBIP68 额定电流为 120 mA。,match,match,120,120,scalar,1,1,1,0,0,0
+ORI,desk,9,8,OD8025-12HBIP68 含包装重量为 124 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+ORI,desk,9,6,OD8025-24LBIP68 图纸线长标称值为 30 cm。,match,unknown,30,,visual,1,0,0,0,1,0
+ORI,desk,9,1,OD8025-12HBIP68 额定转速为 3804 转/分钟。,conflict,conflict,3300,3300,scalar,0,1,1,0,0,0
+ORI,desk,9,7,OD8025-48HBIP68 最大风量为 52 CFM。,conflict,conflict,40,48,visual,0,1,0,0,0,0
+ORI,desk,9,3,OD8025-12LBIP68 输入功率为 2.6 W。,conflict,conflict,1.4,1.4,scalar,0,1,1,0,0,0
+ORI,desk,10,5,OD8025-24MBIP68 额定电流为 0.10 A。,match,match,0.10,0.10,scalar,1,1,1,0,0,0
+ORI,desk,10,0,OD8025-12HHBIP68 额定转速为 3304 转/分钟。,conflict,conflict,3800,3800,scalar,0,1,1,0,0,0
+ORI,desk,10,7,OD8025-48HBIP68 最大风量为 40 CFM。,match,match,40,40,visual,1,1,1,0,0,0
+ORI,desk,10,6,OD8025-24LBIP68 图纸线长标称值为 29 cm。,conflict,unknown,30,,visual,0,0,0,0,1,0
+ORI,desk,10,9,OD8025-48HBIP68 包装盒宽度为 94 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,10,8,OD8025-12HBIP68 含包装重量为 124 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+ORI,desk,10,1,OD8025-12HBIP68 额定转速为 3300 转/分钟。,match,match,3300,3300,scalar,1,1,1,0,0,0
+ORI,desk,10,3,OD8025-12LBIP68 输入功率为 1.4 W。,match,match,1.4,1.4,scalar,1,1,1,0,0,0
+ORI,desk,10,2,OD8025-12MBIP68 输入功率为 2.6 W。,conflict,conflict,1.8,1.8,scalar,0,1,1,0,0,0
+ORI,desk,10,4,OD8025-24HBIP68 额定电流为 204 mA。,conflict,conflict,120,120,scalar,0,1,1,0,0,0
+MW2,direct,1,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,visual,0,1,1,0,0,0
+MW2,direct,1,9,LRS-100N2-36 运输包装含托盘总重为 22 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,1,7,LRS-100N2-48 额定电流为 2.8 A。,conflict,conflict,2.1,2.8,visual,0,1,0,0,0,0
+MW2,direct,1,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,visual,0,1,1,0,0,0
+MW2,direct,1,8,LRS-100N2-24 包装盒高度为 90 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,1,1,LRS-100N2-24 额定电流为 8.5 A。,conflict,conflict,4.2,8.5,visual,0,1,0,0,0,0
+MW2,direct,1,5,LRS-100N2-12 典型效率为 90 %。,conflict,conflict,88,90,visual,0,1,0,0,0,0
+MW2,direct,1,3,LRS-100N2-12 额定功率为 100.8 W。,conflict,match,102,100.8,visual,0,0,0,1,0,0
+MW2,direct,1,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,visual,0,1,1,0,0,0
+MW2,direct,1,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,visual,0,1,0,0,0,0
+MW2,direct,2,8,LRS-100N2-24 包装盒高度为 90 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,2,2,LRS-100N2-36 额定功率为 102 W。,conflict,match,100.8,102,visual,0,0,0,1,0,0
+MW2,direct,2,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,visual,0,1,1,0,0,0
+MW2,direct,2,4,LRS-100N2-48 典型效率为 90 %。,conflict,match,90.5,90,visual,0,0,0,1,0,0
+MW2,direct,2,0,LRS-100N2-12 额定电流为 4200 mA。,conflict,match,8500,4.2,visual,0,0,0,1,0,0
+MW2,direct,2,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,visual,0,1,1,0,0,0
+MW2,direct,2,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,visual,0,1,1,0,0,0
+MW2,direct,2,6,LRS-100N2-24 直流输出电压为 12 V。,conflict,conflict,24,12,visual,0,1,0,0,0,0
+MW2,direct,2,9,LRS-100N2-36 运输包装含托盘总重为 22 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,2,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,visual,0,1,1,0,0,0
+MW2,direct,3,1,LRS-100N2-24 额定电流为 8.6 A。,conflict,conflict,4.2,4.2,visual,0,1,1,0,0,0
+MW2,direct,3,7,LRS-100N2-48 额定电流为 2.9 A。,conflict,conflict,2.1,2.1,visual,0,1,1,0,0,0
+MW2,direct,3,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+MW2,direct,3,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,visual,1,1,0,0,0,0
+MW2,direct,3,9,LRS-100N2-36 运输包装含托盘总重为 23 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,3,8,LRS-100N2-24 包装盒高度为 91 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,3,3,LRS-100N2-12 额定功率为 100.9 W。,conflict,conflict,102,102,visual,0,1,1,0,0,0
+MW2,direct,3,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,visual,1,1,1,0,0,0
+MW2,direct,3,5,LRS-100N2-12 典型效率为 91 %。,conflict,conflict,88,88,visual,0,1,1,0,0,0
+MW2,direct,3,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,visual,1,1,1,0,0,0
+MW2,direct,4,4,LRS-100N2-48 典型效率为 91 %。,conflict,conflict,90.5,90.5,visual,0,1,1,0,0,0
+MW2,direct,4,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,visual,1,1,1,0,0,0
+MW2,direct,4,9,LRS-100N2-36 运输包装含托盘总重为 23 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,4,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,visual,1,1,1,0,0,0
+MW2,direct,4,2,LRS-100N2-36 额定功率为 103 W。,conflict,conflict,100.8,100.8,visual,0,1,1,0,0,0
+MW2,direct,4,6,LRS-100N2-24 直流输出电压为 13 V。,conflict,conflict,24,24,visual,0,1,1,0,0,0
+MW2,direct,4,0,LRS-100N2-12 额定电流为 4201 mA。,conflict,conflict,8500,4.2,visual,0,1,0,0,0,0
+MW2,direct,4,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,visual,1,1,1,0,0,0
+MW2,direct,4,8,LRS-100N2-24 包装盒高度为 91 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,4,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,visual,1,1,1,0,0,0
+MW2,direct,5,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,visual,1,1,1,0,0,0
+MW2,direct,5,7,LRS-100N2-48 额定电流为 3.0 A。,conflict,conflict,2.1,2.1,visual,0,1,1,0,0,0
+MW2,direct,5,8,LRS-100N2-24 包装盒高度为 92 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,5,9,LRS-100N2-36 运输包装含托盘总重为 24 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,5,5,LRS-100N2-12 典型效率为 92 %。,conflict,conflict,88,2.1,visual,0,1,0,0,0,0
+MW2,direct,5,3,LRS-100N2-12 额定功率为 101.0 W。,conflict,conflict,102,2.1,visual,0,1,0,0,0,0
+MW2,direct,5,1,LRS-100N2-24 额定电流为 8.7 A。,conflict,conflict,4.2,2.1,visual,0,1,0,0,0,0
+MW2,direct,5,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,visual,1,1,0,0,0,0
+MW2,direct,5,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+MW2,direct,5,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,visual,1,1,1,0,0,0
+MW2,direct,6,6,LRS-100N2-24 直流输出电压为 14 V。,conflict,conflict,24,24,visual,0,1,1,0,0,0
+MW2,direct,6,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,visual,1,1,1,0,0,0
+MW2,direct,6,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,visual,1,1,1,0,0,0
+MW2,direct,6,8,LRS-100N2-24 包装盒高度为 92 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,6,2,LRS-100N2-36 额定功率为 104 W。,conflict,conflict,100.8,100.8,visual,0,1,1,0,0,0
+MW2,direct,6,9,LRS-100N2-36 运输包装含托盘总重为 24 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,6,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,visual,1,1,1,0,0,0
+MW2,direct,6,0,LRS-100N2-12 额定电流为 4202 mA。,conflict,conflict,8500,4.2,visual,0,1,0,0,0,0
+MW2,direct,6,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,visual,1,1,1,0,0,0
+MW2,direct,6,4,LRS-100N2-48 典型效率为 92 %。,conflict,conflict,90.5,90.5,visual,0,1,1,0,0,0
+MW2,direct,7,3,LRS-100N2-12 额定功率为 101.1 W。,conflict,conflict,102,8.5,visual,0,1,0,0,0,0
+MW2,direct,7,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,visual,1,1,1,0,0,0
+MW2,direct,7,7,LRS-100N2-48 额定电流为 3.1 A。,conflict,conflict,2.1,2.1,visual,0,1,1,0,0,0
+MW2,direct,7,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,visual,1,1,0,0,0,0
+MW2,direct,7,8,LRS-100N2-24 包装盒高度为 93 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,7,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,visual,1,1,1,0,0,0
+MW2,direct,7,9,LRS-100N2-36 运输包装含托盘总重为 25 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,7,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+MW2,direct,7,1,LRS-100N2-24 额定电流为 8.8 A。,conflict,conflict,4.2,4.2,visual,0,1,1,0,0,0
+MW2,direct,7,5,LRS-100N2-12 典型效率为 93 %。,conflict,conflict,88,88,visual,0,1,1,0,0,0
+MW2,direct,8,2,LRS-100N2-36 额定功率为 105 W。,conflict,conflict,100.8,100.8,visual,0,1,1,0,0,0
+MW2,direct,8,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,visual,1,1,1,0,0,0
+MW2,direct,8,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,visual,1,1,1,0,0,0
+MW2,direct,8,4,LRS-100N2-48 典型效率为 93 %。,conflict,conflict,90.5,90.5,visual,0,1,1,0,0,0
+MW2,direct,8,0,LRS-100N2-12 额定电流为 4203 mA。,conflict,conflict,8500,2.8,visual,0,1,0,0,0,0
+MW2,direct,8,8,LRS-100N2-24 包装盒高度为 93 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,8,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,visual,1,1,1,0,0,0
+MW2,direct,8,6,LRS-100N2-24 直流输出电压为 15 V。,conflict,conflict,24,24,visual,0,1,1,0,0,0
+MW2,direct,8,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,visual,1,1,1,0,0,0
+MW2,direct,8,9,LRS-100N2-36 运输包装含托盘总重为 25 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,9,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,visual,1,1,1,0,0,0
+MW2,direct,9,5,LRS-100N2-12 典型效率为 94 %。,conflict,conflict,88,88,visual,0,1,1,0,0,0
+MW2,direct,9,9,LRS-100N2-36 运输包装含托盘总重为 26 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,9,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,visual,1,1,0,0,0,0
+MW2,direct,9,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,visual,1,1,1,0,0,0
+MW2,direct,9,8,LRS-100N2-24 包装盒高度为 94 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,direct,9,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+MW2,direct,9,1,LRS-100N2-24 额定电流为 8.9 A。,conflict,conflict,4.2,4.2,visual,0,1,1,0,0,0
+MW2,direct,9,7,LRS-100N2-48 额定电流为 3.2 A。,conflict,conflict,2.1,2.1,visual,0,1,1,0,0,0
+MW2,direct,9,3,LRS-100N2-12 额定功率为 101.2 W。,conflict,conflict,102,102,visual,0,1,1,0,0,0
+MW2,direct,10,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,visual,1,1,1,0,0,0
+MW2,direct,10,0,LRS-100N2-12 额定电流为 4204 mA。,conflict,conflict,8500,8.5,visual,0,1,0,0,0,0
+MW2,direct,10,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,visual,1,1,1,0,0,0
+MW2,direct,10,6,LRS-100N2-24 直流输出电压为 16 V。,conflict,conflict,24,24,visual,0,1,1,0,0,0
+MW2,direct,10,9,LRS-100N2-36 运输包装含托盘总重为 26 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,10,8,LRS-100N2-24 包装盒高度为 94 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,direct,10,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,visual,1,1,1,0,0,0
+MW2,direct,10,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,visual,1,1,1,0,0,0
+MW2,direct,10,2,LRS-100N2-36 额定功率为 106 W。,conflict,conflict,100.8,100.8,visual,0,1,1,0,0,0
+MW2,direct,10,4,LRS-100N2-48 典型效率为 94 %。,conflict,conflict,90.5,90.5,visual,0,1,1,0,0,0
+MW2,open,1,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,8.5,rag,0,1,0,0,0,0
+MW2,open,1,9,LRS-100N2-36 运输包装含托盘总重为 22 千克。,unknown,conflict,-,2.8,rag,0,0,0,0,0,0
+MW2,open,1,7,LRS-100N2-48 额定电流为 2.8 A。,conflict,conflict,2.1,2.1,rag,0,1,1,0,0,0
+MW2,open,1,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,rag,0,1,1,0,0,0
+MW2,open,1,8,LRS-100N2-24 包装盒高度为 90 mm。,unknown,unknown,-,,rag,0,1,0,0,1,0
+MW2,open,1,1,LRS-100N2-24 额定电流为 8.5 A。,conflict,unknown,4.2,,rag,0,0,0,0,1,0
+MW2,open,1,5,LRS-100N2-12 典型效率为 90 %。,conflict,match,88,90,rag,0,0,0,1,0,0
+MW2,open,1,3,LRS-100N2-12 额定功率为 100.8 W。,conflict,match,102,100.8,rag,0,0,0,1,0,0
+MW2,open,1,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,rag,0,1,1,0,0,0
+MW2,open,1,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,rag,0,1,0,0,0,0
+MW2,open,2,8,LRS-100N2-24 包装盒高度为 90 mm。,unknown,unknown,-,,rag,1,1,0,0,1,0
+MW2,open,2,2,LRS-100N2-36 额定功率为 102 W。,conflict,match,100.8,8.5,rag,0,0,0,1,0,0
+MW2,open,2,1,LRS-100N2-24 额定电流为 4.2 A。,match,conflict,4.2,4.2,rag,0,0,0,0,0,0
+MW2,open,2,4,LRS-100N2-48 典型效率为 90 %。,conflict,match,90.5,90,rag,0,0,0,1,0,0
+MW2,open,2,0,LRS-100N2-12 额定电流为 4200 mA。,conflict,match,8500,4.2,rag,0,0,0,1,0,0
+MW2,open,2,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,rag,0,1,1,0,0,0
+MW2,open,2,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,rag,0,1,1,0,0,0
+MW2,open,2,6,LRS-100N2-24 直流输出电压为 12 V。,conflict,conflict,24,12,rag,0,1,0,0,0,0
+MW2,open,2,9,LRS-100N2-36 运输包装含托盘总重为 22 千克。,unknown,conflict,-,2.8,rag,1,0,0,0,0,0
+MW2,open,2,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,rag,0,1,1,0,0,0
+MW2,open,3,1,LRS-100N2-24 额定电流为 8.6 A。,conflict,match,4.2,8.5,rag,0,0,0,1,0,0
+MW2,open,3,7,LRS-100N2-48 额定电流为 2.9 A。,conflict,conflict,2.1,4.2,rag,0,1,0,0,0,0
+MW2,open,3,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,rag,1,1,1,0,0,0
+MW2,open,3,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,rag,1,1,0,0,0,0
+MW2,open,3,9,LRS-100N2-36 运输包装含托盘总重为 23 千克。,unknown,conflict,-,2.8,rag,0,0,0,0,0,0
+MW2,open,3,8,LRS-100N2-24 包装盒高度为 91 mm。,unknown,conflict,-,2.1,rag,0,0,0,0,0,0
+MW2,open,3,3,LRS-100N2-12 额定功率为 100.9 W。,conflict,match,102,102,rag,0,0,0,1,0,0
+MW2,open,3,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,rag,1,1,1,0,0,0
+MW2,open,3,5,LRS-100N2-12 典型效率为 91 %。,conflict,match,88,100.800000,rag,0,0,0,1,0,0
+MW2,open,3,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,8.5,rag,1,1,0,0,0,0
+MW2,open,4,4,LRS-100N2-48 典型效率为 91 %。,conflict,match,90.5,8.5,rag,0,0,0,1,0,0
+MW2,open,4,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,rag,1,1,1,0,0,0
+MW2,open,4,9,LRS-100N2-36 运输包装含托盘总重为 23 千克。,unknown,conflict,-,2.8,rag,1,0,0,0,0,0
+MW2,open,4,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,rag,1,1,1,0,0,0
+MW2,open,4,2,LRS-100N2-36 额定功率为 103 W。,conflict,conflict,100.8,100.8,rag,0,1,1,0,0,0
+MW2,open,4,6,LRS-100N2-24 直流输出电压为 13 V。,conflict,conflict,24,100.8,rag,0,1,0,0,0,0
+MW2,open,4,0,LRS-100N2-12 额定电流为 4201 mA。,conflict,conflict,8500,100.8,rag,0,1,0,0,0,0
+MW2,open,4,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,rag,1,1,1,0,0,0
+MW2,open,4,8,LRS-100N2-24 包装盒高度为 91 mm。,unknown,conflict,-,2.1,rag,1,0,0,0,0,0
+MW2,open,4,1,LRS-100N2-24 额定电流为 4.2 A。,match,conflict,4.2,4.2,rag,1,0,0,0,0,0
+MW2,open,5,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,rag,1,1,1,0,0,0
+MW2,open,5,7,LRS-100N2-48 额定电流为 3.0 A。,conflict,match,2.1,8.5,rag,0,0,0,1,0,0
+MW2,open,5,8,LRS-100N2-24 包装盒高度为 92 mm。,unknown,conflict,-,4.2,rag,0,0,0,0,0,0
+MW2,open,5,9,LRS-100N2-36 运输包装含托盘总重为 24 千克。,unknown,conflict,-,2.8,rag,0,0,0,0,0,0
+MW2,open,5,5,LRS-100N2-12 典型效率为 92 %。,conflict,conflict,88,2.1,rag,0,1,0,0,0,0
+MW2,open,5,3,LRS-100N2-12 额定功率为 101.0 W。,conflict,match,102,102,rag,0,0,0,1,0,0
+MW2,open,5,1,LRS-100N2-24 额定电流为 8.7 A。,conflict,conflict,4.2,100.8,rag,0,1,0,0,0,0
+MW2,open,5,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,rag,1,1,0,0,0,0
+MW2,open,5,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,rag,1,1,1,0,0,0
+MW2,open,5,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,8.5,rag,1,1,0,0,0,0
+MW2,open,6,6,LRS-100N2-24 直流输出电压为 14 V。,conflict,conflict,24,4.2,rag,0,1,0,0,0,0
+MW2,open,6,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,rag,1,1,1,0,0,0
+MW2,open,6,1,LRS-100N2-24 额定电流为 4.2 A。,match,conflict,4.2,4.2,rag,1,0,0,0,0,0
+MW2,open,6,8,LRS-100N2-24 包装盒高度为 92 mm。,unknown,conflict,-,4.2,rag,1,0,0,0,0,0
+MW2,open,6,2,LRS-100N2-36 额定功率为 104 W。,conflict,conflict,100.8,100.8,rag,0,1,1,0,0,0
+MW2,open,6,9,LRS-100N2-36 运输包装含托盘总重为 24 千克。,unknown,conflict,-,2.8,rag,1,0,0,0,0,0
+MW2,open,6,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,rag,1,1,1,0,0,0
+MW2,open,6,0,LRS-100N2-12 额定电流为 4202 mA。,conflict,match,8500,8.5,rag,0,0,0,1,0,0
+MW2,open,6,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,rag,1,1,1,0,0,0
+MW2,open,6,4,LRS-100N2-48 典型效率为 92 %。,conflict,conflict,90.5,90.5,rag,0,1,1,0,0,0
+MW2,open,7,3,LRS-100N2-12 额定功率为 101.1 W。,conflict,match,102,102,rag,0,0,0,1,0,0
+MW2,open,7,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,8.5,rag,1,1,0,0,0,0
+MW2,open,7,7,LRS-100N2-48 额定电流为 3.1 A。,conflict,conflict,2.1,3.1,rag,0,1,0,0,0,0
+MW2,open,7,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,rag,1,1,0,0,0,0
+MW2,open,7,8,LRS-100N2-24 包装盒高度为 93 mm。,unknown,unknown,-,,rag,0,1,0,0,1,0
+MW2,open,7,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,rag,1,1,1,0,0,0
+MW2,open,7,9,LRS-100N2-36 运输包装含托盘总重为 25 千克。,unknown,unknown,-,,rag,0,1,0,0,1,0
+MW2,open,7,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,rag,1,1,1,0,0,0
+MW2,open,7,1,LRS-100N2-24 额定电流为 8.8 A。,conflict,conflict,4.2,8.8,rag,0,1,0,0,0,0
+MW2,open,7,5,LRS-100N2-12 典型效率为 93 %。,conflict,conflict,88,93,rag,0,1,0,0,0,0
+MW2,open,8,2,LRS-100N2-36 额定功率为 105 W。,conflict,match,100.8,100.8,rag,0,0,0,1,0,0
+MW2,open,8,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,rag,1,1,1,0,0,0
+MW2,open,8,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,rag,1,1,1,0,0,0
+MW2,open,8,4,LRS-100N2-48 典型效率为 93 %。,conflict,conflict,90.5,90.5,rag,0,1,1,0,0,0
+MW2,open,8,0,LRS-100N2-12 额定电流为 4203 mA。,conflict,match,8500,8.5,rag,0,0,0,1,0,0
+MW2,open,8,8,LRS-100N2-24 包装盒高度为 93 mm。,unknown,unknown,-,,rag,1,1,0,0,1,0
+MW2,open,8,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,rag,1,1,1,0,0,0
+MW2,open,8,6,LRS-100N2-24 直流输出电压为 15 V。,conflict,conflict,24,24,rag,0,1,1,0,0,0
+MW2,open,8,1,LRS-100N2-24 额定电流为 4.2 A。,match,conflict,4.2,4.2,rag,1,0,0,0,0,0
+MW2,open,8,9,LRS-100N2-36 运输包装含托盘总重为 25 千克。,unknown,unknown,-,,rag,1,1,0,0,1,0
+MW2,open,9,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,8.5,rag,1,1,0,0,0,0
+MW2,open,9,5,LRS-100N2-12 典型效率为 94 %。,conflict,conflict,88,8.5,rag,0,1,0,0,0,0
+MW2,open,9,9,LRS-100N2-36 运输包装含托盘总重为 26 千克。,unknown,unknown,-,,rag,0,1,0,0,1,0
+MW2,open,9,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8.5,rag,1,1,0,0,0,0
+MW2,open,9,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,rag,1,1,1,0,0,0
+MW2,open,9,8,LRS-100N2-24 包装盒高度为 94 mm。,unknown,unknown,-,,rag,0,1,0,0,1,0
+MW2,open,9,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,rag,1,1,1,0,0,0
+MW2,open,9,1,LRS-100N2-24 额定电流为 8.9 A。,conflict,unknown,4.2,,rag,0,0,0,0,1,0
+MW2,open,9,7,LRS-100N2-48 额定电流为 3.2 A。,conflict,unknown,2.1,,rag,0,0,0,0,1,0
+MW2,open,9,3,LRS-100N2-12 额定功率为 101.2 W。,conflict,unknown,102,,rag,0,0,0,0,1,0
+MW2,open,10,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,rag,1,1,1,0,0,0
+MW2,open,10,0,LRS-100N2-12 额定电流为 4204 mA。,conflict,match,8500,8.5,rag,0,0,0,1,0,0
+MW2,open,10,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,rag,1,1,1,0,0,0
+MW2,open,10,6,LRS-100N2-24 直流输出电压为 16 V。,conflict,conflict,24,16,rag,0,1,0,0,0,0
+MW2,open,10,9,LRS-100N2-36 运输包装含托盘总重为 26 千克。,unknown,unknown,-,,rag,1,1,0,0,1,0
+MW2,open,10,8,LRS-100N2-24 包装盒高度为 94 mm。,unknown,unknown,-,,rag,1,1,0,0,1,0
+MW2,open,10,1,LRS-100N2-24 额定电流为 4.2 A。,match,conflict,4.2,4.2,rag,1,0,0,0,0,0
+MW2,open,10,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,rag,1,1,1,0,0,0
+MW2,open,10,2,LRS-100N2-36 额定功率为 106 W。,conflict,conflict,100.8,106,rag,0,1,0,0,0,0
+MW2,open,10,4,LRS-100N2-48 典型效率为 94 %。,conflict,conflict,90.5,94,rag,0,1,0,0,0,0
+MW2,desk,1,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,scalar,0,1,1,0,0,0
+MW2,desk,1,9,LRS-100N2-36 运输包装含托盘总重为 22 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,desk,1,7,LRS-100N2-48 额定电流为 2.8 A。,conflict,conflict,2.1,2.1,scalar,0,1,1,0,0,0
+MW2,desk,1,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,scalar,0,1,1,0,0,0
+MW2,desk,1,8,LRS-100N2-24 包装盒高度为 90 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,desk,1,1,LRS-100N2-24 额定电流为 8.5 A。,conflict,conflict,4.2,4.2,scalar,0,1,1,0,0,0
+MW2,desk,1,5,LRS-100N2-12 典型效率为 90 %。,conflict,conflict,88,88,scalar,0,1,1,0,0,0
+MW2,desk,1,3,LRS-100N2-12 额定功率为 100.8 W。,conflict,conflict,102,102,scalar,0,1,1,0,0,0
+MW2,desk,1,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,scalar,0,1,1,0,0,0
+MW2,desk,1,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8500,scalar,0,1,1,0,0,0
+MW2,desk,2,8,LRS-100N2-24 包装盒高度为 90 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,desk,2,2,LRS-100N2-36 额定功率为 102 W。,conflict,conflict,100.8,100.8,scalar,0,1,1,0,0,0
+MW2,desk,2,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,scalar,0,1,1,0,0,0
+MW2,desk,2,4,LRS-100N2-48 典型效率为 90 %。,conflict,conflict,90.5,90.5,scalar,0,1,1,0,0,0
+MW2,desk,2,0,LRS-100N2-12 额定电流为 4200 mA。,conflict,conflict,8500,8500,scalar,0,1,1,0,0,0
+MW2,desk,2,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,scalar,0,1,1,0,0,0
+MW2,desk,2,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,scalar,0,1,1,0,0,0
+MW2,desk,2,6,LRS-100N2-24 直流输出电压为 12 V。,conflict,conflict,24,24,scalar,0,1,1,0,0,0
+MW2,desk,2,9,LRS-100N2-36 运输包装含托盘总重为 22 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,desk,2,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,scalar,0,1,1,0,0,0
+MW2,desk,3,1,LRS-100N2-24 额定电流为 8.6 A。,conflict,conflict,4.2,4.2,scalar,0,1,1,0,0,0
+MW2,desk,3,7,LRS-100N2-48 额定电流为 2.9 A。,conflict,conflict,2.1,2.1,scalar,0,1,1,0,0,0
+MW2,desk,3,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,scalar,1,1,1,0,0,0
+MW2,desk,3,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8500,scalar,1,1,1,0,0,0
+MW2,desk,3,9,LRS-100N2-36 运输包装含托盘总重为 23 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,desk,3,8,LRS-100N2-24 包装盒高度为 91 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,desk,3,3,LRS-100N2-12 额定功率为 100.9 W。,conflict,conflict,102,102,scalar,0,1,1,0,0,0
+MW2,desk,3,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,scalar,1,1,1,0,0,0
+MW2,desk,3,5,LRS-100N2-12 典型效率为 91 %。,conflict,conflict,88,88,scalar,0,1,1,0,0,0
+MW2,desk,3,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,scalar,1,1,1,0,0,0
+MW2,desk,4,4,LRS-100N2-48 典型效率为 91 %。,conflict,conflict,90.5,90.5,scalar,0,1,1,0,0,0
+MW2,desk,4,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,scalar,1,1,1,0,0,0
+MW2,desk,4,9,LRS-100N2-36 运输包装含托盘总重为 23 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,desk,4,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,scalar,1,1,1,0,0,0
+MW2,desk,4,2,LRS-100N2-36 额定功率为 103 W。,conflict,conflict,100.8,100.8,scalar,0,1,1,0,0,0
+MW2,desk,4,6,LRS-100N2-24 直流输出电压为 13 V。,conflict,conflict,24,24,scalar,0,1,1,0,0,0
+MW2,desk,4,0,LRS-100N2-12 额定电流为 4201 mA。,conflict,conflict,8500,8500,scalar,0,1,1,0,0,0
+MW2,desk,4,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,scalar,1,1,1,0,0,0
+MW2,desk,4,8,LRS-100N2-24 包装盒高度为 91 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,desk,4,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,scalar,1,1,1,0,0,0
+MW2,desk,5,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,scalar,1,1,1,0,0,0
+MW2,desk,5,7,LRS-100N2-48 额定电流为 3.0 A。,conflict,conflict,2.1,2.1,scalar,0,1,1,0,0,0
+MW2,desk,5,8,LRS-100N2-24 包装盒高度为 92 mm。,unknown,match,-,92,visual,0,0,0,1,0,0
+MW2,desk,5,9,LRS-100N2-36 运输包装含托盘总重为 24 千克。,unknown,conflict,-,24,visual,0,0,0,0,0,0
+MW2,desk,5,5,LRS-100N2-12 典型效率为 92 %。,conflict,conflict,88,88,scalar,0,1,1,0,0,0
+MW2,desk,5,3,LRS-100N2-12 额定功率为 101.0 W。,conflict,conflict,102,102,scalar,0,1,1,0,0,0
+MW2,desk,5,1,LRS-100N2-24 额定电流为 8.7 A。,conflict,conflict,4.2,4.2,scalar,0,1,1,0,0,0
+MW2,desk,5,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8500,scalar,1,1,1,0,0,0
+MW2,desk,5,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,scalar,1,1,1,0,0,0
+MW2,desk,5,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,scalar,1,1,1,0,0,0
+MW2,desk,6,6,LRS-100N2-24 直流输出电压为 14 V。,conflict,conflict,24,24,scalar,0,1,1,0,0,0
+MW2,desk,6,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,scalar,1,1,1,0,0,0
+MW2,desk,6,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,scalar,1,1,1,0,0,0
+MW2,desk,6,8,LRS-100N2-24 包装盒高度为 92 mm。,unknown,match,-,92,visual,1,0,0,1,0,0
+MW2,desk,6,2,LRS-100N2-36 额定功率为 104 W。,conflict,conflict,100.8,100.8,scalar,0,1,1,0,0,0
+MW2,desk,6,9,LRS-100N2-36 运输包装含托盘总重为 24 千克。,unknown,conflict,-,24,visual,1,0,0,0,0,0
+MW2,desk,6,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,scalar,1,1,1,0,0,0
+MW2,desk,6,0,LRS-100N2-12 额定电流为 4202 mA。,conflict,conflict,8500,8500,scalar,0,1,1,0,0,0
+MW2,desk,6,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,scalar,1,1,1,0,0,0
+MW2,desk,6,4,LRS-100N2-48 典型效率为 92 %。,conflict,conflict,90.5,90.5,scalar,0,1,1,0,0,0
+MW2,desk,7,3,LRS-100N2-12 额定功率为 101.1 W。,conflict,conflict,102,102,scalar,0,1,1,0,0,0
+MW2,desk,7,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,scalar,1,1,1,0,0,0
+MW2,desk,7,7,LRS-100N2-48 额定电流为 3.1 A。,conflict,conflict,2.1,2.1,scalar,0,1,1,0,0,0
+MW2,desk,7,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8500,scalar,1,1,1,0,0,0
+MW2,desk,7,8,LRS-100N2-24 包装盒高度为 93 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,desk,7,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,scalar,1,1,1,0,0,0
+MW2,desk,7,9,LRS-100N2-36 运输包装含托盘总重为 25 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,desk,7,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,scalar,1,1,1,0,0,0
+MW2,desk,7,1,LRS-100N2-24 额定电流为 8.8 A。,conflict,conflict,4.2,4.2,scalar,0,1,1,0,0,0
+MW2,desk,7,5,LRS-100N2-12 典型效率为 93 %。,conflict,conflict,88,88,scalar,0,1,1,0,0,0
+MW2,desk,8,2,LRS-100N2-36 额定功率为 105 W。,conflict,conflict,100.8,100.8,scalar,0,1,1,0,0,0
+MW2,desk,8,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,scalar,1,1,1,0,0,0
+MW2,desk,8,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,scalar,1,1,1,0,0,0
+MW2,desk,8,4,LRS-100N2-48 典型效率为 93 %。,conflict,conflict,90.5,90.5,scalar,0,1,1,0,0,0
+MW2,desk,8,0,LRS-100N2-12 额定电流为 4203 mA。,conflict,conflict,8500,8500,scalar,0,1,1,0,0,0
+MW2,desk,8,8,LRS-100N2-24 包装盒高度为 93 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,desk,8,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,scalar,1,1,1,0,0,0
+MW2,desk,8,6,LRS-100N2-24 直流输出电压为 15 V。,conflict,conflict,24,24,scalar,0,1,1,0,0,0
+MW2,desk,8,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,scalar,1,1,1,0,0,0
+MW2,desk,8,9,LRS-100N2-36 运输包装含托盘总重为 25 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,desk,9,2,LRS-100N2-36 额定功率为 100.8 W。,match,match,100.8,100.8,scalar,1,1,1,0,0,0
+MW2,desk,9,5,LRS-100N2-12 典型效率为 94 %。,conflict,conflict,88,88,scalar,0,1,1,0,0,0
+MW2,desk,9,9,LRS-100N2-36 运输包装含托盘总重为 26 千克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,desk,9,0,LRS-100N2-12 额定电流为 8500 mA。,match,match,8500,8500,scalar,1,1,1,0,0,0
+MW2,desk,9,4,LRS-100N2-48 典型效率为 90.5 %。,match,match,90.5,90.5,scalar,1,1,1,0,0,0
+MW2,desk,9,8,LRS-100N2-24 包装盒高度为 94 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+MW2,desk,9,6,LRS-100N2-24 直流输出电压为 24 V。,match,match,24,24,scalar,1,1,1,0,0,0
+MW2,desk,9,1,LRS-100N2-24 额定电流为 8.9 A。,conflict,conflict,4.2,4.2,scalar,0,1,1,0,0,0
+MW2,desk,9,7,LRS-100N2-48 额定电流为 3.2 A。,conflict,conflict,2.1,2.1,scalar,0,1,1,0,0,0
+MW2,desk,9,3,LRS-100N2-12 额定功率为 101.2 W。,conflict,conflict,102,102,scalar,0,1,1,0,0,0
+MW2,desk,10,5,LRS-100N2-12 典型效率为 88 %。,match,match,88,88,scalar,1,1,1,0,0,0
+MW2,desk,10,0,LRS-100N2-12 额定电流为 4204 mA。,conflict,conflict,8500,8500,scalar,0,1,1,0,0,0
+MW2,desk,10,7,LRS-100N2-48 额定电流为 2.1 A。,match,match,2.1,2.1,scalar,1,1,1,0,0,0
+MW2,desk,10,6,LRS-100N2-24 直流输出电压为 16 V。,conflict,conflict,24,24,scalar,0,1,1,0,0,0
+MW2,desk,10,9,LRS-100N2-36 运输包装含托盘总重为 26 千克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,desk,10,8,LRS-100N2-24 包装盒高度为 94 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+MW2,desk,10,1,LRS-100N2-24 额定电流为 4.2 A。,match,match,4.2,4.2,scalar,1,1,1,0,0,0
+MW2,desk,10,3,LRS-100N2-12 额定功率为 102 W。,match,match,102,102,scalar,1,1,1,0,0,0
+MW2,desk,10,2,LRS-100N2-36 额定功率为 106 W。,conflict,conflict,100.8,100.8,scalar,0,1,1,0,0,0
+MW2,desk,10,4,LRS-100N2-48 典型效率为 94 %。,conflict,conflict,90.5,90.5,scalar,0,1,1,0,0,0
+OMR2,direct,1,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,0,1,1,0,0,0
+OMR2,direct,1,9,S8VK-G12024 机身宽度为 40 mm。,unknown,match,-,40,visual,0,0,0,1,0,0
+OMR2,direct,1,7,S8VK-G06012 增强电流 Boost Current为 4.5 A。,conflict,conflict,5.4,4.5,visual,0,1,0,0,0,0
+OMR2,direct,1,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,0,1,1,0,0,0
+OMR2,direct,1,8,S8VK-G48024 裸机重量为 700 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+OMR2,direct,1,1,S8VK-G01512 增强电流 Boost Current为 1.2 A。,conflict,conflict,1.44,1.2,visual,0,1,0,0,0,0
+OMR2,direct,1,5,S8VK-G48048 增强电流 Boost Current为 10 A。,conflict,match,12,10,visual,0,0,0,1,0,0
+OMR2,direct,1,3,S8VK-G01524 额定输出电流为 0.78 A。,conflict,conflict,0.65,0.78,visual,0,1,0,0,0,0
+OMR2,direct,1,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,0,1,1,0,0,0
+OMR2,direct,1,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,0,1,1,0,0,0
+OMR2,direct,2,8,S8VK-G48024 裸机重量为 700 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+OMR2,direct,2,2,S8VK-G03024 输出电压为 12 V。,conflict,match,24,12,visual,0,0,0,1,0,0
+OMR2,direct,2,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,0,1,1,0,0,0
+OMR2,direct,2,4,S8VK-G24048 额定功率为 480 W。,conflict,match,240,480,visual,0,0,0,1,0,0
+OMR2,direct,2,0,S8VK-G01505 额定输出电流为 3.6 A。,conflict,match,3,3.6,visual,0,0,0,1,0,0
+OMR2,direct,2,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,0,1,1,0,0,0
+OMR2,direct,2,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,0,1,1,0,0,0
+OMR2,direct,2,6,S8VK-G03012 额定输出电流为 3 A。,conflict,match,2.5,3,visual,0,0,0,1,0,0
+OMR2,direct,2,9,S8VK-G12024 机身宽度为 40 mm。,unknown,match,-,40,visual,1,0,0,1,0,0
+OMR2,direct,2,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,0,1,1,0,0,0
+OMR2,direct,3,1,S8VK-G01512 增强电流 Boost Current为 1.3 A。,conflict,match,1.44,1.2,visual,0,0,0,1,0,0
+OMR2,direct,3,7,S8VK-G06012 增强电流 Boost Current为 4.6 A。,conflict,match,5.4,4.5,visual,0,0,0,1,0,0
+OMR2,direct,3,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,1,1,1,0,0,0
+OMR2,direct,3,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,1,1,1,0,0,0
+OMR2,direct,3,9,S8VK-G12024 机身宽度为 41 mm。,unknown,match,-,41,visual,0,0,0,1,0,0
+OMR2,direct,3,8,S8VK-G48024 裸机重量为 701 克。,unknown,match,-,701,visual,0,0,0,1,0,0
+OMR2,direct,3,3,S8VK-G01524 额定输出电流为 0.79 A。,conflict,match,0.65,0.79,visual,0,0,0,1,0,0
+OMR2,direct,3,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,1,1,1,0,0,0
+OMR2,direct,3,5,S8VK-G48048 增强电流 Boost Current为 11 A。,conflict,match,12,11,visual,0,0,0,1,0,0
+OMR2,direct,3,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+OMR2,direct,4,4,S8VK-G24048 额定功率为 481 W。,conflict,match,240,15,visual,0,0,0,1,0,0
+OMR2,direct,4,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,1,1,1,0,0,0
+OMR2,direct,4,9,S8VK-G12024 机身宽度为 41 mm。,unknown,match,-,41,visual,1,0,0,1,0,0
+OMR2,direct,4,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,1,1,1,0,0,0
+OMR2,direct,4,2,S8VK-G03024 输出电压为 13 V。,conflict,conflict,24,12,visual,0,1,0,0,0,0
+OMR2,direct,4,6,S8VK-G03012 额定输出电流为 4 A。,conflict,conflict,2.5,4,visual,0,1,0,0,0,0
+OMR2,direct,4,0,S8VK-G01505 额定输出电流为 3.7 A。,conflict,conflict,3,3.6,visual,0,1,0,0,0,0
+OMR2,direct,4,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,1,1,1,0,0,0
+OMR2,direct,4,8,S8VK-G48024 裸机重量为 701 克。,unknown,match,-,701,visual,1,0,0,1,0,0
+OMR2,direct,4,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,1,1,1,0,0,0
+OMR2,direct,5,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,1,1,1,0,0,0
+OMR2,direct,5,7,S8VK-G06012 增强电流 Boost Current为 4.7 A。,conflict,match,5.4,15,visual,0,0,0,1,0,0
+OMR2,direct,5,8,S8VK-G48024 裸机重量为 702 克。,unknown,match,-,30,visual,0,0,0,1,0,0
+OMR2,direct,5,9,S8VK-G12024 机身宽度为 42 mm。,unknown,match,-,60,visual,0,0,0,1,0,0
+OMR2,direct,5,5,S8VK-G48048 增强电流 Boost Current为 14 A。,conflict,match,12,120,visual,0,0,0,1,0,0
+OMR2,direct,5,3,S8VK-G01524 额定输出电流为 0.80 A。,conflict,match,0.65,240,visual,0,0,0,1,0,0
+OMR2,direct,5,1,S8VK-G01512 增强电流 Boost Current为 1.4 A。,conflict,match,1.44,480,visual,0,0,0,1,0,0
+OMR2,direct,5,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,1,1,1,0,0,0
+OMR2,direct,5,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,1,1,1,0,0,0
+OMR2,direct,5,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+OMR2,direct,6,6,S8VK-G03012 额定输出电流为 5 A。,conflict,match,2.5,5,visual,0,0,0,1,0,0
+OMR2,direct,6,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,1,1,1,0,0,0
+OMR2,direct,6,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,1,1,1,0,0,0
+OMR2,direct,6,8,S8VK-G48024 裸机重量为 702 克。,unknown,match,-,30,visual,1,0,0,1,0,0
+OMR2,direct,6,2,S8VK-G03024 输出电压为 14 V。,conflict,conflict,24,12,visual,0,1,0,0,0,0
+OMR2,direct,6,9,S8VK-G12024 机身宽度为 42 mm。,unknown,match,-,60,visual,1,0,0,1,0,0
+OMR2,direct,6,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,1,1,1,0,0,0
+OMR2,direct,6,0,S8VK-G01505 额定输出电流为 3.8 A。,conflict,conflict,3,3.6,visual,0,1,0,0,0,0
+OMR2,direct,6,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,1,1,1,0,0,0
+OMR2,direct,6,4,S8VK-G24048 额定功率为 482 W。,conflict,conflict,240,480,visual,0,1,0,0,0,0
+OMR2,direct,7,3,S8VK-G01524 额定输出电流为 0.81 A。,conflict,conflict,0.65,0.65,visual,0,1,1,0,0,0
+OMR2,direct,7,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+OMR2,direct,7,7,S8VK-G06012 增强电流 Boost Current为 4.8 A。,conflict,conflict,5.4,5.4,visual,0,1,1,0,0,0
+OMR2,direct,7,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,1,1,1,0,0,0
+OMR2,direct,7,8,S8VK-G48024 裸机重量为 703 克。,unknown,conflict,-,24,visual,0,0,0,0,0,0
+OMR2,direct,7,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,1,1,1,0,0,0
+OMR2,direct,7,9,S8VK-G12024 机身宽度为 43 mm。,unknown,conflict,-,1.2,visual,0,0,0,0,0,0
+OMR2,direct,7,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,1,1,1,0,0,0
+OMR2,direct,7,1,S8VK-G01512 增强电流 Boost Current为 1.5 A。,conflict,conflict,1.44,12,visual,0,1,0,0,0,0
+OMR2,direct,7,5,S8VK-G48048 增强电流 Boost Current为 13 A。,conflict,conflict,12,12,visual,0,1,1,0,0,0
+OMR2,direct,8,2,S8VK-G03024 输出电压为 15 V。,conflict,conflict,24,12,visual,0,1,0,0,0,0
+OMR2,direct,8,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,1,1,1,0,0,0
+OMR2,direct,8,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,1,1,1,0,0,0
+OMR2,direct,8,4,S8VK-G24048 额定功率为 483 W。,conflict,conflict,240,480,visual,0,1,0,0,0,0
+OMR2,direct,8,0,S8VK-G01505 额定输出电流为 3.9 A。,conflict,conflict,3,3.6,visual,0,1,0,0,0,0
+OMR2,direct,8,8,S8VK-G48024 裸机重量为 703 克。,unknown,conflict,-,24,visual,1,0,0,0,0,0
+OMR2,direct,8,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,1,1,1,0,0,0
+OMR2,direct,8,6,S8VK-G03012 额定输出电流为 6 A。,conflict,conflict,2.5,6,visual,0,1,0,0,0,0
+OMR2,direct,8,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,1,1,1,0,0,0
+OMR2,direct,8,9,S8VK-G12024 机身宽度为 43 mm。,unknown,conflict,-,1.2,visual,1,0,0,0,0,0
+OMR2,direct,9,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+OMR2,direct,9,5,S8VK-G48048 增强电流 Boost Current为 14 A。,conflict,match,12,120,visual,1,0,0,1,0,0
+OMR2,direct,9,9,S8VK-G12024 机身宽度为 44 mm。,unknown,match,-,44,visual,0,0,0,1,0,0
+OMR2,direct,9,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,1,1,1,0,0,0
+OMR2,direct,9,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,1,1,1,0,0,0
+OMR2,direct,9,8,S8VK-G48024 裸机重量为 704 克。,unknown,match,-,704,visual,0,0,0,1,0,0
+OMR2,direct,9,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,1,1,1,0,0,0
+OMR2,direct,9,1,S8VK-G01512 增强电流 Boost Current为 1.6 A。,conflict,conflict,1.44,1.6,visual,0,1,0,0,0,0
+OMR2,direct,9,7,S8VK-G06012 增强电流 Boost Current为 4.9 A。,conflict,conflict,5.4,4.9,visual,0,1,0,0,0,0
+OMR2,direct,9,3,S8VK-G01524 额定输出电流为 0.82 A。,conflict,conflict,0.65,0.82,visual,0,1,0,0,0,0
+OMR2,direct,10,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,1,1,1,0,0,0
+OMR2,direct,10,0,S8VK-G01505 额定输出电流为 4.0 A。,conflict,conflict,3,5,visual,0,1,0,0,0,0
+OMR2,direct,10,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,1,1,1,0,0,0
+OMR2,direct,10,6,S8VK-G03012 额定输出电流为 7 A。,conflict,conflict,2.5,7,visual,0,1,0,0,0,0
+OMR2,direct,10,9,S8VK-G12024 机身宽度为 44 mm。,unknown,match,-,44,visual,1,0,0,1,0,0
+OMR2,direct,10,8,S8VK-G48024 裸机重量为 704 克。,unknown,match,-,704,visual,1,0,0,1,0,0
+OMR2,direct,10,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,1,1,1,0,0,0
+OMR2,direct,10,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,1,1,1,0,0,0
+OMR2,direct,10,2,S8VK-G03024 输出电压为 16 V。,conflict,conflict,24,16,visual,0,1,0,0,0,0
+OMR2,direct,10,4,S8VK-G24048 额定功率为 484 W。,conflict,conflict,240,484,visual,0,1,0,0,0,0
+OMR2,open,1,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,rag,0,1,1,0,0,0
+OMR2,open,1,9,S8VK-G12024 机身宽度为 40 mm。,unknown,match,-,40,rag,0,0,0,1,0,0
+OMR2,open,1,7,S8VK-G06012 增强电流 Boost Current为 4.5 A。,conflict,match,5.4,4.5,rag,0,0,0,1,0,0
+OMR2,open,1,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,rag,0,1,1,0,0,0
+OMR2,open,1,8,S8VK-G48024 裸机重量为 700 克。,unknown,match,-,700,rag,0,0,0,1,0,0
+OMR2,open,1,1,S8VK-G01512 增强电流 Boost Current为 1.2 A。,conflict,match,1.44,1.2,rag,0,0,0,1,0,0
+OMR2,open,1,5,S8VK-G48048 增强电流 Boost Current为 10 A。,conflict,match,12,10,rag,0,0,0,1,0,0
+OMR2,open,1,3,S8VK-G01524 额定输出电流为 0.78 A。,conflict,match,0.65,0.78,rag,0,0,0,1,0,0
+OMR2,open,1,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,rag,0,1,1,0,0,0
+OMR2,open,1,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,rag,0,1,1,0,0,0
+OMR2,open,2,8,S8VK-G48024 裸机重量为 700 克。,unknown,match,-,700,rag,1,0,0,1,0,0
+OMR2,open,2,2,S8VK-G03024 输出电压为 12 V。,conflict,conflict,24,1.2,rag,0,1,0,0,0,0
+OMR2,open,2,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.2,rag,0,1,0,0,0,0
+OMR2,open,2,4,S8VK-G24048 额定功率为 480 W。,conflict,match,240,120,rag,0,0,0,1,0,0
+OMR2,open,2,0,S8VK-G01505 额定输出电流为 3.6 A。,conflict,match,3,3.6,rag,0,0,0,1,0,0
+OMR2,open,2,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,rag,0,1,1,0,0,0
+OMR2,open,2,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,rag,0,1,1,0,0,0
+OMR2,open,2,6,S8VK-G03012 额定输出电流为 3 A。,conflict,match,2.5,3,rag,0,0,0,1,0,0
+OMR2,open,2,9,S8VK-G12024 机身宽度为 40 mm。,unknown,match,-,40,rag,1,0,0,1,0,0
+OMR2,open,2,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,rag,0,1,1,0,0,0
+OMR2,open,3,1,S8VK-G01512 增强电流 Boost Current为 1.3 A。,conflict,match,1.44,1.44,rag,0,0,0,1,0,0
+OMR2,open,3,7,S8VK-G06012 增强电流 Boost Current为 4.6 A。,conflict,conflict,5.4,4.6,rag,0,1,0,0,0,0
+OMR2,open,3,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,rag,1,1,1,0,0,0
+OMR2,open,3,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,rag,1,1,1,0,0,0
+OMR2,open,3,9,S8VK-G12024 机身宽度为 41 mm。,unknown,match,-,41,rag,0,0,0,1,0,0
+OMR2,open,3,8,S8VK-G48024 裸机重量为 701 克。,unknown,match,-,701,rag,0,0,0,1,0,0
+OMR2,open,3,3,S8VK-G01524 额定输出电流为 0.79 A。,conflict,conflict,0.65,0.79,rag,0,1,0,0,0,0
+OMR2,open,3,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,rag,1,1,1,0,0,0
+OMR2,open,3,5,S8VK-G48048 增强电流 Boost Current为 11 A。,conflict,conflict,12,11,rag,0,1,0,0,0,0
+OMR2,open,3,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,rag,1,1,1,0,0,0
+OMR2,open,4,4,S8VK-G24048 额定功率为 481 W。,conflict,match,240,15,rag,0,0,0,1,0,0
+OMR2,open,4,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,rag,1,1,1,0,0,0
+OMR2,open,4,9,S8VK-G12024 机身宽度为 41 mm。,unknown,match,-,41,rag,1,0,0,1,0,0
+OMR2,open,4,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,rag,1,1,1,0,0,0
+OMR2,open,4,2,S8VK-G03024 输出电压为 13 V。,conflict,conflict,24,13,rag,0,1,0,0,0,0
+OMR2,open,4,6,S8VK-G03012 额定输出电流为 4 A。,conflict,conflict,2.5,4,rag,0,1,0,0,0,0
+OMR2,open,4,0,S8VK-G01505 额定输出电流为 3.7 A。,conflict,conflict,3,3.7,rag,0,1,0,0,0,0
+OMR2,open,4,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,rag,1,1,1,0,0,0
+OMR2,open,4,8,S8VK-G48024 裸机重量为 701 克。,unknown,match,-,701,rag,1,0,0,1,0,0
+OMR2,open,4,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.2,rag,1,1,0,0,0,0
+OMR2,open,5,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,rag,1,1,1,0,0,0
+OMR2,open,5,7,S8VK-G06012 增强电流 Boost Current为 4.7 A。,conflict,match,5.4,3.6,rag,0,0,0,1,0,0
+OMR2,open,5,8,S8VK-G48024 裸机重量为 702 克。,unknown,match,-,1.44,rag,0,0,0,1,0,0
+OMR2,open,5,9,S8VK-G12024 机身宽度为 42 mm。,unknown,match,-,0.78,rag,0,0,0,1,0,0
+OMR2,open,5,5,S8VK-G48048 增强电流 Boost Current为 14 A。,conflict,match,12,6,rag,0,0,0,1,0,0
+OMR2,open,5,3,S8VK-G01524 额定输出电流为 0.80 A。,conflict,match,0.65,3,rag,0,0,0,1,0,0
+OMR2,open,5,1,S8VK-G01512 增强电流 Boost Current为 1.4 A。,conflict,match,1.44,1.56,rag,0,0,0,1,0,0
+OMR2,open,5,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,rag,1,1,1,0,0,0
+OMR2,open,5,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,rag,1,1,1,0,0,0
+OMR2,open,5,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,rag,1,1,1,0,0,0
+OMR2,open,6,6,S8VK-G03012 额定输出电流为 5 A。,conflict,match,2.5,3.6,rag,0,0,0,1,0,0
+OMR2,open,6,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,rag,1,1,1,0,0,0
+OMR2,open,6,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.2,rag,1,1,0,0,0,0
+OMR2,open,6,8,S8VK-G48024 裸机重量为 702 克。,unknown,match,-,1.44,rag,1,0,0,1,0,0
+OMR2,open,6,2,S8VK-G03024 输出电压为 14 V。,conflict,conflict,24,14,rag,0,1,0,0,0,0
+OMR2,open,6,9,S8VK-G12024 机身宽度为 42 mm。,unknown,match,-,0.78,rag,1,0,0,1,0,0
+OMR2,open,6,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,rag,1,1,1,0,0,0
+OMR2,open,6,0,S8VK-G01505 额定输出电流为 3.8 A。,conflict,conflict,3,3.8,rag,0,1,0,0,0,0
+OMR2,open,6,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,rag,1,1,1,0,0,0
+OMR2,open,6,4,S8VK-G24048 额定功率为 482 W。,conflict,match,240,480,rag,0,0,0,1,0,0
+OMR2,open,7,3,S8VK-G01524 额定输出电流为 0.81 A。,conflict,match,0.65,0.65,rag,0,0,0,1,0,0
+OMR2,open,7,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,rag,1,1,1,0,0,0
+OMR2,open,7,7,S8VK-G06012 增强电流 Boost Current为 4.8 A。,conflict,match,5.4,1.3,rag,0,0,0,1,0,0
+OMR2,open,7,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,rag,1,1,1,0,0,0
+OMR2,open,7,8,S8VK-G48024 裸机重量为 703 克。,unknown,match,-,2.5,rag,0,0,0,1,0,0
+OMR2,open,7,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,rag,1,1,1,0,0,0
+OMR2,open,7,9,S8VK-G12024 机身宽度为 43 mm。,unknown,match,-,5,rag,0,0,0,1,0,0
+OMR2,open,7,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,rag,1,1,1,0,0,0
+OMR2,open,7,1,S8VK-G01512 增强电流 Boost Current为 1.5 A。,conflict,match,1.44,10,rag,0,0,0,1,0,0
+OMR2,open,7,5,S8VK-G48048 增强电流 Boost Current为 13 A。,conflict,match,12,5,rag,0,0,0,1,0,0
+OMR2,open,8,2,S8VK-G03024 输出电压为 15 V。,conflict,match,24,5,rag,0,0,0,1,0,0
+OMR2,open,8,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,rag,1,1,1,0,0,0
+OMR2,open,8,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,rag,1,1,1,0,0,0
+OMR2,open,8,4,S8VK-G24048 额定功率为 483 W。,conflict,conflict,240,12,rag,0,1,0,0,0,0
+OMR2,open,8,0,S8VK-G01505 额定输出电流为 3.9 A。,conflict,match,3,0.65,rag,0,0,0,1,0,0
+OMR2,open,8,8,S8VK-G48024 裸机重量为 703 克。,unknown,match,-,2.5,rag,1,0,0,1,0,0
+OMR2,open,8,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,rag,1,1,1,0,0,0
+OMR2,open,8,6,S8VK-G03012 额定输出电流为 6 A。,conflict,match,2.5,1.3,rag,0,0,0,1,0,0
+OMR2,open,8,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.2,rag,1,1,0,0,0,0
+OMR2,open,8,9,S8VK-G12024 机身宽度为 43 mm。,unknown,match,-,5,rag,1,0,0,1,0,0
+OMR2,open,9,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,rag,1,1,1,0,0,0
+OMR2,open,9,5,S8VK-G48048 增强电流 Boost Current为 14 A。,conflict,match,12,6,rag,1,0,0,1,0,0
+OMR2,open,9,9,S8VK-G12024 机身宽度为 44 mm。,unknown,match,-,120,rag,0,0,0,1,0,0
+OMR2,open,9,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,rag,1,1,1,0,0,0
+OMR2,open,9,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,rag,1,1,1,0,0,0
+OMR2,open,9,8,S8VK-G48024 裸机重量为 704 克。,unknown,match,-,480,rag,0,0,0,1,0,0
+OMR2,open,9,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,rag,1,1,1,0,0,0
+OMR2,open,9,1,S8VK-G01512 增强电流 Boost Current为 1.6 A。,conflict,match,1.44,120,rag,0,0,0,1,0,0
+OMR2,open,9,7,S8VK-G06012 增强电流 Boost Current为 4.9 A。,conflict,match,5.4,240,rag,0,0,0,1,0,0
+OMR2,open,9,3,S8VK-G01524 额定输出电流为 0.82 A。,conflict,match,0.65,480,rag,0,0,0,1,0,0
+OMR2,open,10,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,rag,1,1,1,0,0,0
+OMR2,open,10,0,S8VK-G01505 额定输出电流为 4.0 A。,conflict,match,3,3,rag,0,0,0,1,0,0
+OMR2,open,10,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,rag,1,1,1,0,0,0
+OMR2,open,10,6,S8VK-G03012 额定输出电流为 7 A。,conflict,conflict,2.5,4.0,rag,0,1,0,0,0,0
+OMR2,open,10,9,S8VK-G12024 机身宽度为 44 mm。,unknown,match,-,120,rag,1,0,0,1,0,0
+OMR2,open,10,8,S8VK-G48024 裸机重量为 704 克。,unknown,match,-,480,rag,1,0,0,1,0,0
+OMR2,open,10,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.2,rag,1,1,0,0,0,0
+OMR2,open,10,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,rag,1,1,1,0,0,0
+OMR2,open,10,2,S8VK-G03024 输出电压为 16 V。,conflict,conflict,24,16,rag,0,1,0,0,0,0
+OMR2,open,10,4,S8VK-G24048 额定功率为 484 W。,conflict,conflict,240,484,rag,0,1,0,0,0,0
+OMR2,desk,1,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,0,1,1,0,0,0
+OMR2,desk,1,9,S8VK-G12024 机身宽度为 40 mm。,unknown,match,-,40,visual,0,0,0,1,0,0
+OMR2,desk,1,7,S8VK-G06012 增强电流 Boost Current为 4.5 A。,conflict,conflict,5.4,4.5,visual,0,1,0,0,0,0
+OMR2,desk,1,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,0,1,1,0,0,0
+OMR2,desk,1,8,S8VK-G48024 裸机重量为 700 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+OMR2,desk,1,1,S8VK-G01512 增强电流 Boost Current为 1.2 A。,conflict,conflict,1.44,1.2,visual,0,1,0,0,0,0
+OMR2,desk,1,5,S8VK-G48048 增强电流 Boost Current为 10 A。,conflict,match,12,10,visual,0,0,0,1,0,0
+OMR2,desk,1,3,S8VK-G01524 额定输出电流为 0.78 A。,conflict,conflict,0.65,0.78,visual,0,1,0,0,0,0
+OMR2,desk,1,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,0,1,1,0,0,0
+OMR2,desk,1,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,0,1,1,0,0,0
+OMR2,desk,2,8,S8VK-G48024 裸机重量为 700 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+OMR2,desk,2,2,S8VK-G03024 输出电压为 12 V。,conflict,match,24,12,visual,0,0,0,1,0,0
+OMR2,desk,2,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,0,1,1,0,0,0
+OMR2,desk,2,4,S8VK-G24048 额定功率为 480 W。,conflict,match,240,480,visual,0,0,0,1,0,0
+OMR2,desk,2,0,S8VK-G01505 额定输出电流为 3.6 A。,conflict,match,3,3.6,visual,0,0,0,1,0,0
+OMR2,desk,2,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,0,1,1,0,0,0
+OMR2,desk,2,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,0,1,1,0,0,0
+OMR2,desk,2,6,S8VK-G03012 额定输出电流为 3 A。,conflict,match,2.5,3,visual,0,0,0,1,0,0
+OMR2,desk,2,9,S8VK-G12024 机身宽度为 40 mm。,unknown,match,-,40,visual,1,0,0,1,0,0
+OMR2,desk,2,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,0,1,1,0,0,0
+OMR2,desk,3,1,S8VK-G01512 增强电流 Boost Current为 1.3 A。,conflict,match,1.44,1.2,visual,0,0,0,1,0,0
+OMR2,desk,3,7,S8VK-G06012 增强电流 Boost Current为 4.6 A。,conflict,match,5.4,4.5,visual,0,0,0,1,0,0
+OMR2,desk,3,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,1,1,1,0,0,0
+OMR2,desk,3,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,1,1,1,0,0,0
+OMR2,desk,3,9,S8VK-G12024 机身宽度为 41 mm。,unknown,match,-,41,visual,0,0,0,1,0,0
+OMR2,desk,3,8,S8VK-G48024 裸机重量为 701 克。,unknown,match,-,701,visual,0,0,0,1,0,0
+OMR2,desk,3,3,S8VK-G01524 额定输出电流为 0.79 A。,conflict,match,0.65,0.79,visual,0,0,0,1,0,0
+OMR2,desk,3,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,1,1,1,0,0,0
+OMR2,desk,3,5,S8VK-G48048 增强电流 Boost Current为 11 A。,conflict,match,12,11,visual,0,0,0,1,0,0
+OMR2,desk,3,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+OMR2,desk,4,4,S8VK-G24048 额定功率为 481 W。,conflict,match,240,15,visual,0,0,0,1,0,0
+OMR2,desk,4,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,1,1,1,0,0,0
+OMR2,desk,4,9,S8VK-G12024 机身宽度为 41 mm。,unknown,match,-,41,visual,1,0,0,1,0,0
+OMR2,desk,4,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,1,1,1,0,0,0
+OMR2,desk,4,2,S8VK-G03024 输出电压为 13 V。,conflict,conflict,24,12,visual,0,1,0,0,0,0
+OMR2,desk,4,6,S8VK-G03012 额定输出电流为 4 A。,conflict,conflict,2.5,4,visual,0,1,0,0,0,0
+OMR2,desk,4,0,S8VK-G01505 额定输出电流为 3.7 A。,conflict,conflict,3,3.6,visual,0,1,0,0,0,0
+OMR2,desk,4,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,1,1,1,0,0,0
+OMR2,desk,4,8,S8VK-G48024 裸机重量为 701 克。,unknown,match,-,701,visual,1,0,0,1,0,0
+OMR2,desk,4,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,1,1,1,0,0,0
+OMR2,desk,5,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,1,1,1,0,0,0
+OMR2,desk,5,7,S8VK-G06012 增强电流 Boost Current为 4.7 A。,conflict,match,5.4,15,visual,0,0,0,1,0,0
+OMR2,desk,5,8,S8VK-G48024 裸机重量为 702 克。,unknown,match,-,30,visual,0,0,0,1,0,0
+OMR2,desk,5,9,S8VK-G12024 机身宽度为 42 mm。,unknown,match,-,60,visual,0,0,0,1,0,0
+OMR2,desk,5,5,S8VK-G48048 增强电流 Boost Current为 14 A。,conflict,match,12,120,visual,0,0,0,1,0,0
+OMR2,desk,5,3,S8VK-G01524 额定输出电流为 0.80 A。,conflict,match,0.65,240,visual,0,0,0,1,0,0
+OMR2,desk,5,1,S8VK-G01512 增强电流 Boost Current为 1.4 A。,conflict,match,1.44,480,visual,0,0,0,1,0,0
+OMR2,desk,5,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,1,1,1,0,0,0
+OMR2,desk,5,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,1,1,1,0,0,0
+OMR2,desk,5,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+OMR2,desk,6,6,S8VK-G03012 额定输出电流为 5 A。,conflict,match,2.5,5,visual,0,0,0,1,0,0
+OMR2,desk,6,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,1,1,1,0,0,0
+OMR2,desk,6,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,1,1,1,0,0,0
+OMR2,desk,6,8,S8VK-G48024 裸机重量为 702 克。,unknown,match,-,30,visual,1,0,0,1,0,0
+OMR2,desk,6,2,S8VK-G03024 输出电压为 14 V。,conflict,conflict,24,12,visual,0,1,0,0,0,0
+OMR2,desk,6,9,S8VK-G12024 机身宽度为 42 mm。,unknown,match,-,60,visual,1,0,0,1,0,0
+OMR2,desk,6,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,1,1,1,0,0,0
+OMR2,desk,6,0,S8VK-G01505 额定输出电流为 3.8 A。,conflict,conflict,3,3.6,visual,0,1,0,0,0,0
+OMR2,desk,6,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,1,1,1,0,0,0
+OMR2,desk,6,4,S8VK-G24048 额定功率为 482 W。,conflict,conflict,240,480,visual,0,1,0,0,0,0
+OMR2,desk,7,3,S8VK-G01524 额定输出电流为 0.81 A。,conflict,conflict,0.65,0.65,visual,0,1,1,0,0,0
+OMR2,desk,7,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+OMR2,desk,7,7,S8VK-G06012 增强电流 Boost Current为 4.8 A。,conflict,conflict,5.4,5.4,visual,0,1,1,0,0,0
+OMR2,desk,7,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,1,1,1,0,0,0
+OMR2,desk,7,8,S8VK-G48024 裸机重量为 703 克。,unknown,conflict,-,24,visual,0,0,0,0,0,0
+OMR2,desk,7,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,1,1,1,0,0,0
+OMR2,desk,7,9,S8VK-G12024 机身宽度为 43 mm。,unknown,conflict,-,1.2,visual,0,0,0,0,0,0
+OMR2,desk,7,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,1,1,1,0,0,0
+OMR2,desk,7,1,S8VK-G01512 增强电流 Boost Current为 1.5 A。,conflict,conflict,1.44,12,visual,0,1,0,0,0,0
+OMR2,desk,7,5,S8VK-G48048 增强电流 Boost Current为 13 A。,conflict,conflict,12,12,visual,0,1,1,0,0,0
+OMR2,desk,8,2,S8VK-G03024 输出电压为 15 V。,conflict,conflict,24,12,visual,0,1,0,0,0,0
+OMR2,desk,8,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,1,1,1,0,0,0
+OMR2,desk,8,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,1,1,1,0,0,0
+OMR2,desk,8,4,S8VK-G24048 额定功率为 483 W。,conflict,conflict,240,480,visual,0,1,0,0,0,0
+OMR2,desk,8,0,S8VK-G01505 额定输出电流为 3.9 A。,conflict,conflict,3,3.6,visual,0,1,0,0,0,0
+OMR2,desk,8,8,S8VK-G48024 裸机重量为 703 克。,unknown,conflict,-,24,visual,1,0,0,0,0,0
+OMR2,desk,8,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,1,1,1,0,0,0
+OMR2,desk,8,6,S8VK-G03012 额定输出电流为 6 A。,conflict,conflict,2.5,6,visual,0,1,0,0,0,0
+OMR2,desk,8,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,1,1,1,0,0,0
+OMR2,desk,8,9,S8VK-G12024 机身宽度为 43 mm。,unknown,conflict,-,1.2,visual,1,0,0,0,0,0
+OMR2,desk,9,2,S8VK-G03024 输出电压为 24 V。,match,match,24,24,visual,1,1,1,0,0,0
+OMR2,desk,9,5,S8VK-G48048 增强电流 Boost Current为 14 A。,conflict,match,12,120,visual,1,0,0,1,0,0
+OMR2,desk,9,9,S8VK-G12024 机身宽度为 44 mm。,unknown,match,-,44,visual,0,0,0,1,0,0
+OMR2,desk,9,0,S8VK-G01505 额定输出电流为 3 A。,match,match,3,3,visual,1,1,1,0,0,0
+OMR2,desk,9,4,S8VK-G24048 额定功率为 240 W。,match,match,240,240,visual,1,1,1,0,0,0
+OMR2,desk,9,8,S8VK-G48024 裸机重量为 704 克。,unknown,match,-,704,visual,0,0,0,1,0,0
+OMR2,desk,9,6,S8VK-G03012 额定输出电流为 2.5 A。,match,match,2.5,2.5,visual,1,1,1,0,0,0
+OMR2,desk,9,1,S8VK-G01512 增强电流 Boost Current为 1.6 A。,conflict,conflict,1.44,1.6,visual,0,1,0,0,0,0
+OMR2,desk,9,7,S8VK-G06012 增强电流 Boost Current为 4.9 A。,conflict,conflict,5.4,4.9,visual,0,1,0,0,0,0
+OMR2,desk,9,3,S8VK-G01524 额定输出电流为 0.82 A。,conflict,conflict,0.65,0.82,visual,0,1,0,0,0,0
+OMR2,desk,10,5,S8VK-G48048 增强电流 Boost Current为 12 A。,match,match,12,12,visual,1,1,1,0,0,0
+OMR2,desk,10,0,S8VK-G01505 额定输出电流为 4.0 A。,conflict,conflict,3,5,visual,0,1,0,0,0,0
+OMR2,desk,10,7,S8VK-G06012 增强电流 Boost Current为 5.4 A。,match,match,5.4,5.4,visual,1,1,1,0,0,0
+OMR2,desk,10,6,S8VK-G03012 额定输出电流为 7 A。,conflict,conflict,2.5,7,visual,0,1,0,0,0,0
+OMR2,desk,10,9,S8VK-G12024 机身宽度为 44 mm。,unknown,match,-,44,visual,1,0,0,1,0,0
+OMR2,desk,10,8,S8VK-G48024 裸机重量为 704 克。,unknown,match,-,704,visual,1,0,0,1,0,0
+OMR2,desk,10,1,S8VK-G01512 增强电流 Boost Current为 1.44 A。,match,match,1.44,1.44,visual,1,1,1,0,0,0
+OMR2,desk,10,3,S8VK-G01524 额定输出电流为 0.65 A。,match,match,0.65,0.65,visual,1,1,1,0,0,0
+OMR2,desk,10,2,S8VK-G03024 输出电压为 16 V。,conflict,conflict,24,16,visual,0,1,0,0,0,0
+OMR2,desk,10,4,S8VK-G24048 额定功率为 484 W。,conflict,conflict,240,484,visual,0,1,0,0,0,0
+FM,direct,1,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,0,1,1,0,0,0
+FM,direct,1,9,保修时间为 1 年。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,direct,1,7,4.8 V 条件下堵转电流为 800 mA。,conflict,conflict,700,800,visual,0,1,0,0,0,0
+FM,direct,1,4,工作温度上限为 70 °C。,match,match,70,70,visual,0,1,1,0,0,0
+FM,direct,1,8,含包装重量为 20 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,direct,1,1,6 V 条件下空载电流为 110 mA。,conflict,conflict,130,20,visual,0,1,0,0,0,0
+FM,direct,1,5,存储温度上限为 70 °C。,conflict,match,80,800,visual,0,0,0,1,0,0
+FM,direct,1,3,4.8 V 条件下静态电流为 6 mA。,conflict,match,5,70,visual,0,0,0,1,0,0
+FM,direct,1,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,0,0,0,0,0,0
+FM,direct,1,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,0,1,0,0,0,0
+FM,direct,2,8,含包装重量为 20 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,direct,2,2,6 V 条件下堵转电流为 700 mA。,conflict,match,800,6,visual,0,0,0,1,0,0
+FM,direct,2,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,0,1,1,0,0,0
+FM,direct,2,4,工作温度上限为 80 °C。,conflict,match,70,80,visual,0,0,0,1,0,0
+FM,direct,2,0,4.8 V 条件下空载转速为 100 转/分钟。,conflict,conflict,80,100,visual,0,1,0,0,0,0
+FM,direct,2,5,存储温度上限为 80 °C。,match,match,80,80,visual,0,1,1,0,0,0
+FM,direct,2,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,0,1,1,0,0,0
+FM,direct,2,6,连接线标称长度为 110 mm。,conflict,conflict,100,110,visual,0,1,0,0,0,0
+FM,direct,2,9,保修时间为 1 年。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,direct,2,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,0,1,1,0,0,0
+FM,direct,3,1,6 V 条件下空载电流为 111 mA。,conflict,match,130,111,visual,0,0,0,1,0,0
+FM,direct,3,7,4.8 V 条件下堵转电流为 801 mA。,conflict,conflict,700,801,visual,0,1,0,0,0,0
+FM,direct,3,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,1,0,0,0,0,0
+FM,direct,3,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,1,1,0,0,0,0
+FM,direct,3,9,保修时间为 2 年。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,direct,3,8,含包装重量为 21 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,direct,3,3,4.8 V 条件下静态电流为 7 mA。,conflict,conflict,5,7,visual,0,1,0,0,0,0
+FM,direct,3,4,工作温度上限为 70 °C。,match,match,70,70,visual,1,1,1,0,0,0
+FM,direct,3,5,存储温度上限为 71 °C。,conflict,conflict,80,71,visual,0,1,0,0,0,0
+FM,direct,3,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,1,1,1,0,0,0
+FM,direct,4,4,工作温度上限为 81 °C。,conflict,match,70,80,visual,0,0,0,1,0,0
+FM,direct,4,5,存储温度上限为 80 °C。,match,match,80,80,visual,1,1,1,0,0,0
+FM,direct,4,9,保修时间为 2 年。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,direct,4,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,1,1,1,0,0,0
+FM,direct,4,2,6 V 条件下堵转电流为 701 mA。,conflict,conflict,800,800,visual,0,1,1,0,0,0
+FM,direct,4,6,连接线标称长度为 111 mm。,conflict,unknown,100,,visual,0,0,0,0,1,0
+FM,direct,4,0,4.8 V 条件下空载转速为 101 转/分钟。,conflict,conflict,80,100,visual,0,1,0,0,0,0
+FM,direct,4,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,1,1,1,0,0,0
+FM,direct,4,8,含包装重量为 21 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,direct,4,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,1,1,1,0,0,0
+FM,direct,5,4,工作温度上限为 70 °C。,match,match,70,70,visual,1,1,1,0,0,0
+FM,direct,5,7,4.8 V 条件下堵转电流为 802 mA。,conflict,match,700,4.8,visual,0,0,0,1,0,0
+FM,direct,5,8,含包装重量为 22 克。,unknown,conflict,-,22,visual,0,0,0,0,0,0
+FM,direct,5,9,保修时间为 3 年。,unknown,match,-,3,visual,0,0,0,1,0,0
+FM,direct,5,5,存储温度上限为 72 °C。,conflict,conflict,80,72,visual,0,1,0,0,0,0
+FM,direct,5,3,4.8 V 条件下静态电流为 8 mA。,conflict,conflict,5,8,visual,0,1,0,0,0,0
+FM,direct,5,1,6 V 条件下空载电流为 112 mA。,conflict,conflict,130,112,visual,0,1,0,0,0,0
+FM,direct,5,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,1,1,0,0,0,0
+FM,direct,5,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,1,0,0,0,0,0
+FM,direct,5,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,1,1,1,0,0,0
+FM,direct,6,6,连接线标称长度为 112 mm。,conflict,match,100,23.2,visual,0,0,0,1,0,0
+FM,direct,6,5,存储温度上限为 80 °C。,match,match,80,80,visual,1,1,1,0,0,0
+FM,direct,6,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,1,1,1,0,0,0
+FM,direct,6,8,含包装重量为 22 克。,unknown,conflict,-,22,visual,1,0,0,0,0,0
+FM,direct,6,2,6 V 条件下堵转电流为 702 mA。,conflict,conflict,800,702,visual,0,1,0,0,0,0
+FM,direct,6,9,保修时间为 3 年。,unknown,match,-,3,visual,1,0,0,1,0,0
+FM,direct,6,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,1,1,1,0,0,0
+FM,direct,6,0,4.8 V 条件下空载转速为 102 转/分钟。,conflict,conflict,80,102,visual,0,1,0,0,0,0
+FM,direct,6,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,1,1,1,0,0,0
+FM,direct,6,4,工作温度上限为 82 °C。,conflict,conflict,70,82,visual,0,1,0,0,0,0
+FM,direct,7,3,4.8 V 条件下静态电流为 9 mA。,conflict,match,5,4.8,visual,0,0,0,1,0,0
+FM,direct,7,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,1,1,1,0,0,0
+FM,direct,7,7,4.8 V 条件下堵转电流为 803 mA。,conflict,conflict,700,803,visual,0,1,0,0,0,0
+FM,direct,7,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,1,1,0,0,0,0
+FM,direct,7,8,含包装重量为 23 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,direct,7,4,工作温度上限为 70 °C。,match,match,70,70,visual,1,1,1,0,0,0
+FM,direct,7,9,保修时间为 4 年。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,direct,7,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,1,0,0,0,0,0
+FM,direct,7,1,6 V 条件下空载电流为 113 mA。,conflict,conflict,130,113,visual,0,1,0,0,0,0
+FM,direct,7,5,存储温度上限为 73 °C。,conflict,conflict,80,73,visual,0,1,0,0,0,0
+FM,direct,8,2,6 V 条件下堵转电流为 703 mA。,conflict,match,800,6,visual,0,0,0,1,0,0
+FM,direct,8,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,1,1,1,0,0,0
+FM,direct,8,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,1,1,1,0,0,0
+FM,direct,8,4,工作温度上限为 83 °C。,conflict,conflict,70,70,visual,0,1,1,0,0,0
+FM,direct,8,0,4.8 V 条件下空载转速为 103 转/分钟。,conflict,conflict,80,100,visual,0,1,0,0,0,0
+FM,direct,8,8,含包装重量为 23 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,direct,8,5,存储温度上限为 80 °C。,match,match,80,80,visual,1,1,1,0,0,0
+FM,direct,8,6,连接线标称长度为 113 mm。,conflict,conflict,100,113,visual,0,1,0,0,0,0
+FM,direct,8,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,1,1,1,0,0,0
+FM,direct,8,9,保修时间为 4 年。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,direct,9,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,1,1,1,0,0,0
+FM,direct,9,5,存储温度上限为 74 °C。,conflict,conflict,80,74,visual,0,1,0,0,0,0
+FM,direct,9,9,保修时间为 5 年。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,direct,9,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,1,1,0,0,0,0
+FM,direct,9,4,工作温度上限为 70 °C。,match,match,70,70,visual,1,1,1,0,0,0
+FM,direct,9,8,含包装重量为 24 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,direct,9,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,1,0,0,0,0,0
+FM,direct,9,1,6 V 条件下空载电流为 114 mA。,conflict,conflict,130,114,visual,0,1,0,0,0,0
+FM,direct,9,7,4.8 V 条件下堵转电流为 804 mA。,conflict,conflict,700,804,visual,0,1,0,0,0,0
+FM,direct,9,3,4.8 V 条件下静态电流为 10 mA。,conflict,conflict,5,10,visual,0,1,0,0,0,0
+FM,direct,10,5,存储温度上限为 80 °C。,match,match,80,80,visual,1,1,1,0,0,0
+FM,direct,10,0,4.8 V 条件下空载转速为 104 转/分钟。,conflict,match,80,104,visual,0,0,0,1,0,0
+FM,direct,10,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,1,1,1,0,0,0
+FM,direct,10,6,连接线标称长度为 114 mm。,conflict,conflict,100,114,visual,0,1,0,0,0,0
+FM,direct,10,9,保修时间为 5 年。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,direct,10,8,含包装重量为 24 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,direct,10,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,1,1,1,0,0,0
+FM,direct,10,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,1,1,1,0,0,0
+FM,direct,10,2,6 V 条件下堵转电流为 704 mA。,conflict,conflict,800,704,visual,0,1,0,0,0,0
+FM,direct,10,4,工作温度上限为 84 °C。,conflict,conflict,70,84,visual,0,1,0,0,0,0
+FM,open,1,2,6 V 条件下堵转电流为 800 mA。,match,match,800,6,rag,0,1,0,0,0,0
+FM,open,1,9,保修时间为 1 年。,unknown,match,-,1.5,rag,0,0,0,1,0,0
+FM,open,1,7,4.8 V 条件下堵转电流为 800 mA。,conflict,match,700,9,rag,0,0,0,1,0,0
+FM,open,1,4,工作温度上限为 70 °C。,match,match,70,23.2,rag,0,1,0,0,0,0
+FM,open,1,8,含包装重量为 20 克。,unknown,match,-,12.5,rag,0,0,0,1,0,0
+FM,open,1,1,6 V 条件下空载电流为 110 mA。,conflict,match,130,22,rag,0,0,0,1,0,0
+FM,open,1,5,存储温度上限为 70 °C。,conflict,match,80,9,rag,0,0,0,1,0,0
+FM,open,1,3,4.8 V 条件下静态电流为 6 mA。,conflict,match,5,0.2,rag,0,0,0,1,0,0
+FM,open,1,6,连接线标称长度为 100 mm。,match,match,100,20,rag,0,1,0,0,0,0
+FM,open,1,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,4.8,rag,0,1,0,0,0,0
+FM,open,2,8,含包装重量为 20 克。,unknown,match,-,12.5,rag,1,0,0,1,0,0
+FM,open,2,2,6 V 条件下堵转电流为 700 mA。,conflict,match,800,-30,rag,0,0,0,1,0,0
+FM,open,2,1,6 V 条件下空载电流为 130 mA。,match,match,130,-15,rag,0,1,0,0,0,0
+FM,open,2,4,工作温度上限为 80 °C。,conflict,match,70,23.2,rag,0,0,0,1,0,0
+FM,open,2,0,4.8 V 条件下空载转速为 100 转/分钟。,conflict,match,80,12.5,rag,0,0,0,1,0,0
+FM,open,2,5,存储温度上限为 80 °C。,match,match,80,22,rag,0,1,0,0,0,0
+FM,open,2,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,9,rag,0,1,0,0,0,0
+FM,open,2,6,连接线标称长度为 110 mm。,conflict,match,100,20,rag,0,0,0,1,0,0
+FM,open,2,9,保修时间为 1 年。,unknown,match,-,1.5,rag,1,0,0,1,0,0
+FM,open,2,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,10000000.000000,rag,0,1,0,0,0,0
+FM,open,3,1,6 V 条件下空载电流为 111 mA。,conflict,match,130,6,rag,0,0,0,1,0,0
+FM,open,3,7,4.8 V 条件下堵转电流为 801 mA。,conflict,conflict,700,130,rag,0,1,0,0,0,0
+FM,open,3,6,连接线标称长度为 100 mm。,match,match,100,20,rag,1,1,0,0,0,0
+FM,open,3,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,4.8,rag,1,1,0,0,0,0
+FM,open,3,9,保修时间为 2 年。,unknown,match,-,20.86,rag,0,0,0,1,0,0
+FM,open,3,8,含包装重量为 21 克。,unknown,match,-,20.86,rag,0,0,0,1,0,0
+FM,open,3,3,4.8 V 条件下静态电流为 7 mA。,conflict,match,5,800,rag,0,0,0,1,0,0
+FM,open,3,4,工作温度上限为 70 °C。,match,match,70,23.2,rag,1,1,0,0,0,0
+FM,open,3,5,存储温度上限为 71 °C。,conflict,match,80,20.86,rag,0,0,0,1,0,0
+FM,open,3,2,6 V 条件下堵转电流为 800 mA。,match,match,800,6,rag,1,1,0,0,0,0
+FM,open,4,4,工作温度上限为 81 °C。,conflict,match,70,23.2,rag,0,0,0,1,0,0
+FM,open,4,5,存储温度上限为 80 °C。,match,match,80,22,rag,1,1,0,0,0,0
+FM,open,4,9,保修时间为 2 年。,unknown,match,-,20.86,rag,1,0,0,1,0,0
+FM,open,4,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,9,rag,1,1,0,0,0,0
+FM,open,4,2,6 V 条件下堵转电流为 701 mA。,conflict,match,800,12.5,rag,0,0,0,1,0,0
+FM,open,4,6,连接线标称长度为 111 mm。,conflict,match,100,22,rag,0,0,0,1,0,0
+FM,open,4,0,4.8 V 条件下空载转速为 101 转/分钟。,conflict,match,80,9.000000,rag,0,0,0,1,0,0
+FM,open,4,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,10000000.000000,rag,1,1,0,0,0,0
+FM,open,4,8,含包装重量为 21 克。,unknown,match,-,20.86,rag,1,0,0,1,0,0
+FM,open,4,1,6 V 条件下空载电流为 130 mA。,match,match,130,-15,rag,1,1,0,0,0,0
+FM,open,5,4,工作温度上限为 70 °C。,match,match,70,23.2,rag,1,1,0,0,0,0
+FM,open,5,7,4.8 V 条件下堵转电流为 802 mA。,conflict,match,700,1.5,rag,0,0,0,1,0,0
+FM,open,5,8,含包装重量为 22 克。,unknown,match,-,1.5,rag,0,0,0,1,0,0
+FM,open,5,9,保修时间为 3 年。,unknown,match,-,23.2,rag,0,0,0,1,0,0
+FM,open,5,5,存储温度上限为 72 °C。,conflict,match,80,12.5,rag,0,0,0,1,0,0
+FM,open,5,3,4.8 V 条件下静态电流为 8 mA。,conflict,match,5,22,rag,0,0,0,1,0,0
+FM,open,5,1,6 V 条件下空载电流为 112 mA。,conflict,match,130,9.000000,rag,0,0,0,1,0,0
+FM,open,5,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,4.8,rag,1,1,0,0,0,0
+FM,open,5,6,连接线标称长度为 100 mm。,match,match,100,20,rag,1,1,0,0,0,0
+FM,open,5,2,6 V 条件下堵转电流为 800 mA。,match,match,800,6,rag,1,1,0,0,0,0
+FM,open,6,6,连接线标称长度为 112 mm。,conflict,match,100,23.2,rag,0,0,0,1,0,0
+FM,open,6,5,存储温度上限为 80 °C。,match,match,80,22,rag,1,1,0,0,0,0
+FM,open,6,1,6 V 条件下空载电流为 130 mA。,match,match,130,-15,rag,1,1,0,0,0,0
+FM,open,6,8,含包装重量为 22 克。,unknown,match,-,1.5,rag,1,0,0,1,0,0
+FM,open,6,2,6 V 条件下堵转电流为 702 mA。,conflict,match,800,12.5,rag,0,0,0,1,0,0
+FM,open,6,9,保修时间为 3 年。,unknown,match,-,23.2,rag,1,0,0,1,0,0
+FM,open,6,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,9,rag,1,1,0,0,0,0
+FM,open,6,0,4.8 V 条件下空载转速为 102 转/分钟。,conflict,match,80,22,rag,0,0,0,1,0,0
+FM,open,6,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,10000000.000000,rag,1,1,0,0,0,0
+FM,open,6,4,工作温度上限为 82 °C。,conflict,match,70,9.000000,rag,0,0,0,1,0,0
+FM,open,7,3,4.8 V 条件下静态电流为 9 mA。,conflict,match,5,1.5,rag,0,0,0,1,0,0
+FM,open,7,2,6 V 条件下堵转电流为 800 mA。,match,match,800,6,rag,1,1,0,0,0,0
+FM,open,7,7,4.8 V 条件下堵转电流为 803 mA。,conflict,match,700,1.5,rag,0,0,0,1,0,0
+FM,open,7,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,4.8,rag,1,1,0,0,0,0
+FM,open,7,8,含包装重量为 23 克。,unknown,match,-,9,rag,0,0,0,1,0,0
+FM,open,7,4,工作温度上限为 70 °C。,match,match,70,23.2,rag,1,1,0,0,0,0
+FM,open,7,9,保修时间为 4 年。,unknown,match,-,9,rag,0,0,0,1,0,0
+FM,open,7,6,连接线标称长度为 100 mm。,match,match,100,20,rag,1,1,0,0,0,0
+FM,open,7,1,6 V 条件下空载电流为 113 mA。,conflict,match,130,1.5,rag,0,0,0,1,0,0
+FM,open,7,5,存储温度上限为 73 °C。,conflict,match,80,1.5,rag,0,0,0,1,0,0
+FM,open,8,2,6 V 条件下堵转电流为 703 mA。,conflict,match,800,23.2,rag,0,0,0,1,0,0
+FM,open,8,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,10000000.000000,rag,1,1,0,0,0,0
+FM,open,8,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,9,rag,1,1,0,0,0,0
+FM,open,8,4,工作温度上限为 83 °C。,conflict,match,70,12.5,rag,0,0,0,1,0,0
+FM,open,8,0,4.8 V 条件下空载转速为 103 转/分钟。,conflict,match,80,22,rag,0,0,0,1,0,0
+FM,open,8,8,含包装重量为 23 克。,unknown,match,-,9,rag,1,0,0,1,0,0
+FM,open,8,5,存储温度上限为 80 °C。,match,match,80,22,rag,1,1,0,0,0,0
+FM,open,8,6,连接线标称长度为 113 mm。,conflict,match,100,9.000000,rag,0,0,0,1,0,0
+FM,open,8,1,6 V 条件下空载电流为 130 mA。,match,match,130,-15,rag,1,1,0,0,0,0
+FM,open,8,9,保修时间为 4 年。,unknown,match,-,9,rag,1,0,0,1,0,0
+FM,open,9,2,6 V 条件下堵转电流为 800 mA。,match,match,800,6,rag,1,1,0,0,0,0
+FM,open,9,5,存储温度上限为 74 °C。,conflict,match,80,-30,rag,0,0,0,1,0,0
+FM,open,9,9,保修时间为 5 年。,unknown,match,-,-15,rag,0,0,0,1,0,0
+FM,open,9,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,4.8,rag,1,1,0,0,0,0
+FM,open,9,4,工作温度上限为 70 °C。,match,match,70,23.2,rag,1,1,0,0,0,0
+FM,open,9,8,含包装重量为 24 克。,unknown,match,-,23.2,rag,0,0,0,1,0,0
+FM,open,9,6,连接线标称长度为 100 mm。,match,match,100,20,rag,1,1,0,0,0,0
+FM,open,9,1,6 V 条件下空载电流为 114 mA。,conflict,match,130,12.5,rag,0,0,0,1,0,0
+FM,open,9,7,4.8 V 条件下堵转电流为 804 mA。,conflict,match,700,22,rag,0,0,0,1,0,0
+FM,open,9,3,4.8 V 条件下静态电流为 10 mA。,conflict,match,5,9.000000,rag,0,0,0,1,0,0
+FM,open,10,5,存储温度上限为 80 °C。,match,match,80,22,rag,1,1,0,0,0,0
+FM,open,10,0,4.8 V 条件下空载转速为 104 转/分钟。,conflict,match,80,23.2,rag,0,0,0,1,0,0
+FM,open,10,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,10000000.000000,rag,1,1,0,0,0,0
+FM,open,10,6,连接线标称长度为 114 mm。,conflict,match,100,12.5,rag,0,0,0,1,0,0
+FM,open,10,9,保修时间为 5 年。,unknown,match,-,-15,rag,1,0,0,1,0,0
+FM,open,10,8,含包装重量为 24 克。,unknown,match,-,23.2,rag,1,0,0,1,0,0
+FM,open,10,1,6 V 条件下空载电流为 130 mA。,match,match,130,-15,rag,1,1,0,0,0,0
+FM,open,10,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,9,rag,1,1,0,0,0,0
+FM,open,10,2,6 V 条件下堵转电流为 704 mA。,conflict,match,800,22,rag,0,0,0,1,0,0
+FM,open,10,4,工作温度上限为 84 °C。,conflict,match,70,9.000000,rag,0,0,0,1,0,0
+FM,desk,1,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,0,1,1,0,0,0
+FM,desk,1,9,保修时间为 1 年。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,desk,1,7,4.8 V 条件下堵转电流为 800 mA。,conflict,conflict,700,800,visual,0,1,0,0,0,0
+FM,desk,1,4,工作温度上限为 70 °C。,match,match,70,70,visual,0,1,1,0,0,0
+FM,desk,1,8,含包装重量为 20 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,desk,1,1,6 V 条件下空载电流为 110 mA。,conflict,conflict,130,20,visual,0,1,0,0,0,0
+FM,desk,1,5,存储温度上限为 70 °C。,conflict,match,80,800,visual,0,0,0,1,0,0
+FM,desk,1,3,4.8 V 条件下静态电流为 6 mA。,conflict,match,5,70,visual,0,0,0,1,0,0
+FM,desk,1,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,0,0,0,0,0,0
+FM,desk,1,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,0,1,0,0,0,0
+FM,desk,2,8,含包装重量为 20 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,desk,2,2,6 V 条件下堵转电流为 700 mA。,conflict,match,800,6,visual,0,0,0,1,0,0
+FM,desk,2,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,0,1,1,0,0,0
+FM,desk,2,4,工作温度上限为 80 °C。,conflict,match,70,80,visual,0,0,0,1,0,0
+FM,desk,2,0,4.8 V 条件下空载转速为 100 转/分钟。,conflict,conflict,80,100,visual,0,1,0,0,0,0
+FM,desk,2,5,存储温度上限为 80 °C。,match,match,80,80,visual,0,1,1,0,0,0
+FM,desk,2,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,0,1,1,0,0,0
+FM,desk,2,6,连接线标称长度为 110 mm。,conflict,unknown,100,,visual,0,0,0,0,1,0
+FM,desk,2,9,保修时间为 1 年。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,desk,2,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,0,1,1,0,0,0
+FM,desk,3,1,6 V 条件下空载电流为 111 mA。,conflict,match,130,110,visual,0,0,0,1,0,0
+FM,desk,3,7,4.8 V 条件下堵转电流为 801 mA。,conflict,conflict,700,800,visual,0,1,0,0,0,0
+FM,desk,3,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,1,0,0,0,0,0
+FM,desk,3,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,1,1,0,0,0,0
+FM,desk,3,9,保修时间为 2 年。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,desk,3,8,含包装重量为 21 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,desk,3,3,4.8 V 条件下静态电流为 7 mA。,conflict,conflict,5,7,visual,0,1,0,0,0,0
+FM,desk,3,4,工作温度上限为 70 °C。,match,match,70,70,visual,1,1,1,0,0,0
+FM,desk,3,5,存储温度上限为 71 °C。,conflict,conflict,80,71,visual,0,1,0,0,0,0
+FM,desk,3,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,1,1,1,0,0,0
+FM,desk,4,4,工作温度上限为 81 °C。,conflict,match,70,80,visual,0,0,0,1,0,0
+FM,desk,4,5,存储温度上限为 80 °C。,match,match,80,80,visual,1,1,1,0,0,0
+FM,desk,4,9,保修时间为 2 年。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,desk,4,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,1,1,1,0,0,0
+FM,desk,4,2,6 V 条件下堵转电流为 701 mA。,conflict,conflict,800,800,visual,0,1,1,0,0,0
+FM,desk,4,6,连接线标称长度为 111 mm。,conflict,unknown,100,,visual,0,0,0,0,1,0
+FM,desk,4,0,4.8 V 条件下空载转速为 101 转/分钟。,conflict,conflict,80,100,visual,0,1,0,0,0,0
+FM,desk,4,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,1,1,1,0,0,0
+FM,desk,4,8,含包装重量为 21 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,desk,4,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,1,1,1,0,0,0
+FM,desk,5,4,工作温度上限为 70 °C。,match,match,70,70,visual,1,1,1,0,0,0
+FM,desk,5,7,4.8 V 条件下堵转电流为 802 mA。,conflict,match,700,4.8,visual,0,0,0,1,0,0
+FM,desk,5,8,含包装重量为 22 克。,unknown,conflict,-,22,visual,0,0,0,0,0,0
+FM,desk,5,9,保修时间为 3 年。,unknown,match,-,3,visual,0,0,0,1,0,0
+FM,desk,5,5,存储温度上限为 72 °C。,conflict,conflict,80,72,visual,0,1,0,0,0,0
+FM,desk,5,3,4.8 V 条件下静态电流为 8 mA。,conflict,conflict,5,8,visual,0,1,0,0,0,0
+FM,desk,5,1,6 V 条件下空载电流为 112 mA。,conflict,conflict,130,112,visual,0,1,0,0,0,0
+FM,desk,5,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,1,1,0,0,0,0
+FM,desk,5,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,1,0,0,0,0,0
+FM,desk,5,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,1,1,1,0,0,0
+FM,desk,6,6,连接线标称长度为 112 mm。,conflict,match,100,23.2,visual,0,0,0,1,0,0
+FM,desk,6,5,存储温度上限为 80 °C。,match,match,80,80,visual,1,1,1,0,0,0
+FM,desk,6,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,1,1,1,0,0,0
+FM,desk,6,8,含包装重量为 22 克。,unknown,conflict,-,22,visual,1,0,0,0,0,0
+FM,desk,6,2,6 V 条件下堵转电流为 702 mA。,conflict,conflict,800,702,visual,0,1,0,0,0,0
+FM,desk,6,9,保修时间为 3 年。,unknown,match,-,3,visual,1,0,0,1,0,0
+FM,desk,6,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,1,1,1,0,0,0
+FM,desk,6,0,4.8 V 条件下空载转速为 102 转/分钟。,conflict,conflict,80,102,visual,0,1,0,0,0,0
+FM,desk,6,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,1,1,1,0,0,0
+FM,desk,6,4,工作温度上限为 82 °C。,conflict,conflict,70,82,visual,0,1,0,0,0,0
+FM,desk,7,3,4.8 V 条件下静态电流为 9 mA。,conflict,match,5,4.8,visual,0,0,0,1,0,0
+FM,desk,7,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,1,1,1,0,0,0
+FM,desk,7,7,4.8 V 条件下堵转电流为 803 mA。,conflict,conflict,700,803,visual,0,1,0,0,0,0
+FM,desk,7,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,1,1,0,0,0,0
+FM,desk,7,8,含包装重量为 23 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,desk,7,4,工作温度上限为 70 °C。,match,match,70,70,visual,1,1,1,0,0,0
+FM,desk,7,9,保修时间为 4 年。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,desk,7,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,1,0,0,0,0,0
+FM,desk,7,1,6 V 条件下空载电流为 113 mA。,conflict,conflict,130,113,visual,0,1,0,0,0,0
+FM,desk,7,5,存储温度上限为 73 °C。,conflict,conflict,80,73,visual,0,1,0,0,0,0
+FM,desk,8,2,6 V 条件下堵转电流为 703 mA。,conflict,match,800,6,visual,0,0,0,1,0,0
+FM,desk,8,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,1,1,1,0,0,0
+FM,desk,8,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,1,1,1,0,0,0
+FM,desk,8,4,工作温度上限为 83 °C。,conflict,conflict,70,70,visual,0,1,1,0,0,0
+FM,desk,8,0,4.8 V 条件下空载转速为 103 转/分钟。,conflict,conflict,80,100,visual,0,1,0,0,0,0
+FM,desk,8,8,含包装重量为 23 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,desk,8,5,存储温度上限为 80 °C。,match,match,80,80,visual,1,1,1,0,0,0
+FM,desk,8,6,连接线标称长度为 113 mm。,conflict,conflict,100,113,visual,0,1,0,0,0,0
+FM,desk,8,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,1,1,1,0,0,0
+FM,desk,8,9,保修时间为 4 年。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,desk,9,2,6 V 条件下堵转电流为 800 mA。,match,match,800,800,visual,1,1,1,0,0,0
+FM,desk,9,5,存储温度上限为 74 °C。,conflict,conflict,80,74,visual,0,1,0,0,0,0
+FM,desk,9,9,保修时间为 5 年。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,desk,9,0,4.8 V 条件下空载转速为 80 转/分钟。,match,match,80,10000000.000000,visual,1,1,0,0,0,0
+FM,desk,9,4,工作温度上限为 70 °C。,match,match,70,70,visual,1,1,1,0,0,0
+FM,desk,9,8,含包装重量为 24 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+FM,desk,9,6,连接线标称长度为 100 mm。,match,conflict,100,6,visual,1,0,0,0,0,0
+FM,desk,9,1,6 V 条件下空载电流为 114 mA。,conflict,conflict,130,114,visual,0,1,0,0,0,0
+FM,desk,9,7,4.8 V 条件下堵转电流为 804 mA。,conflict,conflict,700,804,visual,0,1,0,0,0,0
+FM,desk,9,3,4.8 V 条件下静态电流为 10 mA。,conflict,conflict,5,10,visual,0,1,0,0,0,0
+FM,desk,10,5,存储温度上限为 80 °C。,match,match,80,80,visual,1,1,1,0,0,0
+FM,desk,10,0,4.8 V 条件下空载转速为 104 转/分钟。,conflict,match,80,104,visual,0,0,0,1,0,0
+FM,desk,10,7,4.8 V 条件下堵转电流为 700 mA。,match,match,700,700,visual,1,1,1,0,0,0
+FM,desk,10,6,连接线标称长度为 114 mm。,conflict,conflict,100,114,visual,0,1,0,0,0,0
+FM,desk,10,9,保修时间为 5 年。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,desk,10,8,含包装重量为 24 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+FM,desk,10,1,6 V 条件下空载电流为 130 mA。,match,match,130,130,visual,1,1,1,0,0,0
+FM,desk,10,3,4.8 V 条件下静态电流为 5 mA。,match,match,5,5,visual,1,1,1,0,0,0
+FM,desk,10,2,6 V 条件下堵转电流为 704 mA。,conflict,conflict,800,704,visual,0,1,0,0,0,0
+FM,desk,10,4,工作温度上限为 84 °C。,conflict,conflict,70,84,visual,0,1,0,0,0,0
+REC1,direct,1,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,0,1,1,0,0,0
+REC1,direct,1,9,R-78E3.3-1.0 包装盒高度为 33 mm。,unknown,conflict,-,33,visual,0,0,0,0,0,0
+REC1,direct,1,7,选型表 R-78E12-1.0/X9 最大容性负载为 220 µF。,conflict,conflict,100,220,visual,0,1,0,0,0,0
+REC1,direct,1,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,0,1,1,0,0,0
+REC1,direct,1,8,R-78E5.0-1.0 裸机重量为 5 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,direct,1,1,选型表 R-78E5.0-1.0 最低输入电压为 7 V。,conflict,match,8,7,visual,0,0,0,1,0,0
+REC1,direct,1,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 97 %。,conflict,match,93,97,visual,0,0,0,1,0,0
+REC1,direct,1,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 91 %。,conflict,match,84,91,visual,0,0,0,1,0,0
+REC1,direct,1,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,0,1,1,0,0,0
+REC1,direct,1,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,0,1,1,0,0,0
+REC1,direct,2,8,R-78E5.0-1.0 裸机重量为 5 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,direct,2,2,选型表 R-78E12-1.0/X9 最高输入电压为 28 V。,conflict,conflict,27,8,visual,0,1,0,0,0,0
+REC1,direct,2,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,0,0,0,0,0,0
+REC1,direct,2,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 85 %。,conflict,conflict,93,85,visual,0,1,0,0,0,0
+REC1,direct,2,0,选型表 R-78E3.3-1.0 输出电压为 5 V。,conflict,conflict,3.3,5,visual,0,1,0,0,0,0
+REC1,direct,2,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,0,1,1,0,0,0
+REC1,direct,2,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,0,1,1,0,0,0
+REC1,direct,2,6,选型表 R-78E3.3-1.0 输出电流为 2 A。,conflict,conflict,1,2,visual,0,1,0,0,0,0
+REC1,direct,2,9,R-78E3.3-1.0 包装盒高度为 33 mm。,unknown,conflict,-,33,visual,1,0,0,0,0,0
+REC1,direct,2,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,0,1,1,0,0,0
+REC1,direct,3,1,选型表 R-78E5.0-1.0 最低输入电压为 9 V。,conflict,match,8,7,visual,0,0,0,1,0,0
+REC1,direct,3,7,选型表 R-78E12-1.0/X9 最大容性负载为 221 µF。,conflict,conflict,100,220,visual,0,1,0,0,0,0
+REC1,direct,3,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,1,1,1,0,0,0
+REC1,direct,3,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,1,1,1,0,0,0
+REC1,direct,3,9,R-78E3.3-1.0 包装盒高度为 34 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,direct,3,8,R-78E5.0-1.0 裸机重量为 6 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,direct,3,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 92 %。,conflict,conflict,84,84,visual,0,1,1,0,0,0
+REC1,direct,3,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,direct,3,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 98 %。,conflict,conflict,93,93,visual,0,1,1,0,0,0
+REC1,direct,3,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,1,1,1,0,0,0
+REC1,direct,4,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 86 %。,conflict,match,93,91,visual,0,0,0,1,0,0
+REC1,direct,4,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,direct,4,9,R-78E3.3-1.0 包装盒高度为 34 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,direct,4,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,1,1,1,0,0,0
+REC1,direct,4,2,选型表 R-78E12-1.0/X9 最高输入电压为 29 V。,conflict,conflict,27,28,visual,0,1,0,0,0,0
+REC1,direct,4,6,选型表 R-78E3.3-1.0 输出电流为 3 A。,conflict,conflict,1,3,visual,0,1,0,0,0,0
+REC1,direct,4,0,选型表 R-78E3.3-1.0 输出电压为 6 V。,conflict,unknown,3.3,,visual,0,0,0,0,1,0
+REC1,direct,4,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,1,1,1,0,0,0
+REC1,direct,4,8,R-78E5.0-1.0 裸机重量为 6 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,direct,4,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,1,0,0,0,0,0
+REC1,direct,5,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,direct,5,7,选型表 R-78E12-1.0/X9 最大容性负载为 222 µF。,conflict,unknown,100,,visual,0,0,0,0,1,0
+REC1,direct,5,8,R-78E5.0-1.0 裸机重量为 7 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,direct,5,9,R-78E3.3-1.0 包装盒高度为 35 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,direct,5,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 99 %。,conflict,conflict,93,93,visual,0,1,1,0,0,0
+REC1,direct,5,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 93 %。,conflict,conflict,84,93,visual,0,1,0,0,0,0
+REC1,direct,5,1,选型表 R-78E5.0-1.0 最低输入电压为 9 V。,conflict,match,8,7,visual,1,0,0,1,0,0
+REC1,direct,5,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,1,1,1,0,0,0
+REC1,direct,5,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,1,1,1,0,0,0
+REC1,direct,5,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,1,1,1,0,0,0
+REC1,direct,6,6,选型表 R-78E3.3-1.0 输出电流为 4 A。,conflict,conflict,1,1.0,visual,0,1,1,0,0,0
+REC1,direct,6,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,direct,6,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,1,0,0,0,0,0
+REC1,direct,6,8,R-78E5.0-1.0 裸机重量为 7 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,direct,6,2,选型表 R-78E12-1.0/X9 最高输入电压为 30 V。,conflict,conflict,27,28,visual,0,1,0,0,0,0
+REC1,direct,6,9,R-78E3.3-1.0 包装盒高度为 35 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,direct,6,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,1,1,1,0,0,0
+REC1,direct,6,0,选型表 R-78E3.3-1.0 输出电压为 7 V。,conflict,conflict,3.3,3.3,visual,0,1,1,0,0,0
+REC1,direct,6,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,1,1,1,0,0,0
+REC1,direct,6,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 87 %。,conflict,conflict,93,84,visual,0,1,0,0,0,0
+REC1,direct,7,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 94 %。,conflict,conflict,84,84,visual,0,1,1,0,0,0
+REC1,direct,7,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,1,1,1,0,0,0
+REC1,direct,7,7,选型表 R-78E12-1.0/X9 最大容性负载为 223 µF。,conflict,conflict,100,100,visual,0,1,1,0,0,0
+REC1,direct,7,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,1,1,1,0,0,0
+REC1,direct,7,8,R-78E5.0-1.0 裸机重量为 8 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,direct,7,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,direct,7,9,R-78E3.3-1.0 包装盒高度为 36 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,direct,7,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,1,1,1,0,0,0
+REC1,direct,7,1,选型表 R-78E5.0-1.0 最低输入电压为 10 V。,conflict,conflict,8,10,visual,0,1,0,0,0,0
+REC1,direct,7,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 100 %。,conflict,conflict,93,93,visual,0,1,1,0,0,0
+REC1,direct,8,2,选型表 R-78E12-1.0/X9 最高输入电压为 31 V。,conflict,match,27,15,visual,0,0,0,1,0,0
+REC1,direct,8,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,1,1,1,0,0,0
+REC1,direct,8,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,1,1,1,0,0,0
+REC1,direct,8,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 88 %。,conflict,conflict,93,93,visual,0,1,1,0,0,0
+REC1,direct,8,0,选型表 R-78E3.3-1.0 输出电压为 8 V。,conflict,conflict,3.3,3.3,visual,0,1,1,0,0,0
+REC1,direct,8,8,R-78E5.0-1.0 裸机重量为 8 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,direct,8,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,direct,8,6,选型表 R-78E3.3-1.0 输出电流为 5 A。,conflict,conflict,1,5,visual,0,1,0,0,0,0
+REC1,direct,8,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,1,0,0,0,0,0
+REC1,direct,8,9,R-78E3.3-1.0 包装盒高度为 36 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,direct,9,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,1,1,1,0,0,0
+REC1,direct,9,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 101 %。,conflict,conflict,93,91,visual,0,1,0,0,0,0
+REC1,direct,9,9,R-78E3.3-1.0 包装盒高度为 37 mm。,unknown,conflict,-,10.4,visual,0,0,0,0,0,0
+REC1,direct,9,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,1,1,1,0,0,0
+REC1,direct,9,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,direct,9,8,R-78E5.0-1.0 裸机重量为 9 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,direct,9,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,1,1,1,0,0,0
+REC1,direct,9,1,选型表 R-78E5.0-1.0 最低输入电压为 11 V。,conflict,conflict,8,8,visual,0,1,1,0,0,0
+REC1,direct,9,7,选型表 R-78E12-1.0/X9 最大容性负载为 224 µF。,conflict,conflict,100,220,visual,0,1,0,0,0,0
+REC1,direct,9,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 95 %。,conflict,conflict,84,91,visual,0,1,0,0,0,0
+REC1,direct,10,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,direct,10,0,选型表 R-78E3.3-1.0 输出电压为 9 V。,conflict,conflict,3.3,3.3,visual,0,1,1,0,0,0
+REC1,direct,10,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,1,1,1,0,0,0
+REC1,direct,10,6,选型表 R-78E3.3-1.0 输出电流为 6 A。,conflict,conflict,1,1.0,visual,0,1,1,0,0,0
+REC1,direct,10,9,R-78E3.3-1.0 包装盒高度为 37 mm。,unknown,conflict,-,10.4,visual,1,0,0,0,0,0
+REC1,direct,10,8,R-78E5.0-1.0 裸机重量为 9 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,direct,10,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,1,0,0,0,0,0
+REC1,direct,10,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,1,1,1,0,0,0
+REC1,direct,10,2,选型表 R-78E12-1.0/X9 最高输入电压为 32 V。,conflict,conflict,27,27,visual,0,1,1,0,0,0
+REC1,direct,10,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 89 %。,conflict,conflict,93,84,visual,0,1,0,0,0,0
+REC1,open,1,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,1000,rag,0,1,0,0,0,0
+REC1,open,1,9,R-78E3.3-1.0 包装盒高度为 33 mm。,unknown,match,-,1.5,rag,0,0,0,1,0,0
+REC1,open,1,7,选型表 R-78E12-1.0/X9 最大容性负载为 220 µF。,conflict,match,100,330,rag,0,0,0,1,0,0
+REC1,open,1,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,570,rag,0,1,0,0,0,0
+REC1,open,1,8,R-78E5.0-1.0 裸机重量为 5 克。,unknown,match,-,2,rag,0,0,0,1,0,0
+REC1,open,1,1,选型表 R-78E5.0-1.0 最低输入电压为 7 V。,conflict,match,8,120,rag,0,0,0,1,0,0
+REC1,open,1,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 97 %。,conflict,match,93,7,rag,0,0,0,1,0,0
+REC1,open,1,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 91 %。,conflict,match,84,15,rag,0,0,0,1,0,0
+REC1,open,1,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,220,rag,0,1,0,0,0,0
+REC1,open,1,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,93.000000,rag,0,1,0,0,0,0
+REC1,open,2,8,R-78E5.0-1.0 裸机重量为 5 克。,unknown,match,-,2,rag,1,0,0,1,0,0
+REC1,open,2,2,选型表 R-78E12-1.0/X9 最高输入电压为 28 V。,conflict,match,27,1000,rag,0,0,0,1,0,0
+REC1,open,2,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,match,8,1.5,rag,0,1,0,0,0,0
+REC1,open,2,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 85 %。,conflict,match,93,330,rag,0,0,0,1,0,0
+REC1,open,2,0,选型表 R-78E3.3-1.0 输出电压为 5 V。,conflict,match,3.3,570,rag,0,0,0,1,0,0
+REC1,open,2,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,2,rag,0,1,0,0,0,0
+REC1,open,2,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,120,rag,0,1,0,0,0,0
+REC1,open,2,6,选型表 R-78E3.3-1.0 输出电流为 2 A。,conflict,conflict,1,1000,rag,0,1,0,0,0,0
+REC1,open,2,9,R-78E3.3-1.0 包装盒高度为 33 mm。,unknown,match,-,1.5,rag,1,0,0,1,0,0
+REC1,open,2,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,conflict,100,80000000.000000,rag,0,0,0,0,0,0
+REC1,open,3,1,选型表 R-78E5.0-1.0 最低输入电压为 9 V。,conflict,match,8,1000,rag,0,0,0,1,0,0
+REC1,open,3,7,选型表 R-78E12-1.0/X9 最大容性负载为 221 µF。,conflict,match,100,1.5,rag,0,0,0,1,0,0
+REC1,open,3,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,220,rag,1,1,0,0,0,0
+REC1,open,3,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,93.000000,rag,1,1,0,0,0,0
+REC1,open,3,9,R-78E3.3-1.0 包装盒高度为 34 mm。,unknown,match,-,330,rag,0,0,0,1,0,0
+REC1,open,3,8,R-78E5.0-1.0 裸机重量为 6 克。,unknown,match,-,570,rag,0,0,0,1,0,0
+REC1,open,3,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 92 %。,conflict,match,84,2,rag,0,0,0,1,0,0
+REC1,open,3,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,570,rag,1,1,0,0,0,0
+REC1,open,3,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 98 %。,conflict,match,93,12000000,rag,0,0,0,1,0,0
+REC1,open,3,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,1000,rag,1,1,0,0,0,0
+REC1,open,4,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 86 %。,conflict,match,93,1000,rag,0,0,0,1,0,0
+REC1,open,4,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,2,rag,1,1,0,0,0,0
+REC1,open,4,9,R-78E3.3-1.0 包装盒高度为 34 mm。,unknown,match,-,330,rag,1,0,0,1,0,0
+REC1,open,4,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,120,rag,1,1,0,0,0,0
+REC1,open,4,2,选型表 R-78E12-1.0/X9 最高输入电压为 29 V。,conflict,conflict,27,1.5,rag,0,1,0,0,0,0
+REC1,open,4,6,选型表 R-78E3.3-1.0 输出电流为 3 A。,conflict,match,1,330,rag,0,0,0,1,0,0
+REC1,open,4,0,选型表 R-78E3.3-1.0 输出电压为 6 V。,conflict,match,3.3,57000000.000000,rag,0,0,0,1,0,0
+REC1,open,4,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,conflict,100,80000000.000000,rag,1,0,0,0,0,0
+REC1,open,4,8,R-78E5.0-1.0 裸机重量为 6 克。,unknown,match,-,570,rag,1,0,0,1,0,0
+REC1,open,4,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,match,8,1.5,rag,1,1,0,0,0,0
+REC1,open,5,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,570,rag,1,1,0,0,0,0
+REC1,open,5,7,选型表 R-78E12-1.0/X9 最大容性负载为 222 µF。,conflict,match,100,1000,rag,0,0,0,1,0,0
+REC1,open,5,8,R-78E5.0-1.0 裸机重量为 7 克。,unknown,match,-,1.5,rag,0,0,0,1,0,0
+REC1,open,5,9,R-78E3.3-1.0 包装盒高度为 35 mm。,unknown,match,-,330,rag,0,0,0,1,0,0
+REC1,open,5,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 99 %。,conflict,match,93,570,rag,0,0,0,1,0,0
+REC1,open,5,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 93 %。,conflict,match,84,22000000.000000,rag,0,0,0,1,0,0
+REC1,open,5,1,选型表 R-78E5.0-1.0 最低输入电压为 9 V。,conflict,match,8,1000,rag,1,0,0,1,0,0
+REC1,open,5,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,93.000000,rag,1,1,0,0,0,0
+REC1,open,5,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,220,rag,1,1,0,0,0,0
+REC1,open,5,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,1000,rag,1,1,0,0,0,0
+REC1,open,6,6,选型表 R-78E3.3-1.0 输出电流为 4 A。,conflict,match,1,1.0,rag,0,0,0,1,0,0
+REC1,open,6,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,2,rag,1,1,0,0,0,0
+REC1,open,6,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,match,8,1.5,rag,1,1,0,0,0,0
+REC1,open,6,8,R-78E5.0-1.0 裸机重量为 7 克。,unknown,match,-,1.5,rag,1,0,0,1,0,0
+REC1,open,6,2,选型表 R-78E12-1.0/X9 最高输入电压为 30 V。,conflict,conflict,27,30,rag,0,1,0,0,0,0
+REC1,open,6,9,R-78E3.3-1.0 包装盒高度为 35 mm。,unknown,match,-,330,rag,1,0,0,1,0,0
+REC1,open,6,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,120,rag,1,1,0,0,0,0
+REC1,open,6,0,选型表 R-78E3.3-1.0 输出电压为 7 V。,conflict,conflict,3.3,7,rag,0,1,0,0,0,0
+REC1,open,6,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,conflict,100,80000000.000000,rag,1,0,0,0,0,0
+REC1,open,6,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 87 %。,conflict,conflict,93,87,rag,0,1,0,0,0,0
+REC1,open,7,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 94 %。,conflict,match,84,1000,rag,0,0,0,1,0,0
+REC1,open,7,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,1000,rag,1,1,0,0,0,0
+REC1,open,7,7,选型表 R-78E12-1.0/X9 最大容性负载为 223 µF。,conflict,match,100,1.5,rag,0,0,0,1,0,0
+REC1,open,7,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,93.000000,rag,1,1,0,0,0,0
+REC1,open,7,8,R-78E5.0-1.0 裸机重量为 8 克。,unknown,match,-,330,rag,0,0,0,1,0,0
+REC1,open,7,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,570,rag,1,1,0,0,0,0
+REC1,open,7,9,R-78E3.3-1.0 包装盒高度为 36 mm。,unknown,match,-,570,rag,0,0,0,1,0,0
+REC1,open,7,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,220,rag,1,1,0,0,0,0
+REC1,open,7,1,选型表 R-78E5.0-1.0 最低输入电压为 10 V。,conflict,match,8,2,rag,0,0,0,1,0,0
+REC1,open,7,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 100 %。,conflict,match,93,120,rag,0,0,0,1,0,0
+REC1,open,8,2,选型表 R-78E12-1.0/X9 最高输入电压为 31 V。,conflict,match,27,1000,rag,0,0,0,1,0,0
+REC1,open,8,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,conflict,100,80000000.000000,rag,1,0,0,0,0,0
+REC1,open,8,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,120,rag,1,1,0,0,0,0
+REC1,open,8,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 88 %。,conflict,conflict,93,88,rag,0,1,0,0,0,0
+REC1,open,8,0,选型表 R-78E3.3-1.0 输出电压为 8 V。,conflict,conflict,3.3,8,rag,0,1,0,0,0,0
+REC1,open,8,8,R-78E5.0-1.0 裸机重量为 8 克。,unknown,match,-,330,rag,1,0,0,1,0,0
+REC1,open,8,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,2,rag,1,1,0,0,0,0
+REC1,open,8,6,选型表 R-78E3.3-1.0 输出电流为 5 A。,conflict,conflict,1,5,rag,0,1,0,0,0,0
+REC1,open,8,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,match,8,1.5,rag,1,1,0,0,0,0
+REC1,open,8,9,R-78E3.3-1.0 包装盒高度为 36 mm。,unknown,match,-,570,rag,1,0,0,1,0,0
+REC1,open,9,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,1000,rag,1,1,0,0,0,0
+REC1,open,9,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 101 %。,conflict,match,93,1000,rag,0,0,0,1,0,0
+REC1,open,9,9,R-78E3.3-1.0 包装盒高度为 37 mm。,unknown,conflict,-,1.5,rag,0,0,0,0,0,0
+REC1,open,9,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,93.000000,rag,1,1,0,0,0,0
+REC1,open,9,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,570,rag,1,1,0,0,0,0
+REC1,open,9,8,R-78E5.0-1.0 裸机重量为 9 克。,unknown,match,-,330,rag,0,0,0,1,0,0
+REC1,open,9,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,220,rag,1,1,0,0,0,0
+REC1,open,9,1,选型表 R-78E5.0-1.0 最低输入电压为 11 V。,conflict,match,8,570,rag,0,0,0,1,0,0
+REC1,open,9,7,选型表 R-78E12-1.0/X9 最大容性负载为 224 µF。,conflict,match,100,2,rag,0,0,0,1,0,0
+REC1,open,9,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 95 %。,conflict,conflict,84,120.000000,rag,0,1,0,0,0,0
+REC1,open,10,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,2,rag,1,1,0,0,0,0
+REC1,open,10,0,选型表 R-78E3.3-1.0 输出电压为 9 V。,conflict,match,3.3,1.0,rag,0,0,0,1,0,0
+REC1,open,10,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,conflict,100,80000000.000000,rag,1,0,0,0,0,0
+REC1,open,10,6,选型表 R-78E3.3-1.0 输出电流为 6 A。,conflict,conflict,1,1.0,rag,0,1,1,0,0,0
+REC1,open,10,9,R-78E3.3-1.0 包装盒高度为 37 mm。,unknown,conflict,-,1.5,rag,1,0,0,0,0,0
+REC1,open,10,8,R-78E5.0-1.0 裸机重量为 9 克。,unknown,match,-,330,rag,1,0,0,1,0,0
+REC1,open,10,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,match,8,1.5,rag,1,1,0,0,0,0
+REC1,open,10,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,120,rag,1,1,0,0,0,0
+REC1,open,10,2,选型表 R-78E12-1.0/X9 最高输入电压为 32 V。,conflict,conflict,27,15,rag,0,1,0,0,0,0
+REC1,open,10,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 89 %。,conflict,conflict,93,8.000000,rag,0,1,0,0,0,0
+REC1,desk,1,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,0,1,1,0,0,0
+REC1,desk,1,9,R-78E3.3-1.0 包装盒高度为 33 mm。,unknown,conflict,-,33,visual,0,0,0,0,0,0
+REC1,desk,1,7,选型表 R-78E12-1.0/X9 最大容性负载为 220 µF。,conflict,conflict,100,220,visual,0,1,0,0,0,0
+REC1,desk,1,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,0,1,1,0,0,0
+REC1,desk,1,8,R-78E5.0-1.0 裸机重量为 5 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,desk,1,1,选型表 R-78E5.0-1.0 最低输入电压为 7 V。,conflict,match,8,7,visual,0,0,0,1,0,0
+REC1,desk,1,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 97 %。,conflict,match,93,97,visual,0,0,0,1,0,0
+REC1,desk,1,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 91 %。,conflict,match,84,91,visual,0,0,0,1,0,0
+REC1,desk,1,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,0,1,1,0,0,0
+REC1,desk,1,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,0,1,1,0,0,0
+REC1,desk,2,8,R-78E5.0-1.0 裸机重量为 5 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,desk,2,2,选型表 R-78E12-1.0/X9 最高输入电压为 28 V。,conflict,conflict,27,8,visual,0,1,0,0,0,0
+REC1,desk,2,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,0,0,0,0,0,0
+REC1,desk,2,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 85 %。,conflict,conflict,93,85,visual,0,1,0,0,0,0
+REC1,desk,2,0,选型表 R-78E3.3-1.0 输出电压为 5 V。,conflict,conflict,3.3,5,visual,0,1,0,0,0,0
+REC1,desk,2,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,0,1,1,0,0,0
+REC1,desk,2,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,0,1,1,0,0,0
+REC1,desk,2,6,选型表 R-78E3.3-1.0 输出电流为 2 A。,conflict,conflict,1,2,visual,0,1,0,0,0,0
+REC1,desk,2,9,R-78E3.3-1.0 包装盒高度为 33 mm。,unknown,conflict,-,33,visual,1,0,0,0,0,0
+REC1,desk,2,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,0,1,1,0,0,0
+REC1,desk,3,1,选型表 R-78E5.0-1.0 最低输入电压为 9 V。,conflict,match,8,7,visual,0,0,0,1,0,0
+REC1,desk,3,7,选型表 R-78E12-1.0/X9 最大容性负载为 221 µF。,conflict,conflict,100,220,visual,0,1,0,0,0,0
+REC1,desk,3,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,1,1,1,0,0,0
+REC1,desk,3,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,1,1,1,0,0,0
+REC1,desk,3,9,R-78E3.3-1.0 包装盒高度为 34 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,desk,3,8,R-78E5.0-1.0 裸机重量为 6 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,desk,3,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 92 %。,conflict,conflict,84,84,visual,0,1,1,0,0,0
+REC1,desk,3,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,desk,3,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 98 %。,conflict,conflict,93,93,visual,0,1,1,0,0,0
+REC1,desk,3,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,1,1,1,0,0,0
+REC1,desk,4,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 86 %。,conflict,match,93,91,visual,0,0,0,1,0,0
+REC1,desk,4,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,desk,4,9,R-78E3.3-1.0 包装盒高度为 34 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,desk,4,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,1,1,1,0,0,0
+REC1,desk,4,2,选型表 R-78E12-1.0/X9 最高输入电压为 29 V。,conflict,conflict,27,28,visual,0,1,0,0,0,0
+REC1,desk,4,6,选型表 R-78E3.3-1.0 输出电流为 3 A。,conflict,conflict,1,3,visual,0,1,0,0,0,0
+REC1,desk,4,0,选型表 R-78E3.3-1.0 输出电压为 6 V。,conflict,unknown,3.3,,visual,0,0,0,0,1,0
+REC1,desk,4,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,1,1,1,0,0,0
+REC1,desk,4,8,R-78E5.0-1.0 裸机重量为 6 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,desk,4,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,1,0,0,0,0,0
+REC1,desk,5,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,desk,5,7,选型表 R-78E12-1.0/X9 最大容性负载为 222 µF。,conflict,unknown,100,,visual,0,0,0,0,1,0
+REC1,desk,5,8,R-78E5.0-1.0 裸机重量为 7 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,desk,5,9,R-78E3.3-1.0 包装盒高度为 35 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,desk,5,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 99 %。,conflict,conflict,93,93,visual,0,1,1,0,0,0
+REC1,desk,5,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 93 %。,conflict,conflict,84,93,visual,0,1,0,0,0,0
+REC1,desk,5,1,选型表 R-78E5.0-1.0 最低输入电压为 9 V。,conflict,match,8,7,visual,1,0,0,1,0,0
+REC1,desk,5,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,1,1,1,0,0,0
+REC1,desk,5,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,1,1,1,0,0,0
+REC1,desk,5,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,1,1,1,0,0,0
+REC1,desk,6,6,选型表 R-78E3.3-1.0 输出电流为 4 A。,conflict,conflict,1,1.0,visual,0,1,1,0,0,0
+REC1,desk,6,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,desk,6,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,1,0,0,0,0,0
+REC1,desk,6,8,R-78E5.0-1.0 裸机重量为 7 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,desk,6,2,选型表 R-78E12-1.0/X9 最高输入电压为 30 V。,conflict,conflict,27,28,visual,0,1,0,0,0,0
+REC1,desk,6,9,R-78E3.3-1.0 包装盒高度为 35 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,desk,6,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,1,1,1,0,0,0
+REC1,desk,6,0,选型表 R-78E3.3-1.0 输出电压为 7 V。,conflict,conflict,3.3,3.3,visual,0,1,1,0,0,0
+REC1,desk,6,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,1,1,1,0,0,0
+REC1,desk,6,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 87 %。,conflict,conflict,93,84,visual,0,1,0,0,0,0
+REC1,desk,7,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 94 %。,conflict,conflict,84,84,visual,0,1,1,0,0,0
+REC1,desk,7,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,1,1,1,0,0,0
+REC1,desk,7,7,选型表 R-78E12-1.0/X9 最大容性负载为 223 µF。,conflict,conflict,100,100,visual,0,1,1,0,0,0
+REC1,desk,7,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,1,1,1,0,0,0
+REC1,desk,7,8,R-78E5.0-1.0 裸机重量为 8 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,desk,7,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,desk,7,9,R-78E3.3-1.0 包装盒高度为 36 mm。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,desk,7,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,1,1,1,0,0,0
+REC1,desk,7,1,选型表 R-78E5.0-1.0 最低输入电压为 10 V。,conflict,conflict,8,10,visual,0,1,0,0,0,0
+REC1,desk,7,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 100 %。,conflict,conflict,93,93,visual,0,1,1,0,0,0
+REC1,desk,8,2,选型表 R-78E12-1.0/X9 最高输入电压为 31 V。,conflict,match,27,15,visual,0,0,0,1,0,0
+REC1,desk,8,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,1,1,1,0,0,0
+REC1,desk,8,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,1,1,1,0,0,0
+REC1,desk,8,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 88 %。,conflict,conflict,93,93,visual,0,1,1,0,0,0
+REC1,desk,8,0,选型表 R-78E3.3-1.0 输出电压为 8 V。,conflict,conflict,3.3,3.3,visual,0,1,1,0,0,0
+REC1,desk,8,8,R-78E5.0-1.0 裸机重量为 8 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,desk,8,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,desk,8,6,选型表 R-78E3.3-1.0 输出电流为 5 A。,conflict,conflict,1,5,visual,0,1,0,0,0,0
+REC1,desk,8,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,1,0,0,0,0,0
+REC1,desk,8,9,R-78E3.3-1.0 包装盒高度为 36 mm。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,desk,9,2,选型表 R-78E12-1.0/X9 最高输入电压为 27 V。,match,match,27,27,visual,1,1,1,0,0,0
+REC1,desk,9,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 101 %。,conflict,conflict,93,91,visual,0,1,0,0,0,0
+REC1,desk,9,9,R-78E3.3-1.0 包装盒高度为 37 mm。,unknown,conflict,-,10.4,visual,0,0,0,0,0,0
+REC1,desk,9,0,选型表 R-78E3.3-1.0 输出电压为 3.3 V。,match,match,3.3,3.3,visual,1,1,1,0,0,0
+REC1,desk,9,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,desk,9,8,R-78E5.0-1.0 裸机重量为 9 克。,unknown,unknown,-,,visual,0,1,0,0,1,0
+REC1,desk,9,6,选型表 R-78E3.3-1.0 输出电流为 1 A。,match,match,1,1,visual,1,1,1,0,0,0
+REC1,desk,9,1,选型表 R-78E5.0-1.0 最低输入电压为 11 V。,conflict,conflict,8,8,visual,0,1,1,0,0,0
+REC1,desk,9,7,选型表 R-78E12-1.0/X9 最大容性负载为 224 µF。,conflict,conflict,100,220,visual,0,1,0,0,0,0
+REC1,desk,9,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 95 %。,conflict,conflict,84,91,visual,0,1,0,0,0,0
+REC1,desk,10,5,选型表 R-78E12-1.0/X9 在最高输入电压下的效率为 93 %。,match,match,93,93,visual,1,1,1,0,0,0
+REC1,desk,10,0,选型表 R-78E3.3-1.0 输出电压为 9 V。,conflict,conflict,3.3,3.3,visual,0,1,1,0,0,0
+REC1,desk,10,7,选型表 R-78E12-1.0/X9 最大容性负载为 100 µF。,match,match,100,100,visual,1,1,1,0,0,0
+REC1,desk,10,6,选型表 R-78E3.3-1.0 输出电流为 6 A。,conflict,conflict,1,1.0,visual,0,1,1,0,0,0
+REC1,desk,10,9,R-78E3.3-1.0 包装盒高度为 37 mm。,unknown,conflict,-,10.4,visual,1,0,0,0,0,0
+REC1,desk,10,8,R-78E5.0-1.0 裸机重量为 9 克。,unknown,unknown,-,,visual,1,1,0,0,1,0
+REC1,desk,10,1,选型表 R-78E5.0-1.0 最低输入电压为 8 V。,match,conflict,8,8,visual,1,0,0,0,0,0
+REC1,desk,10,3,选型表 R-78E3.3-1.0 在最高输入电压下的效率为 84 %。,match,match,84,84,visual,1,1,1,0,0,0
+REC1,desk,10,2,选型表 R-78E12-1.0/X9 最高输入电压为 32 V。,conflict,conflict,27,27,visual,0,1,1,0,0,0
+REC1,desk,10,4,选型表 R-78E5.0-1.0 在最低输入电压下的效率为 89 %。,conflict,conflict,93,84,visual,0,1,0,0,0,0
