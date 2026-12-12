@@ -1,0 +1,193 @@
+run,model,claim,gold,page,arm,label,tokens,ms,retrieval_ms,covered,cited,selected
+mic,AT2020USB+,支持 96 kHz 采样率,conflict,15,all,match,6256,1173,0,1,0,all
+mic,AT2020USB+,支持 96 kHz 采样率,conflict,15,single,match,2860,807,0,1,0,single
+mic,AT2020USB+,支持 96 kHz 采样率,conflict,15,top2,conflict,533,554,81,1,0,AT2020USB+/22 AT2020USB+/24
+mic,AT2020,采用三针 XLRM 输出接口,match,1,single,match,1084,458,0,1,1,single
+mic,AT2020,采用三针 XLRM 输出接口,match,1,top2,match,418,497,62,1,1,AT2020/2 AT2020/4
+mic,AT2020,采用三针 XLRM 输出接口,match,1,all,match,6254,492,0,1,1,all
+mic,SM58,支持 IP54 防护等级,unknown,0,top2,match,400,546,75,0,0,SM58/10 SM58/5
+mic,SM58,支持 IP54 防护等级,unknown,0,all,match,6253,534,0,0,0,all
+mic,SM58,支持 IP54 防护等级,unknown,0,single,match,1895,686,0,0,0,single
+mic,SM58,输出接口是 USB Type-B,conflict,5,all,match,6250,509,0,1,0,all
+mic,SM58,输出接口是 USB Type-B,conflict,5,single,unknown,1892,418,0,1,0,single
+mic,SM58,输出接口是 USB Type-B,conflict,5,top2,match,402,483,33,1,0,SM58/10 SM58/11
+mic,AT2020USB+,重约 386 g,match,15,single,match,2858,477,0,1,0,single
+mic,AT2020USB+,重约 386 g,match,15,top2,match,450,492,79,1,0,AT2020USB+/22 AT2020USB+/21
+mic,AT2020USB+,重约 386 g,match,15,all,match,6254,457,0,1,0,all
+mic,SM58,采用心形指向,match,5,top2,match,265,411,30,0,0,SM58/4 SM58/1
+mic,SM58,采用心形指向,match,5,all,match,6248,337,0,1,0,all
+mic,SM58,采用心形指向,match,5,single,match,1890,457,0,1,1,single
+mic,D5,机身直径为 52 mm,conflict,2,all,match,6250,373,0,1,0,all
+mic,D5,机身直径为 52 mm,conflict,2,single,match,682,414,0,1,0,single
+mic,D5,机身直径为 52 mm,conflict,2,top2,match,444,436,47,1,0,D5/3 D5/2
+mic,AT2020,频响下限为 50 Hz,conflict,1,single,match,1085,384,0,1,1,single
+mic,AT2020,频响下限为 50 Hz,conflict,1,top2,match,581,487,35,1,1,AT2020/3 AT2020/1
+mic,AT2020,频响下限为 50 Hz,conflict,1,all,match,6255,488,0,1,0,all
+mic,D5,电阻抗为 600 Ω,match,2,top2,match,446,452,31,1,1,D5/3 D5/2
+mic,D5,电阻抗为 600 Ω,match,2,all,match,6252,406,0,1,0,all
+mic,D5,电阻抗为 600 Ω,match,2,single,match,684,408,0,1,0,single
+mic,SM58,包括基础版在内的所有版本都标配开关,conflict,3,all,match,6253,458,0,1,0,all
+mic,SM58,包括基础版在内的所有版本都标配开关,conflict,3,single,match,1895,494,0,1,0,single
+mic,SM58,包括基础版在内的所有版本都标配开关,conflict,3,top2,match,377,449,69,0,0,SM58/4 SM58/10
+mic,D5,推荐负载阻抗是 600 Ω,conflict,2,single,match,686,364,0,1,0,single
+mic,D5,推荐负载阻抗是 600 Ω,conflict,2,top2,match,448,442,52,1,1,D5/3 D5/2
+mic,D5,推荐负载阻抗是 600 Ω,conflict,2,all,match,6254,449,0,1,0,all
+mic,SM58,频响上限为 20 kHz,conflict,4,top2,match,409,431,46,1,0,SM58/10 SM58/9
+mic,SM58,频响上限为 20 kHz,conflict,4,all,match,6252,478,0,1,0,all
+mic,SM58,频响上限为 20 kHz,conflict,4,single,match,1894,426,0,1,0,single
+mic,AT2020USB+,通过 USB 5 V 供电,match,15,all,match,6254,456,0,1,0,all
+mic,AT2020USB+,通过 USB 5 V 供电,match,15,single,match,2858,441,0,1,0,single
+mic,AT2020USB+,通过 USB 5 V 供电,match,15,top2,match,423,460,34,1,0,AT2020USB+/22 AT2020USB+/9
+mic,SM58,包装长 28 cm,unknown,0,single,match,1892,397,0,0,0,single
+mic,SM58,包装长 28 cm,unknown,0,top2,match,452,433,54,0,0,SM58/10 SM58/12
+mic,SM58,包装长 28 cm,unknown,0,all,match,6250,379,0,0,0,all
+mic,AT2020USB+,支持 24 bit 位深,conflict,15,top2,conflict,532,505,69,1,0,AT2020USB+/22 AT2020USB+/24
+mic,AT2020USB+,支持 24 bit 位深,conflict,15,all,match,6255,397,0,1,0,all
+mic,AT2020USB+,支持 24 bit 位深,conflict,15,single,match,2859,466,0,1,0,single
+mic,D5,采用全指向拾音,conflict,2,all,match,6248,393,0,1,0,all
+mic,D5,采用全指向拾音,conflict,2,single,match,680,411,0,1,0,single
+mic,D5,采用全指向拾音,conflict,2,top2,invalid,436,911,38,1,0,D5/1 D5/3
+mic,AT2020USB+,最大输入声压级为 144 dB SPL,unknown,0,single,match,2863,488,0,0,0,single
+mic,AT2020USB+,最大输入声压级为 144 dB SPL,unknown,0,top2,conflict,536,481,42,0,0,AT2020USB+/22 AT2020USB+/24
+mic,AT2020USB+,最大输入声压级为 144 dB SPL,unknown,0,all,match,6259,393,0,0,0,all
+mic,AT2020,使用 USB 5 V 供电,conflict,1,top2,match,426,502,44,1,1,AT2020/4 AT2020/5
+mic,AT2020,使用 USB 5 V 供电,conflict,1,all,match,6253,392,0,1,0,all
+mic,AT2020,使用 USB 5 V 供电,conflict,1,single,match,1083,423,0,1,0,single
+mic,SM58,重量为 0.33 kg,match,5,all,match,6252,1051,0,1,0,all
+mic,SM58,重量为 0.33 kg,match,5,single,match,1894,401,0,1,0,single
+mic,SM58,重量为 0.33 kg,match,5,top2,match,399,497,52,1,0,SM58/10 SM58/5
+mic,D5,提供三年保修,unknown,0,single,match,678,364,0,0,0,single
+mic,D5,提供三年保修,unknown,0,top2,match,326,418,33,0,0,D5/4 D5/2
+mic,D5,提供三年保修,unknown,0,all,match,6246,410,0,0,0,all
+mic,AT2020,输出阻抗为 300 Ω,conflict,1,top2,match,484,473,48,0,0,AT2020/3 AT2020/2
+mic,AT2020,输出阻抗为 300 Ω,conflict,1,all,match,6256,383,0,1,0,all
+mic,AT2020,输出阻抗为 300 Ω,conflict,1,single,match,1086,458,0,1,0,single
+mic,D5,净重 320 g,match,2,all,match,6250,1058,0,1,0,all
+mic,D5,净重 320 g,match,2,single,match,682,449,0,1,0,single
+mic,D5,净重 320 g,match,2,top2,match,410,471,38,1,0,D5/3 D5/4
+mic,D5,频响下限为 70 Hz,match,2,single,match,684,374,0,1,0,single
+mic,D5,频响下限为 70 Hz,match,2,top2,match,412,466,35,1,0,D5/3 D5/4
+mic,D5,频响下限为 70 Hz,match,2,all,match,6252,450,0,1,0,all
+mic,AT2020,在 1 kHz、1% THD 下最大输入声压级为 144 dB SPL,match,1,top2,match,594,506,40,1,0,AT2020/3 AT2020/1
+mic,AT2020,在 1 kHz、1% THD 下最大输入声压级为 144 dB SPL,match,1,all,match,6268,464,0,1,1,all
+mic,AT2020,在 1 kHz、1% THD 下最大输入声压级为 144 dB SPL,match,1,single,conflict,1098,463,0,1,0,single
+mic,AT2020USB+,采用三针 XLRM 输出接口,conflict,15,all,match,6255,1130,0,1,0,all
+mic,AT2020USB+,采用三针 XLRM 输出接口,conflict,15,single,match,2859,474,0,1,0,single
+mic,AT2020USB+,采用三针 XLRM 输出接口,conflict,15,top2,match,430,453,37,1,0,AT2020USB+/22 AT2020USB+/23
+mic,AT2020,原厂保修 5 年,unknown,0,single,match,1083,581,0,0,0,single
+mic,AT2020,原厂保修 5 年,unknown,0,top2,match,490,467,40,0,0,AT2020/5 AT2020/3
+mic,AT2020,原厂保修 5 年,unknown,0,all,match,6253,421,0,0,0,all
+mic,AT2020USB+,原厂保修 2 年,unknown,0,top2,match,318,493,33,0,0,AT2020USB+/21 AT2020USB+/5
+mic,AT2020USB+,原厂保修 2 年,unknown,0,all,match,6254,428,0,0,0,all
+mic,AT2020USB+,原厂保修 2 年,unknown,0,single,match,2858,487,0,0,0,single
+mic,AT2020USB+,在 1 kHz、10% THD、32 Ω 时耳机输出功率为 130 mW,match,15,all,match,6274,437,0,1,0,all
+mic,AT2020USB+,在 1 kHz、10% THD、32 Ω 时耳机输出功率为 130 mW,match,15,single,match,2878,520,0,1,0,single
+mic,AT2020USB+,在 1 kHz、10% THD、32 Ω 时耳机输出功率为 130 mW,match,15,top2,match,449,428,40,1,0,AT2020USB+/23 AT2020USB+/22
+mic,SM58,输出阻抗为 300 Ω,match,5,single,match,1896,412,0,1,1,single
+mic,SM58,输出阻抗为 300 Ω,match,5,top2,match,456,546,37,1,0,SM58/10 SM58/12
+mic,SM58,输出阻抗为 300 Ω,match,5,all,match,6254,468,0,1,0,all
+mic,D5,最大输入声压级为 144 dB SPL,unknown,0,top2,match,443,465,36,0,0,D5/3 D5/1
+mic,D5,最大输入声压级为 144 dB SPL,unknown,0,all,match,6255,580,0,0,0,all
+mic,D5,最大输入声压级为 144 dB SPL,unknown,0,single,match,687,480,0,0,0,single
+mic,AT2020,不含配件重 345 g,match,1,all,match,6254,588,0,1,1,all
+mic,AT2020,不含配件重 345 g,match,1,single,match,1084,485,0,1,1,single
+mic,AT2020,不含配件重 345 g,match,1,top2,match,522,576,44,1,1,AT2020/2 AT2020/1
+mic,AT2020,包装毛重 680 g,unknown,0,single,match,1084,418,0,0,0,single
+mic,AT2020,包装毛重 680 g,unknown,0,top2,match,482,597,40,0,0,AT2020/3 AT2020/2
+mic,AT2020,包装毛重 680 g,unknown,0,all,match,6254,443,0,0,0,all
+mic_reason,AT2020USB+,支持 96 kHz 采样率,conflict,15,all,match,6279,1554,0,1,0,all
+mic_reason,AT2020USB+,支持 96 kHz 采样率,conflict,15,single,match,2883,1215,0,1,0,single
+mic_reason,AT2020USB+,支持 96 kHz 采样率,conflict,15,top2,match,556,1043,40,1,0,AT2020USB+/22 AT2020USB+/24
+mic_reason,AT2020,采用三针 XLRM 输出接口,match,1,single,match,1107,671,0,1,1,single
+mic_reason,AT2020,采用三针 XLRM 输出接口,match,1,top2,match,441,1248,35,1,1,AT2020/2 AT2020/4
+mic_reason,AT2020,采用三针 XLRM 输出接口,match,1,all,match,6277,704,0,1,0,all
+mic_reason,SM58,支持 IP54 防护等级,unknown,0,top2,match,423,723,56,0,0,SM58/10 SM58/5
+mic_reason,SM58,支持 IP54 防护等级,unknown,0,all,conflict,6276,717,0,0,0,all
+mic_reason,SM58,支持 IP54 防护等级,unknown,0,single,match,1918,965,0,0,0,single
+mic_reason,SM58,输出接口是 USB Type-B,conflict,5,all,match,6273,1046,0,1,0,all
+mic_reason,SM58,输出接口是 USB Type-B,conflict,5,single,unknown,1915,1094,0,1,0,single
+mic_reason,SM58,输出接口是 USB Type-B,conflict,5,top2,invalid,425,1417,32,1,0,SM58/10 SM58/11
+mic_reason,AT2020USB+,重约 386 g,match,15,single,match,2881,638,0,1,0,single
+mic_reason,AT2020USB+,重约 386 g,match,15,top2,match,473,609,36,1,0,AT2020USB+/22 AT2020USB+/21
+mic_reason,AT2020USB+,重约 386 g,match,15,all,match,6277,1027,0,1,0,all
+mic_reason,SM58,采用心形指向,match,5,top2,invalid,288,1496,43,0,0,SM58/4 SM58/1
+mic_reason,SM58,采用心形指向,match,5,all,match,6271,1147,0,1,0,all
+mic_reason,SM58,采用心形指向,match,5,single,match,1913,555,0,1,0,single
+mic_reason,D5,机身直径为 52 mm,conflict,2,all,invalid,6273,1726,0,1,0,all
+mic_reason,D5,机身直径为 52 mm,conflict,2,single,match,705,704,0,1,0,single
+mic_reason,D5,机身直径为 52 mm,conflict,2,top2,match,467,764,45,1,0,D5/3 D5/2
+mic_reason,AT2020,频响下限为 50 Hz,conflict,1,single,match,1108,557,0,1,1,single
+mic_reason,AT2020,频响下限为 50 Hz,conflict,1,top2,match,604,671,34,1,0,AT2020/3 AT2020/1
+mic_reason,AT2020,频响下限为 50 Hz,conflict,1,all,match,6278,969,0,1,0,all
+mic_reason,D5,电阻抗为 600 Ω,match,2,top2,match,469,872,46,1,1,D5/3 D5/2
+mic_reason,D5,电阻抗为 600 Ω,match,2,all,match,6275,960,0,1,0,all
+mic_reason,D5,电阻抗为 600 Ω,match,2,single,match,707,821,0,1,0,single
+mic_reason,SM58,包括基础版在内的所有版本都标配开关,conflict,3,all,match,6276,656,0,1,0,all
+mic_reason,SM58,包括基础版在内的所有版本都标配开关,conflict,3,single,match,1918,953,0,1,0,single
+mic_reason,SM58,包括基础版在内的所有版本都标配开关,conflict,3,top2,match,400,1237,41,0,0,SM58/4 SM58/10
+mic_reason,D5,推荐负载阻抗是 600 Ω,conflict,2,single,match,709,597,0,1,0,single
+mic_reason,D5,推荐负载阻抗是 600 Ω,conflict,2,top2,match,471,1083,48,1,1,D5/3 D5/2
+mic_reason,D5,推荐负载阻抗是 600 Ω,conflict,2,all,match,6277,862,0,1,0,all
+mic_reason,SM58,频响上限为 20 kHz,conflict,4,top2,match,432,937,40,1,0,SM58/10 SM58/9
+mic_reason,SM58,频响上限为 20 kHz,conflict,4,all,match,6275,1035,0,1,0,all
+mic_reason,SM58,频响上限为 20 kHz,conflict,4,single,match,1917,755,0,1,0,single
+mic_reason,AT2020USB+,通过 USB 5 V 供电,match,15,all,match,6277,808,0,1,0,all
+mic_reason,AT2020USB+,通过 USB 5 V 供电,match,15,single,match,2881,643,0,1,0,single
+mic_reason,AT2020USB+,通过 USB 5 V 供电,match,15,top2,invalid,446,1425,32,1,0,AT2020USB+/22 AT2020USB+/9
+mic_reason,SM58,包装长 28 cm,unknown,0,single,match,1915,588,0,0,0,single
+mic_reason,SM58,包装长 28 cm,unknown,0,top2,match,475,658,39,0,0,SM58/10 SM58/12
+mic_reason,SM58,包装长 28 cm,unknown,0,all,invalid,6273,1505,0,0,0,all
+mic_reason,AT2020USB+,支持 24 bit 位深,conflict,15,top2,match,555,901,31,1,0,AT2020USB+/22 AT2020USB+/24
+mic_reason,AT2020USB+,支持 24 bit 位深,conflict,15,all,match,6278,1171,0,1,0,all
+mic_reason,AT2020USB+,支持 24 bit 位深,conflict,15,single,match,2882,728,0,1,0,single
+mic_reason,D5,采用全指向拾音,conflict,2,all,match,6271,843,0,1,0,all
+mic_reason,D5,采用全指向拾音,conflict,2,single,match,703,864,0,1,0,single
+mic_reason,D5,采用全指向拾音,conflict,2,top2,invalid,459,1446,49,1,0,D5/1 D5/3
+mic_reason,AT2020USB+,最大输入声压级为 144 dB SPL,unknown,0,single,match,2886,672,0,0,0,single
+mic_reason,AT2020USB+,最大输入声压级为 144 dB SPL,unknown,0,top2,invalid,559,1880,39,0,0,AT2020USB+/22 AT2020USB+/24
+mic_reason,AT2020USB+,最大输入声压级为 144 dB SPL,unknown,0,all,match,6282,1196,0,0,0,all
+mic_reason,AT2020,使用 USB 5 V 供电,conflict,1,top2,unknown,449,911,55,1,1,AT2020/4 AT2020/5
+mic_reason,AT2020,使用 USB 5 V 供电,conflict,1,all,match,6276,991,0,1,0,all
+mic_reason,AT2020,使用 USB 5 V 供电,conflict,1,single,unknown,1106,914,0,1,0,single
+mic_reason,SM58,重量为 0.33 kg,match,5,all,match,6275,1830,0,1,0,all
+mic_reason,SM58,重量为 0.33 kg,match,5,single,match,1917,718,0,1,0,single
+mic_reason,SM58,重量为 0.33 kg,match,5,top2,match,422,1128,57,1,0,SM58/10 SM58/5
+mic_reason,D5,提供三年保修,unknown,0,single,invalid,701,1481,0,0,0,single
+mic_reason,D5,提供三年保修,unknown,0,top2,match,349,1292,46,0,0,D5/4 D5/2
+mic_reason,D5,提供三年保修,unknown,0,all,match,6269,840,0,0,0,all
+mic_reason,AT2020,输出阻抗为 300 Ω,conflict,1,top2,match,507,1223,32,0,0,AT2020/3 AT2020/2
+mic_reason,AT2020,输出阻抗为 300 Ω,conflict,1,all,match,6279,903,0,1,0,all
+mic_reason,AT2020,输出阻抗为 300 Ω,conflict,1,single,match,1109,992,0,1,0,single
+mic_reason,D5,净重 320 g,match,2,all,match,6273,1699,0,1,0,all
+mic_reason,D5,净重 320 g,match,2,single,match,705,721,0,1,0,single
+mic_reason,D5,净重 320 g,match,2,top2,match,433,529,39,1,0,D5/3 D5/4
+mic_reason,D5,频响下限为 70 Hz,match,2,single,match,707,643,0,1,0,single
+mic_reason,D5,频响下限为 70 Hz,match,2,top2,match,435,661,40,1,0,D5/3 D5/4
+mic_reason,D5,频响下限为 70 Hz,match,2,all,match,6275,892,0,1,0,all
+mic_reason,AT2020,在 1 kHz、1% THD 下最大输入声压级为 144 dB SPL,match,1,top2,match,617,861,56,1,0,AT2020/3 AT2020/1
+mic_reason,AT2020,在 1 kHz、1% THD 下最大输入声压级为 144 dB SPL,match,1,all,match,6291,940,0,1,0,all
+mic_reason,AT2020,在 1 kHz、1% THD 下最大输入声压级为 144 dB SPL,match,1,single,match,1121,791,0,1,0,single
+mic_reason,AT2020USB+,采用三针 XLRM 输出接口,conflict,15,all,match,6278,2090,0,1,0,all
+mic_reason,AT2020USB+,采用三针 XLRM 输出接口,conflict,15,single,match,2882,771,0,1,0,single
+mic_reason,AT2020USB+,采用三针 XLRM 输出接口,conflict,15,top2,match,453,1448,44,1,0,AT2020USB+/22 AT2020USB+/23
+mic_reason,AT2020,原厂保修 5 年,unknown,0,single,match,1106,827,0,0,0,single
+mic_reason,AT2020,原厂保修 5 年,unknown,0,top2,invalid,513,1748,41,0,0,AT2020/5 AT2020/3
+mic_reason,AT2020,原厂保修 5 年,unknown,0,all,match,6276,1385,0,0,0,all
+mic_reason,AT2020USB+,原厂保修 2 年,unknown,0,top2,match,341,863,59,0,0,AT2020USB+/21 AT2020USB+/5
+mic_reason,AT2020USB+,原厂保修 2 年,unknown,0,all,match,6277,1529,0,0,0,all
+mic_reason,AT2020USB+,原厂保修 2 年,unknown,0,single,match,2881,770,0,0,0,single
+mic_reason,AT2020USB+,在 1 kHz、10% THD、32 Ω 时耳机输出功率为 130 mW,match,15,all,match,6297,1142,0,1,0,all
+mic_reason,AT2020USB+,在 1 kHz、10% THD、32 Ω 时耳机输出功率为 130 mW,match,15,single,match,2901,1038,0,1,0,single
+mic_reason,AT2020USB+,在 1 kHz、10% THD、32 Ω 时耳机输出功率为 130 mW,match,15,top2,match,472,948,56,1,0,AT2020USB+/23 AT2020USB+/22
+mic_reason,SM58,输出阻抗为 300 Ω,match,5,single,match,1919,794,0,1,0,single
+mic_reason,SM58,输出阻抗为 300 Ω,match,5,top2,match,479,692,40,1,0,SM58/10 SM58/12
+mic_reason,SM58,输出阻抗为 300 Ω,match,5,all,match,6277,779,0,1,0,all
+mic_reason,D5,最大输入声压级为 144 dB SPL,unknown,0,top2,match,466,878,41,0,0,D5/3 D5/1
+mic_reason,D5,最大输入声压级为 144 dB SPL,unknown,0,all,match,6278,1120,0,0,0,all
+mic_reason,D5,最大输入声压级为 144 dB SPL,unknown,0,single,match,710,701,0,0,0,single
+mic_reason,AT2020,不含配件重 345 g,match,1,all,match,6277,847,0,1,0,all
+mic_reason,AT2020,不含配件重 345 g,match,1,single,match,1107,664,0,1,1,single
+mic_reason,AT2020,不含配件重 345 g,match,1,top2,match,545,731,47,1,1,AT2020/2 AT2020/1
+mic_reason,AT2020,包装毛重 680 g,unknown,0,single,match,1107,653,0,0,0,single
+mic_reason,AT2020,包装毛重 680 g,unknown,0,top2,match,505,613,38,0,0,AT2020/3 AT2020/2
+mic_reason,AT2020,包装毛重 680 g,unknown,0,all,match,6277,712,0,0,0,all

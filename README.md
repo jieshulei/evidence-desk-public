@@ -6,6 +6,8 @@
 
 [![通用核查示例，降噪开启条件对应的参考行已高亮](docs/images/catalog.png)](https://jieshulei.github.io/evidence-desk-public/)
 
+[真实手册对照实验](docs/manuals.md)　3 个品牌、4 款麦克风、32 条文案。查到原文后，为什么还会把 600 Ω 和 2000 Ω 混为一谈？
+
 ## 两种资料，两种核查方式
 
 | 手头的材料 | 可以完成的工作 | 适用范围 |

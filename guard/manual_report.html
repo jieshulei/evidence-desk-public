@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpecGuard · 手册对照实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1080px;padding:30px 5%;color:#192e38;background:#f4f6f6;font:15px/1.65 system-ui,sans-serif}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+b,a,summary{color:#006657}h1{margin:18px 0 0;font-size:clamp(23px,4vw,33px)}p{margin:7px 0 16px;color:#48616b}
+section{margin:16px 0;padding:20px;background:white;border:1px solid #d7e0df;border-radius:14px}
+select,button{font:inherit;padding:7px 10px;max-width:100%;border:1px solid #bdd0d0;border-radius:7px;background:white;color:inherit;cursor:pointer}
+button{background:#006657;color:white;border:0}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:10px 4px;border-bottom:1px solid #e6eeee;text-align:right}th:first-child,td:first-child{text-align:left}
+tr:last-child td{border:none}small{display:block;color:#586b73}h2{font-size:20px}summary{cursor:pointer;padding:6px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f7f6;padding:12px;font:14px/1.55 monospace}
+.bad{color:#a53715;font-weight:bold}.grid{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}.grid div{background:#f5f8f9;border-radius:8px;padding:12px;overflow-wrap:anywhere}
+@media(max-width:650px){body{padding:15px 3%;font-size:14px}section{padding:12px}.grid{grid-template-columns:1fr}table{font-size:12px}td,th{padding:7px 2px}select{width:100%}}
+</style>
+<header><b>SpecGuard　/　手册实验室</b><small>本地实验回放 · 含手册摘录，请勿公开分发</small></header>
+<h1>模型找到依据后，能判对吗？</h1>
+<p>3 个品牌 · 4 款麦克风 · 32 条中文文案 · Qwen2.5 1.5B　每轮使用相同问题和英文手册文字。</p>
+<section><div class="row"><b>同一模型，三种给资料的方式</b><select id="mode"><option>第一轮 · 直接给判断</option><option>第二轮 · 先说明理由</option></select></div>
+<table><thead><tr><th>输入</th><th>判对<br>/32</th><th>误放<br>/20</th><th>无效<br>/32</th><th>总输入<br>Token</th><th>中位耗时<br>毫秒</th></tr></thead><tbody id="numbers"></tbody></table>
+<small>误放指把冲突或缺证文案判为一致。无效输出也计入错题。耗时含检索，未计建库。两轮提示和输出上限不同。</small></section>
+<section><div class="row"><b id="count"></b><select id="pick"></select><button id="next">下一题 →</button></div>
+<h2 id="title"></h2><div id="answers" class="grid"></div>
+<p id="ref"></p><a id="source" target="_blank" rel="noopener">查看厂商 PDF ↗</a>
+<div id="passages"></div></section>
+<p>指定页和原文锚点用于严格评分。同一事实可能出现在其他页。命中片段也可能引用错字段，请对照原文复核。缺证只说明本版资料不足。</p>
+<script>
+const {cases,stats,chunks}=/*DATA*/null;
+const $=id=>document.getElementById(id), labels={match:'一致',conflict:'冲突',unknown:'缺证',invalid:'输出无效'}, names=['四份全文','单份全文','型号内前两段'];
+cases.forEach((c,i)=>$('pick').add(new Option(c.model+' · '+c.claim,i)));
+$('pick').selectedIndex=cases.findIndex(c=>c.claim.includes('推荐负载'));
+function draw(){
+const i=$('pick').selectedIndex,c=cases[i],m=$('mode').selectedIndex;
+$('numbers').replaceChildren();stats[m].forEach((s,j)=>{const tr=$('numbers').insertRow();[names[j],...s].forEach(v=>tr.insertCell().textContent=v.toLocaleString())});
+$('count').textContent=(i+1)+' / '+cases.length;
+$('title').textContent=c.model+'　'+c.claim+'　·　参考答案为'+labels[c.gold];
+$('answers').replaceChildren();
+['all','single','top2'].forEach((a,j)=>{let r=c.runs[m][a],div=document.createElement('div'),note=document.createElement('small');
+div.textContent=names[j]+' · '+labels[r.label];if(r.label!==c.gold)div.className='bad';
+note.textContent=r.tokens+' Token · '+r.ms+' ms　引用 '+(r.citation||'无');
+div.append(note);$('answers').append(div)});
+let r=c.rank;
+$('ref').textContent=r?'指定证据在 PDF 第 '+c.page+' 页。仅搜文案排第 '+r.global_rank+'，查询附上型号排第 '+r.named_rank+'，限定型号后排第 '+r.scoped_rank+'。':'资料未提供该项依据。可以展开检索片段，或检查完整手册。';
+$('source').href=c.source+(r?'#page='+c.page:'');
+$('passages').replaceChildren();
+const ids=c.selected.split(' ');
+if(c.reference&&!ids.includes(c.reference))ids.unshift(c.reference);
+ids.forEach(id=>{let d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre'),item=chunks[id];
+s.textContent=(c.reference===id?'指定证据 · ':'')+(c.selected.split(' ').includes(id)?'已送入检索组':'检索组漏掉')+'　'+id+'　PDF 第 '+item.page+' 页';
+d.open=id===ids[0];p.textContent=item.text;
+if(c.reference===id){let at=item.text.indexOf(c.anchor),mark=document.createElement('mark');mark.textContent=c.anchor;p.replaceChildren(item.text.slice(0,at),mark,item.text.slice(at+c.anchor.length))}
+d.append(s,p);$('passages').append(d)})}
+$('pick').onchange=$('mode').onchange=draw;$('next').onclick=()=>{$('pick').selectedIndex=($('pick').selectedIndex+1)%cases.length;draw()};draw();
+</script></html>
