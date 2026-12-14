@@ -1,5 +1,7 @@
 # SpecGuard · 发布前的产品参数核查台
 
+[![SpecGuard checks](https://github.com/jieshulei/evidence-desk-public/actions/workflows/guard.yml/badge.svg?branch=main)](https://github.com/jieshulei/evidence-desk-public/actions/workflows/guard.yml)
+
 **风扇型号只差一个 H，转速就差了 500 转。** 文案把双 H 型号的 3800 转/分钟写给了单 H 型号。视觉模型在原页里找到了 3800，放行了错误文案。SpecGuard 先按型号定位，再比较数值，给出了 3300。换到另一张电源表，三种方案却都读错了列。
 
 [**试判、修正文案或标记缺证 →**](https://jieshulei.github.io/evidence-desk-public/#study)　[改一条耳机文案并导出](https://jieshulei.github.io/evidence-desk-public/)　[查海报原图和手册依据](https://jieshulei.github.io/evidence-desk-public/#camera)　[本机实录](docs/specguard.mp4)
