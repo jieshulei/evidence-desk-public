@@ -1,11 +1,6 @@
+import { Rail } from "./Tide";
 import { useState } from "react";
-import {
-  ArrowLeft,
-  ArrowUpRight,
-  ScanLine,
-  Check,
-  ArrowRight,
-} from "lucide-react";
+import { ArrowUpRight, Check, ArrowRight } from "lucide-react";
 import { examples, stats, pairs } from "./study.json";
 import "./study.css";
 const arms = ["视觉模型直读", "开源检索", "SpecGuard"];
@@ -108,36 +103,19 @@ export default function Study() {
   }
   const diff = line[2].seconds - line[0].seconds;
   return (
-    <div className="catalog lab">
-      <header>
-        <div className="brand">
-          <span>
-            <ScanLine />
-          </span>
-          SpecGuard
-        </div>
-        <span className="title">审核实验</span>
-        <div className="spacer" />
-        <a className="home" href="#catalog">
-          <ArrowLeft />
-          返回核查台
-        </a>
-      </header>
+    <div className="catalog lab tide">
+      <Rail view="study">
+        {" "}
+        {notes.map((n, i) => (
+          <button key={i} aria-pressed={i === which} onClick={() => choose(i)}>
+            <span className="caseNo" aria-hidden="true">
+              0{i + 1}
+            </span>
+            {n.name}
+          </button>
+        ))}
+      </Rail>
       <div className="desk">
-        <nav>
-          {notes.map((n, i) => (
-            <button
-              key={i}
-              aria-pressed={i === which}
-              onClick={() => choose(i)}
-            >
-              {n.name}
-            </button>
-          ))}
-          <a href="#camera">
-            相机海报 · OCR 与检索 <ArrowRight />
-          </a>
-        </nav>
         <div className="intro">
           <div>
             <h1>{note.head}</h1>
@@ -205,7 +183,8 @@ export default function Study() {
                 <h2>
                   {guess === item.gold ? "判断正确" : "再看原表"} ·{" "}
                   {labels[item.gold]}
-                  {item.gold !== "unknown" && " · 参考值 " + item.number + " " + note.unit}
+                  {item.gold !== "unknown" &&
+                    " · 参考值 " + item.number + " " + note.unit}
                 </h2>
                 <p>{note.why}</p>
                 {item.results.map((r, i) => (

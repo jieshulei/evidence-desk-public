@@ -32,6 +32,8 @@ import {
 import example from "./preview.json";
 import "./style.css";
 import "./tour.css";
+import "./tide.css";
+import { ThemeButton, SheetDialog } from "./Tide";
 type Evidence = {
   text: string;
   paragraph: number;
@@ -464,6 +466,7 @@ function App() {
             {trial ? "返回海报" : "亲手改参数"}
           </button>
         )}
+        <ThemeButton />
       </header>
       <div className={publicDemo ? "bar tourbar" : "bar"}>
         {publicDemo ? (
@@ -842,8 +845,8 @@ function App() {
         </div>
       )}
       {modal && (
-        <div className="overlay">
-          <div className="modal" role="dialog">
+        <SheetDialog label={modal} dismiss={() => show("")}>
+          <div className="modal">
             <h2>{modal}</h2>
             <p>
               {modal === "粘贴文案"
@@ -869,7 +872,7 @@ function App() {
               </button>
             </div>
           </div>
-        </div>
+        </SheetDialog>
       )}
     </div>
   );

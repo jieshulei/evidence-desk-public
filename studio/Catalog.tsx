@@ -1,9 +1,8 @@
+import { Rail, SheetDialog } from "./Tide";
 import { useState } from "react";
 import {
-  ArrowUpRight,
   ArrowRight,
   Download,
-  ScanLine,
   ClipboardPaste,
   Check,
   RotateCcw,
@@ -11,13 +10,12 @@ import {
   Headphones,
   Projector,
   CupSoda,
-  Camera,
 } from "lucide-react";
 import { samples, parseTable, evaluate, type Spec } from "./compare";
 import "./catalog.css";
 const icons = [Headphones, Projector, CupSoda];
 const fields = ["型号", "字段", "适用条件", "数值"];
-const repo = "https://github.com/jieshulei/evidence-desk-public";
+
 function create(name: string, source: string, claims: string, type: string) {
   const rows = parseTable(source),
     items = parseTable(claims);
@@ -48,12 +46,18 @@ export default function Catalog() {
     r = results[active];
   const update = (patch: Partial<typeof current>) =>
     setSets(sets.map((s, i) => (tab === i ? { ...s, ...patch } : s)));
-  const unresolved = results.filter(x=>x.status!=="一致").length;
-  const nextIssue=items.map((_,i)=>(active+i+1)%items.length).find(i=>i!==active && results[i].status!=="一致");
-  function selectItem(i:number){
-    update({active:i});
-    if(window.matchMedia("(max-width:840px)").matches)
-      requestAnimationFrame(()=>document.getElementById("inspector")?.scrollIntoView({block:"start"}));
+  const unresolved = results.filter((x) => x.status !== "一致").length;
+  const nextIssue = items
+    .map((_, i) => (active + i + 1) % items.length)
+    .find((i) => i !== active && results[i].status !== "一致");
+  function selectItem(i: number) {
+    update({ active: i });
+    if (window.matchMedia("(max-width:840px)").matches)
+      requestAnimationFrame(() =>
+        document
+          .getElementById("inspector")
+          ?.scrollIntoView({ block: "start" }),
+      );
   }
   function edit(value: string) {
     update({
@@ -125,43 +129,20 @@ export default function Catalog() {
   const selectedKey = (x: Spec) =>
     x.model + " · " + x.field + " · " + x.condition;
   return (
-    <div className="catalog">
-      <header>
-        <div className="brand">
-          <span>
-            <ScanLine />
-          </span>
-          SpecGuard
-        </div>
-        <span className="title">产品物料审核</span>
-        <div className="spacer" />
-        <a href={repo} target="_blank" rel="noreferrer">
-          项目源码
-          <ArrowUpRight />
-        </a>
-        <button className="solid" onClick={paste}>
-          <ClipboardPaste />
-          粘贴自己的数据
-        </button>
-      </header>
+    <div className="catalog tide">
+      <Rail view="catalog">
+        {" "}
+        {sets.map((s, i) => {
+          const Icon = icons[i] ?? Table2;
+          return (
+            <button key={i} aria-pressed={i === tab} onClick={() => pick(i)}>
+              <Icon />
+              {s.name}
+            </button>
+          );
+        })}
+      </Rail>
       <div className="desk">
-        <nav>
-          {sets.map((s, i) => {
-            const Icon = icons[i] ?? Table2;
-            return (
-              <button key={i} aria-pressed={i === tab} onClick={() => pick(i)}>
-                <Icon />
-                {s.name}
-              </button>
-            );
-          })}
-          <a className="studyLink" href="#study">试判真实案例 · 看实测 <ArrowRight/></a>
-          <a href="#camera">
-            <Camera />
-            相机海报 · OCR 与检索
-            <ArrowRight />
-          </a>
-        </nav>
         <div className="intro">
           <div>
             <h1>
@@ -175,15 +156,25 @@ export default function Catalog() {
                 : "虚构样例 · 选一条冲突，对照高亮行修正数值，最后导出报告。"}
             </p>
           </div>
-          <button onClick={exportFile}>
-            <Download />
-            导出报告
-          </button>
+          <div className="mastActions">
+            <button className="solid" onClick={paste}>
+              <ClipboardPaste />
+              粘贴自己的数据
+            </button>
+            <button onClick={exportFile}>
+              <Download />
+              导出报告
+            </button>
+          </div>
         </div>
         <div className="pair">
           <section>
             <div className="topline">
-              <h2>待发布参数</h2><span className="progress" aria-live="polite">{items.length-unresolved}/{items.length} 一致 · {unresolved} 条待处理</span>
+              <h2>待发布参数</h2>
+              <span className="progress" aria-live="polite">
+                {items.length - unresolved}/{items.length} 一致 · {unresolved}{" "}
+                条待处理
+              </span>
               <button
                 className="text"
                 onClick={() => update({ items: original, active: 0 })}
@@ -229,7 +220,13 @@ export default function Catalog() {
           <section id="inspector">
             <div className="topline">
               <h2>规格核对</h2>
-              {nextIssue!==undefined?<button className="text" onClick={()=>selectItem(nextIssue)}>下一条待处理 <ArrowRight/></button>:<span>{unresolved?"请核实当前项":"本组全部一致"}</span>}
+              {nextIssue !== undefined ? (
+                <button className="text" onClick={() => selectItem(nextIssue)}>
+                  下一条待处理 <ArrowRight />
+                </button>
+              ) : (
+                <span>{unresolved ? "请核实当前项" : "本组全部一致"}</span>
+              )}
             </div>
             <strong>{selectedKey(claim)}</strong>
             <div className="modify">
@@ -253,7 +250,28 @@ export default function Catalog() {
             </div>
             <div className={"feedback result" + r.status} role="status">
               <b>{r.status}</b>　{r.why}
-              {r.status==="冲突" && rows.some(x=>x.field===claim.field && x.value===claim.value && x.model===claim.model && x.condition!==claim.condition) && <div>这个数值出现在同型号的「{rows.find(x=>x.field===claim.field && x.value===claim.value && x.model===claim.model && x.condition!==claim.condition)?.condition}」条件下。</div>}
+              {r.status === "冲突" &&
+                rows.some(
+                  (x) =>
+                    x.field === claim.field &&
+                    x.value === claim.value &&
+                    x.model === claim.model &&
+                    x.condition !== claim.condition,
+                ) && (
+                  <div>
+                    这个数值出现在同型号的「
+                    {
+                      rows.find(
+                        (x) =>
+                          x.field === claim.field &&
+                          x.value === claim.value &&
+                          x.model === claim.model &&
+                          x.condition !== claim.condition,
+                      )?.condition
+                    }
+                    」条件下。
+                  </div>
+                )}
             </div>
             <div className="topline">
               <h2>{tab === 3 ? "导入规格表" : "样例规格表"}</h2>
@@ -296,9 +314,8 @@ export default function Catalog() {
         </div>
       </div>
       {dialog && (
-        <div className="overlay">
+        <SheetDialog label="用自己的规格表核查" dismiss={() => open(false)}>
           <form
-            role="dialog"
             onSubmit={(e) => {
               e.preventDefault();
               apply();
@@ -336,7 +353,7 @@ export default function Catalog() {
               <button className="solid">开始核查</button>
             </div>
           </form>
-        </div>
+        </SheetDialog>
       )}
     </div>
   );

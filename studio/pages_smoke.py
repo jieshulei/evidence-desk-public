@@ -66,6 +66,15 @@ with sync_playwright() as p:
   assert a.locator('body').evaluate('x=>x.scrollWidth')<=w
   a.locator('.lab a.home').click()
   assert '单耳重量' in a.locator('#inspector > strong').inner_text()
+  theme=a.get_by_role('button',name='切换深色模式')
+  theme.focus()
+  a.keyboard.press('Enter')
+  assert a.locator('html').get_attribute('data-theme')=='dark'
+  click('粘贴自己的数据')
+  a.get_by_role('dialog').wait_for()
+  assert a.locator('dialog textarea').first.evaluate('x=>x===document.activeElement')
+  a.keyboard.press('Escape')
+  a.get_by_role('dialog').wait_for(state='hidden')
   click('粘贴自己的数据')
   a.locator('form textarea').first.fill('bad')
   click('开始核查');a.get_by_role('alert').wait_for()
@@ -80,6 +89,8 @@ with sync_playwright() as p:
   a.locator('.paper img').evaluate('x=>x.decode()')
   assert a.locator('.region').count()==4
   a.locator('.region').first.wait_for(state='visible')
+  click('切换浅色模式')
+  assert a.locator('html').get_attribute('data-theme')=='light'
   click('亲手改参数')
   a.locator('.swap').click()
   assert '一致' in a.locator('.outcome').inner_text()

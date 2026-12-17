@@ -4,7 +4,7 @@
 
 **风扇型号只差一个 H，转速就差了 500 转。** 文案把双 H 型号的 3800 转/分钟写给了单 H 型号。视觉模型在原页里找到了 3800，放行了错误文案。SpecGuard 先按型号定位，再比较数值，给出了 3300。换到另一张电源表，三种方案却都读错了列。
 
-[**试判、修正文案或标记缺证 →**](https://jieshulei.github.io/evidence-desk-public/#study)　[改一条耳机文案并导出](https://jieshulei.github.io/evidence-desk-public/)　[查海报原图和手册依据](https://jieshulei.github.io/evidence-desk-public/#camera)　[本机实录](docs/specguard.mp4)
+[**试判、修正文案或标记缺证 →**](https://jieshulei.github.io/evidence-desk-public/#study)　[改一条耳机文案并导出](https://jieshulei.github.io/evidence-desk-public/)　[查海报原图和手册依据](https://jieshulei.github.io/evidence-desk-public/#camera)　[早期界面实录](docs/specguard.mp4)
 
 我负责把课程 RAG 项目收窄到发布前审核，设计复核流程、选择检索方案并确定验收方向。Codex 协助实现、构造测试集和运行对照。**最重要的决定是停止扩展通用 PDF 解析器**，把自动比较限定在能确认型号、字段和条件的资料上。
 
@@ -19,6 +19,8 @@
 [![风扇型号对照，作答后可查看三种方法的原始判断并切换批次](docs/images/trial.png)](https://jieshulei.github.io/evidence-desk-public/#study)
 
 ## 继续体验
+
+桌面端从左侧切换「规格核查」「相机海报」「手册试判」，手机端在顶部切换。点击月亮或太阳切换深浅色。界面沿用 Tide 的玻璃面板和主题配色，审核状态同时用文字和颜色标识。
 
 通用表格在浏览器里实时核查。海报展示预先生成的识别与检索结果，真实手册试题回放本地实验。在线版无需登录或密钥，上传新海报请运行本地版。
 
@@ -59,6 +61,8 @@
 - [FastAPI + Pydantic](guard/app.py) 通过后台队列和进度查询处理上传，SQLite 保存复核记录。保存与导出检查资料指纹，旧版本写入返回 409。
 - [RapidOCR + PDFium](guard/scan.py) 本地识别图片和 PDF，保留相对坐标与识别置信度。
 - [检索和核查](guard/audit.py) 拆分拍摄、导出等事实。BM25 可单独工作，也可融合 BGE-M3 向量排名，再按型号和字段重排。核查覆盖部分传感器、全景视频规格、重量、电池容量、防水深度与 App 导出条件。模型建议需通过引文校验，不能替代人工决定。
+
+[![深色模式下的海报标注与手册依据](docs/images/specguard.png)](https://jieshulei.github.io/evidence-desk-public/#camera)
 
 ## 相机专项的检索与判定对照
 
