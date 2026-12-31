@@ -3,6 +3,7 @@
 import argparse, json, time
 from pathlib import Path
 from guard.reuse import Batch, kb
+from guard.triage import ReviewQueue
 
 
 def run(path, title, arm, queries):
@@ -31,9 +32,15 @@ def run(path, title, arm, queries):
         setup_ms=round((time.perf_counter() - t) * 1000, 2),
         batches=[],
     )
+    queue = ReviewQueue()
     for batch in queries:
         start = time.perf_counter()
         r = reviewer.review(batch)
+        # Cache entries are shared across batches. Never mutate the model's answer.
+        r["answers"] = [
+            dict(answer, review_reason=queue.reason(q, answer))
+            for q, answer in zip(batch, r["answers"], strict=True)
+        ]
         out["batches"].append(
             dict(
                 queries=batch,

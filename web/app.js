@@ -189,6 +189,7 @@ $('analyze').onclick = async () => {
   if (!current) return;
   const requestEpoch = epoch;
   const finishLoading = startLoading($('analyze'));
+  $('analysis').replaceChildren();
   $('model-state').textContent = '正在生成模型建议…';
   try {
     const data = await api('/api/analyze', {
@@ -206,9 +207,8 @@ $('analyze').onclick = async () => {
     analysis.replaceChildren();
     if (stale) {
       const message = data.message || '资料已更新，本次建议已作废，请重新检索。';
-      invalidate();
-      $('model-state').textContent = message;
-      status(message, true);
+      draft = {claim: current.claim, note: $('note').value, revised: $('revised').value};
+      clearStaleEvidence(message);
       await docs();
       return;
     }

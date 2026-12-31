@@ -1,9 +1,12 @@
 """Build the public experiment subset from scored rows. No PDF text or private logs."""
 
 from pathlib import Path
-import csv, json
+import csv, json, sys
 
 root = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(root))
+from guard.triage import replay, policies, compare_orders
+
 read = lambda name: list(
     csv.DictReader((root / f"docs/reuse-{name}.csv").open(encoding="utf8"))
 )
@@ -51,7 +54,13 @@ def paired(group, stop):
             + int(desk["label"] == desk["gold"])
         ] += 1
     neither, gain, loss, both = counts
+    desk_rows = replay([entry["desk"] for entry in seen.values()])
+    plans = policies(desk_rows)
+    pool = plans["全部视觉一致"]
+    risks = [compare_orders(pool, plans[k]) for k in ("数值矛盾", "矛盾或多值等", "全部视觉一致")]
     return dict(
+        risks=risks,
+        waiting=sum(int(r["review"]) for r in desk_rows),
         total=len(seen),
         direct=both + loss,
         desk=both + gain,

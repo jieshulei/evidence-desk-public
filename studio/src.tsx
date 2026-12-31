@@ -75,6 +75,7 @@ type Job = {
   model: string;
   remote: boolean;
   revision: string;
+  version?: number;
 };
 const labels: Record<string, string> = {
   conflict: "冲突",
@@ -211,7 +212,9 @@ function App() {
   const file = useRef<HTMLInputElement>(null);
   const demo = job.id === "example";
   const base = "/api/jobs/" + job.id;
+  const version = "version=" + (job.version ?? 0);
   const row = job.items[active];
+  const dirty = row && (decision !== row.decision || memo !== row.memo);
   const reviewed = job.items.filter((i) => i.decision).length;
   const items = job.items
     .map((r, i) => ({ ...r, i }))
@@ -241,7 +244,9 @@ function App() {
     try {
       await fn();
     } catch (e) {
-      fail(msg(e));
+      fail(e instanceof TypeError && e.message === "Failed to fetch"
+        ? "本机服务连接中断。保存可能已生效，请重新载入任务核对后再操作。"
+        : msg(e));
     } finally {
       wait("");
     }
@@ -272,9 +277,10 @@ function App() {
       const change = { decision, memo, revision: row.revision };
       const saved = demo
         ? { ...row, ...change }
-        : await request(base + "/" + active, "PUT", change);
+        : await request(base + "/" + active + "?" + version, "PUT", change);
       const j = {
         ...job,
+        version: (job.version ?? 0) + 1,
         items: job.items.map((x, k) => (k === active ? saved : x)),
       };
       setJob(j);
@@ -290,11 +296,26 @@ function App() {
       notify(demo ? "已暂存于本页，可导出 CSV" : "已保存复核结果");
     });
   }
+  function reload() {
+    return run(async () => {
+      const fresh = await request(base);
+      reset(fresh);
+      select(Math.min(active, Math.max(0, fresh.items.length - 1)), fresh);
+      notify("已载入服务器记录，请核对后继续。");
+    });
+  }
   function exportCsv() {
+    if (dirty) {
+      fail("本条有未保存的修改。请先保存，再导出报告。");
+      return;
+    }
     run(async () => {
       if (!demo) {
-        const res = await fetch(base + "/export.csv");
-        if (!res.ok) throw Error("资料已变更或任务已过期，请重新导入。");
+        const res = await fetch(base + "/export.csv?" + version);
+        if (!res.ok) {
+          const data = await res.json().catch(() => ({}));
+          throw Error(data.detail || "导出失败，请检查本地服务。");
+        }
         download(await res.blob());
         return;
       }
@@ -352,7 +373,7 @@ function App() {
           "/recheck?ignored=" +
           (extra >= 0) +
           "&revision=" +
-          (row?.revision || 0),
+          (row?.revision || 0) + "&" + version,
         "POST",
         { text: input },
       );
@@ -368,7 +389,11 @@ function App() {
     )
       return;
     run(async () => {
-      const a = await request(base + "/" + active + "/suggest", "POST");
+      setHint("");
+      const a = await request(base + "/" + active + "/suggest?revision=" + row.revision, "POST");
+      const current = await request(base) as Job;
+      if (current.items[active]?.revision !== row.revision)
+        throw Error("复核期间文案已变化，请重新载入任务。");
       setHint(
         a
           .map(
@@ -404,7 +429,7 @@ function App() {
           upload(e.dataTransfer.files[0]);
       }}
     >
-      <header>
+      <header inert={!!busy}>
         <div className="brand">
           <span>
             <ScanLine size={24} />
@@ -468,7 +493,7 @@ function App() {
         )}
         <ThemeButton />
       </header>
-      <div className={publicDemo ? "bar tourbar" : "bar"}>
+      <div className={publicDemo ? "bar tourbar" : "bar"} inert={!!busy}>
         {publicDemo ? (
           <nav className="samples" aria-label="切换审核物料">
             {["X4 Air · 轻装", "X4 · 运动", "X5 · 潜水", "参数试验"].map(
@@ -512,14 +537,19 @@ function App() {
         </button>
       </div>
       {error && (
-        <div role="alert" className="error">
+        <div role="alert" className="error" inert={!!busy}>
           {error}
+          {!demo && (
+            <button className="text" onClick={() => {
+              if (!dirty || confirm("重新载入会丢弃当前未保存的修改，继续吗？")) reload();
+            }}>重新载入任务</button>
+          )}
           <button className="text" onClick={() => fail("")}>
             关闭
           </button>
         </div>
       )}
-      <main>
+      <main inert={!!busy}>
         {trial ? (
           <Trial add={add} />
         ) : (

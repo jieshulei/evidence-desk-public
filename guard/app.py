@@ -142,6 +142,7 @@ def process(key, blob, text):
         with LOCK:
             job.update(
                 state="done",
+                version=0,
                 progress="核对完成",
                 assets=assets,
                 items=rows,
@@ -210,7 +211,17 @@ def prose(body: Copy):
 def poll(key: str):
     with LOCK:
         job = get(key)
-        return ready(key) if job["state"] == "done" else job
+        return snapshot(ready(key)) if job["state"] == "done" else job.copy()
+
+
+def check_view(job, version):
+    if version is not None and version != job["version"]:
+        raise HTTPException(409, "列表已变化，请重新载入任务后再操作。")
+
+
+def snapshot(job):
+    # Items are replaced, never mutated. Serialize a consistent list outside LOCK.
+    return {**job, "items": job["items"][:], "ignored": job["ignored"][:]}
 
 
 def find(job, idx):
@@ -219,10 +230,11 @@ def find(job, idx):
     return job["items"][idx]
 
 
-@app.put("/api/jobs/{key}/{idx}")
-def save(key: str, idx: int, change: Change):
+@app.put("/api/jobs/{key}/{idx:int}")
+def save(key: str, idx: int, change: Change, version: int | None = None):
     with LOCK:
         job = ready(key)
+        check_view(job, version)
         row = find(job, idx)
         if row["revision"] != change.revision:
             raise HTTPException(409, "复核已经变化，请重新加载。")
@@ -244,16 +256,27 @@ def save(key: str, idx: int, change: Change):
                 ),
             )
         job["items"][idx] = revised
+        job["version"] += 1
         return revised
 
 
 @app.post("/api/jobs/{key}/{idx}/recheck")
-def recheck(key: str, idx: int, body: Copy, ignored: bool = False, revision: int = 0):
+def recheck(
+    key: str,
+    idx: int,
+    body: Copy,
+    ignored: bool = False,
+    revision: int = 0,
+    version: int | None = None,
+):
     q = body.text.strip()
     if not q or len(q) > 500:
         raise HTTPException(422, "单条文案须为 1 至 500 字")
     with LOCK:
         job = ready(key)
+        if ignored and version is None:
+            raise HTTPException(409, "补核需要列表版本，请重新载入任务。")
+        check_view(job, version)
         if ignored and not 0 <= idx < len(job["ignored"]):
             raise HTTPException(404)
         old = job["ignored"][idx] if ignored else find(job, idx)
@@ -265,6 +288,7 @@ def recheck(key: str, idx: int, body: Copy, ignored: bool = False, revision: int
     )
     with LOCK:
         job = ready(key)
+        check_view(job, version)
         if ignored:
             if (
                 len(job["items"]) >= 40
@@ -272,6 +296,7 @@ def recheck(key: str, idx: int, body: Copy, ignored: bool = False, revision: int
                 or job["ignored"][idx] is not old
             ):
                 raise HTTPException(409)
+            revised["original"] = old["text"]
             job["ignored"].pop(idx)
             job["items"].append(revised)
         else:
@@ -283,18 +308,23 @@ def recheck(key: str, idx: int, body: Copy, ignored: bool = False, revision: int
             with closing(db()) as conn, conn:
                 conn.execute("DELETE FROM reviews WHERE job=? AND idx=?", (key, idx))
             job["items"][idx] = revised
-        return job
+        job["version"] += 1
+        return snapshot(job)
 
 
 @app.post("/api/jobs/{key}/{idx}/suggest")
-def suggest(key: str, idx: int):
-    row = find(ready(key), idx)
+def suggest(key: str, idx: int, revision: int | None = None):
+    with LOCK:
+        row = find(ready(key), idx)
+        if revision is not None and row["revision"] != revision:
+            raise HTTPException(409, "文案已变化，请重新载入任务。")
     try:
         result = [Library().suggest(p) for p in row["parts"]]
     except (OSError, ValueError, KeyError, IndexError, TypeError):
         raise HTTPException(422, "模型不可用或引文未通过校验，保留原判定。")
-    if find(ready(key), idx) is not row:
-        raise HTTPException(409, "文案已变化，请重试")
+    with LOCK:
+        if find(ready(key), idx) is not row:
+            raise HTTPException(409, "文案已变化，请重试")
     return result
 
 
@@ -304,9 +334,10 @@ def clean(value):
 
 
 @app.get("/api/jobs/{key}/export.csv")
-def export(key: str):
+def export(key: str, version: int | None = None):
     with LOCK:
         job = ready(key)
+        check_view(job, version)
         buf = io.StringIO()
         writer = csv.writer(buf)
         writer.writerow(

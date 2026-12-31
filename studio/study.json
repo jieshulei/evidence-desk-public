@@ -740,6 +740,30 @@
   "pairs": [
     [
       {
+        "risks": [
+          {
+            "n": 3,
+            "errors": 2,
+            "forward": 2,
+            "reverse": 1,
+            "expected": 1.26
+          },
+          {
+            "n": 3,
+            "errors": 2,
+            "forward": 2,
+            "reverse": 1,
+            "expected": 1.26
+          },
+          {
+            "n": 19,
+            "errors": 8,
+            "forward": 8,
+            "reverse": 8,
+            "expected": 8.0
+          }
+        ],
+        "waiting": 9,
         "total": 50,
         "direct": 35,
         "desk": 39,
@@ -748,6 +772,30 @@
         "neither": 11
       },
       {
+        "risks": [
+          {
+            "n": 4,
+            "errors": 3,
+            "forward": 2,
+            "reverse": 0,
+            "expected": 1.58
+          },
+          {
+            "n": 15,
+            "errors": 8,
+            "forward": 6,
+            "reverse": 5,
+            "expected": 5.92
+          },
+          {
+            "n": 38,
+            "errors": 15,
+            "forward": 15,
+            "reverse": 15,
+            "expected": 15.0
+          }
+        ],
+        "waiting": 10,
         "total": 90,
         "direct": 63,
         "desk": 70,
@@ -756,6 +804,30 @@
         "neither": 19
       },
       {
+        "risks": [
+          {
+            "n": 8,
+            "errors": 7,
+            "forward": 3,
+            "reverse": 8,
+            "expected": 4.0
+          },
+          {
+            "n": 22,
+            "errors": 15,
+            "forward": 10,
+            "reverse": 12,
+            "expected": 11.0
+          },
+          {
+            "n": 46,
+            "errors": 23,
+            "forward": 23,
+            "reverse": 23,
+            "expected": 23.0
+          }
+        ],
+        "waiting": 19,
         "total": 120,
         "direct": 85,
         "desk": 91,
@@ -764,6 +836,30 @@
         "neither": 27
       },
       {
+        "risks": [
+          {
+            "n": 11,
+            "errors": 10,
+            "forward": 5,
+            "reverse": 11,
+            "expected": 5.84
+          },
+          {
+            "n": 25,
+            "errors": 18,
+            "forward": 12,
+            "reverse": 15,
+            "expected": 13.27
+          },
+          {
+            "n": 49,
+            "errors": 26,
+            "forward": 26,
+            "reverse": 26,
+            "expected": 26.0
+          }
+        ],
+        "waiting": 22,
         "total": 140,
         "direct": 99,
         "desk": 105,
@@ -772,6 +868,30 @@
         "neither": 33
       },
       {
+        "risks": [
+          {
+            "n": 18,
+            "errors": 17,
+            "forward": 8,
+            "reverse": 18,
+            "expected": 10.86
+          },
+          {
+            "n": 32,
+            "errors": 25,
+            "forward": 15,
+            "reverse": 23,
+            "expected": 19.31
+          },
+          {
+            "n": 58,
+            "errors": 35,
+            "forward": 35,
+            "reverse": 35,
+            "expected": 35.0
+          }
+        ],
+        "waiting": 28,
         "total": 169,
         "direct": 118,
         "desk": 121,
@@ -780,6 +900,30 @@
         "neither": 43
       },
       {
+        "risks": [
+          {
+            "n": 19,
+            "errors": 18,
+            "forward": 8,
+            "reverse": 19,
+            "expected": 11.72
+          },
+          {
+            "n": 34,
+            "errors": 27,
+            "forward": 15,
+            "reverse": 25,
+            "expected": 20.97
+          },
+          {
+            "n": 60,
+            "errors": 37,
+            "forward": 37,
+            "reverse": 37,
+            "expected": 37.0
+          }
+        ],
+        "waiting": 29,
         "total": 189,
         "direct": 135,
         "desk": 138,
@@ -788,6 +932,30 @@
         "neither": 46
       },
       {
+        "risks": [
+          {
+            "n": 20,
+            "errors": 19,
+            "forward": 9,
+            "reverse": 20,
+            "expected": 12.46
+          },
+          {
+            "n": 35,
+            "errors": 28,
+            "forward": 15,
+            "reverse": 26,
+            "expected": 21.8
+          },
+          {
+            "n": 61,
+            "errors": 38,
+            "forward": 38,
+            "reverse": 38,
+            "expected": 38.0
+          }
+        ],
+        "waiting": 38,
         "total": 219,
         "direct": 159,
         "desk": 164,
@@ -796,6 +964,30 @@
         "neither": 49
       },
       {
+        "risks": [
+          {
+            "n": 22,
+            "errors": 21,
+            "forward": 10,
+            "reverse": 22,
+            "expected": 13.97
+          },
+          {
+            "n": 37,
+            "errors": 30,
+            "forward": 15,
+            "reverse": 28,
+            "expected": 23.49
+          },
+          {
+            "n": 63,
+            "errors": 40,
+            "forward": 40,
+            "reverse": 40,
+            "expected": 40.0
+          }
+        ],
+        "waiting": 39,
         "total": 239,
         "direct": 175,
         "desk": 181,
@@ -804,6 +996,30 @@
         "neither": 52
       },
       {
+        "risks": [
+          {
+            "n": 22,
+            "errors": 21,
+            "forward": 10,
+            "reverse": 22,
+            "expected": 14.22
+          },
+          {
+            "n": 39,
+            "errors": 32,
+            "forward": 16,
+            "reverse": 30,
+            "expected": 25.2
+          },
+          {
+            "n": 65,
+            "errors": 42,
+            "forward": 42,
+            "reverse": 42,
+            "expected": 42.0
+          }
+        ],
+        "waiting": 46,
         "total": 268,
         "direct": 201,
         "desk": 207,
@@ -812,6 +1028,30 @@
         "neither": 55
       },
       {
+        "risks": [
+          {
+            "n": 22,
+            "errors": 21,
+            "forward": 10,
+            "reverse": 22,
+            "expected": 14.33
+          },
+          {
+            "n": 40,
+            "errors": 33,
+            "forward": 17,
+            "reverse": 31,
+            "expected": 26.06
+          },
+          {
+            "n": 66,
+            "errors": 43,
+            "forward": 43,
+            "reverse": 43,
+            "expected": 43.0
+          }
+        ],
+        "waiting": 47,
         "total": 288,
         "direct": 219,
         "desk": 225,
@@ -822,6 +1062,30 @@
     ],
     [
       {
+        "risks": [
+          {
+            "n": 3,
+            "errors": 2,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 1.17
+          },
+          {
+            "n": 3,
+            "errors": 2,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 1.17
+          },
+          {
+            "n": 18,
+            "errors": 7,
+            "forward": 7,
+            "reverse": 7,
+            "expected": 7.0
+          }
+        ],
+        "waiting": 4,
         "total": 30,
         "direct": 21,
         "desk": 21,
@@ -830,6 +1094,30 @@
         "neither": 9
       },
       {
+        "risks": [
+          {
+            "n": 4,
+            "errors": 3,
+            "forward": 2,
+            "reverse": 0,
+            "expected": 1.49
+          },
+          {
+            "n": 14,
+            "errors": 8,
+            "forward": 5,
+            "reverse": 4,
+            "expected": 5.2
+          },
+          {
+            "n": 35,
+            "errors": 13,
+            "forward": 13,
+            "reverse": 13,
+            "expected": 13.0
+          }
+        ],
+        "waiting": 5,
         "total": 54,
         "direct": 38,
         "desk": 37,
@@ -838,6 +1126,30 @@
         "neither": 16
       },
       {
+        "risks": [
+          {
+            "n": 8,
+            "errors": 7,
+            "forward": 2,
+            "reverse": 8,
+            "expected": 3.91
+          },
+          {
+            "n": 21,
+            "errors": 15,
+            "forward": 9,
+            "reverse": 11,
+            "expected": 10.26
+          },
+          {
+            "n": 43,
+            "errors": 21,
+            "forward": 21,
+            "reverse": 21,
+            "expected": 21.0
+          }
+        ],
+        "waiting": 9,
         "total": 72,
         "direct": 48,
         "desk": 47,
@@ -846,6 +1158,30 @@
         "neither": 24
       },
       {
+        "risks": [
+          {
+            "n": 11,
+            "errors": 10,
+            "forward": 4,
+            "reverse": 11,
+            "expected": 5.74
+          },
+          {
+            "n": 24,
+            "errors": 18,
+            "forward": 10,
+            "reverse": 14,
+            "expected": 12.52
+          },
+          {
+            "n": 46,
+            "errors": 24,
+            "forward": 24,
+            "reverse": 24,
+            "expected": 24.0
+          }
+        ],
+        "waiting": 11,
         "total": 84,
         "direct": 55,
         "desk": 54,
@@ -854,6 +1190,30 @@
         "neither": 29
       },
       {
+        "risks": [
+          {
+            "n": 18,
+            "errors": 17,
+            "forward": 7,
+            "reverse": 18,
+            "expected": 10.67
+          },
+          {
+            "n": 31,
+            "errors": 25,
+            "forward": 13,
+            "reverse": 22,
+            "expected": 18.37
+          },
+          {
+            "n": 54,
+            "errors": 32,
+            "forward": 32,
+            "reverse": 32,
+            "expected": 32.0
+          }
+        ],
+        "waiting": 14,
         "total": 101,
         "direct": 62,
         "desk": 61,
@@ -862,6 +1222,30 @@
         "neither": 39
       },
       {
+        "risks": [
+          {
+            "n": 19,
+            "errors": 18,
+            "forward": 8,
+            "reverse": 19,
+            "expected": 11.54
+          },
+          {
+            "n": 33,
+            "errors": 27,
+            "forward": 13,
+            "reverse": 24,
+            "expected": 20.04
+          },
+          {
+            "n": 56,
+            "errors": 34,
+            "forward": 34,
+            "reverse": 34,
+            "expected": 34.0
+          }
+        ],
+        "waiting": 14,
         "total": 113,
         "direct": 72,
         "desk": 71,
@@ -870,6 +1254,30 @@
         "neither": 41
       },
       {
+        "risks": [
+          {
+            "n": 20,
+            "errors": 19,
+            "forward": 8,
+            "reverse": 20,
+            "expected": 12.28
+          },
+          {
+            "n": 34,
+            "errors": 28,
+            "forward": 13,
+            "reverse": 25,
+            "expected": 20.88
+          },
+          {
+            "n": 57,
+            "errors": 35,
+            "forward": 35,
+            "reverse": 35,
+            "expected": 35.0
+          }
+        ],
+        "waiting": 18,
         "total": 131,
         "direct": 87,
         "desk": 86,
@@ -878,6 +1286,30 @@
         "neither": 44
       },
       {
+        "risks": [
+          {
+            "n": 22,
+            "errors": 21,
+            "forward": 10,
+            "reverse": 22,
+            "expected": 13.8
+          },
+          {
+            "n": 36,
+            "errors": 30,
+            "forward": 14,
+            "reverse": 27,
+            "expected": 22.58
+          },
+          {
+            "n": 59,
+            "errors": 37,
+            "forward": 37,
+            "reverse": 37,
+            "expected": 37.0
+          }
+        ],
+        "waiting": 18,
         "total": 143,
         "direct": 97,
         "desk": 96,
@@ -886,6 +1318,30 @@
         "neither": 46
       },
       {
+        "risks": [
+          {
+            "n": 22,
+            "errors": 21,
+            "forward": 10,
+            "reverse": 22,
+            "expected": 14.07
+          },
+          {
+            "n": 38,
+            "errors": 32,
+            "forward": 16,
+            "reverse": 29,
+            "expected": 24.3
+          },
+          {
+            "n": 61,
+            "errors": 39,
+            "forward": 39,
+            "reverse": 39,
+            "expected": 39.0
+          }
+        ],
+        "waiting": 21,
         "total": 160,
         "direct": 111,
         "desk": 110,
@@ -894,6 +1350,30 @@
         "neither": 49
       },
       {
+        "risks": [
+          {
+            "n": 22,
+            "errors": 21,
+            "forward": 10,
+            "reverse": 22,
+            "expected": 14.19
+          },
+          {
+            "n": 39,
+            "errors": 33,
+            "forward": 17,
+            "reverse": 30,
+            "expected": 25.16
+          },
+          {
+            "n": 62,
+            "errors": 40,
+            "forward": 40,
+            "reverse": 40,
+            "expected": 40.0
+          }
+        ],
+        "waiting": 21,
         "total": 172,
         "direct": 122,
         "desk": 121,
@@ -904,6 +1384,30 @@
     ],
     [
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 1,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 1.0
+          }
+        ],
+        "waiting": 5,
         "total": 20,
         "direct": 14,
         "desk": 18,
@@ -912,6 +1416,30 @@
         "neither": 2
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 0,
+            "expected": 0.67
+          },
+          {
+            "n": 3,
+            "errors": 2,
+            "forward": 2,
+            "reverse": 2,
+            "expected": 2.0
+          }
+        ],
+        "waiting": 5,
         "total": 36,
         "direct": 25,
         "desk": 33,
@@ -920,6 +1448,30 @@
         "neither": 3
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 0,
+            "expected": 0.67
+          },
+          {
+            "n": 3,
+            "errors": 2,
+            "forward": 2,
+            "reverse": 2,
+            "expected": 2.0
+          }
+        ],
+        "waiting": 10,
         "total": 48,
         "direct": 37,
         "desk": 44,
@@ -928,6 +1480,30 @@
         "neither": 3
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 0,
+            "expected": 0.67
+          },
+          {
+            "n": 3,
+            "errors": 2,
+            "forward": 2,
+            "reverse": 2,
+            "expected": 2.0
+          }
+        ],
+        "waiting": 11,
         "total": 56,
         "direct": 44,
         "desk": 51,
@@ -936,6 +1512,30 @@
         "neither": 4
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 0.75
+          },
+          {
+            "n": 4,
+            "errors": 3,
+            "forward": 3,
+            "reverse": 3,
+            "expected": 3.0
+          }
+        ],
+        "waiting": 14,
         "total": 68,
         "direct": 56,
         "desk": 60,
@@ -944,6 +1544,30 @@
         "neither": 4
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 0.75
+          },
+          {
+            "n": 4,
+            "errors": 3,
+            "forward": 3,
+            "reverse": 3,
+            "expected": 3.0
+          }
+        ],
+        "waiting": 15,
         "total": 76,
         "direct": 63,
         "desk": 67,
@@ -952,6 +1576,30 @@
         "neither": 5
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 0.75
+          },
+          {
+            "n": 4,
+            "errors": 3,
+            "forward": 3,
+            "reverse": 3,
+            "expected": 3.0
+          }
+        ],
+        "waiting": 20,
         "total": 88,
         "direct": 72,
         "desk": 78,
@@ -960,6 +1608,30 @@
         "neither": 5
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 0.75
+          },
+          {
+            "n": 4,
+            "errors": 3,
+            "forward": 3,
+            "reverse": 3,
+            "expected": 3.0
+          }
+        ],
+        "waiting": 21,
         "total": 96,
         "direct": 78,
         "desk": 85,
@@ -968,6 +1640,30 @@
         "neither": 6
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 0.75
+          },
+          {
+            "n": 4,
+            "errors": 3,
+            "forward": 3,
+            "reverse": 3,
+            "expected": 3.0
+          }
+        ],
+        "waiting": 25,
         "total": 108,
         "direct": 90,
         "desk": 97,
@@ -976,6 +1672,30 @@
         "neither": 6
       },
       {
+        "risks": [
+          {
+            "n": 0,
+            "errors": 0,
+            "forward": 0,
+            "reverse": 0,
+            "expected": 0.0
+          },
+          {
+            "n": 1,
+            "errors": 0,
+            "forward": 1,
+            "reverse": 1,
+            "expected": 0.75
+          },
+          {
+            "n": 4,
+            "errors": 3,
+            "forward": 3,
+            "reverse": 3,
+            "expected": 3.0
+          }
+        ],
+        "waiting": 26,
         "total": 116,
         "direct": 97,
         "desk": 104,

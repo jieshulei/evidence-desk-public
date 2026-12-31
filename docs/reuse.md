@@ -24,6 +24,8 @@ Orion 与明纬累计用时分别在第 7、8 批首次低于直读，合计节�
 
 [每批实测](reuse-batches.csv) · [逐条判定](reuse-results.csv) · [分组成本与成绩](reuse-summary.csv) · [来源与原文件摘要](../guard/reuse_sources.json) · [测试文案](../guard/reuse_queries.json) · [答案](../guard/reuse_keys.json)
 
+[复核优先级与同预算对照](review.md) · 仅用标准库执行 `python -m guard.replay_audit`，可复算误放、误拦、不同排序下的覆盖和批次成本。
+
 ## 多判对的 6 条是怎么算出来的？
 
 每份资料内按文案去重，取各方案第一次出现的判定。对同一条文案比较直读与系统是否命中参考标签。视觉回退的批次组成可能不同，无法据此将差异全部归因于选行。

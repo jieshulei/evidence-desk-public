@@ -135,3 +135,73 @@ def test_limits(local):
     assert local.get("/api/jobs/test/missing").status_code == 404
     api.process("test", b"not image", None)
     assert api.JOBS["test"]["state"] == "error"
+
+
+def test_ignored_shift_and_original(local):
+    # Two browser views loaded the same OCR list. Removing index 0 shifts index 1.
+    key = "/api/jobs/test"
+    job = api.JOBS["test"]
+    job["ignored"] = [
+        dict(text=s, box=[i, 0, 1, 1], page=0, model="X5", confidence=0.8)
+        for i, s in enumerate(("标题甲", "标题乙", "标题丙"))
+    ]
+    path = key + "/0/recheck?ignored=true&version=0"
+    change = {"text": "X5 裸机防水 15米"}
+    first = local.post(path, json=change)
+    assert first.status_code == 200
+    assert local.post(path, json=change).status_code == 409
+    assert local.post(key + "/0/recheck?ignored=true", json=change).status_code == 409
+    assert [x["text"] for x in job["ignored"]] == ["标题乙", "标题丙"]
+    assert job["items"][-1]["original"] == "标题甲"
+    data = list(
+        csv.DictReader(
+            io.StringIO(local.get(key + "/export.csv?version=1").text.lstrip("\ufeff"))
+        )
+    )
+    assert data[-1]["原始识别"] == "标题甲" and data[-1]["待核文案"] == change["text"]
+
+
+def test_lost_save_response_and_stale_export(local):
+    key = "/api/jobs/test"
+    url = key + "/export.csv?version=0"
+    assert local.get(url).status_code == 200
+    # A save committed, but the browser lost its response and still sees version 0.
+    saved = local.put(
+        key + "/0", json=dict(revision=0, decision="edit", memo="核对机型")
+    )
+    assert saved.status_code == 200
+    assert local.get(url).status_code == 409
+    assert local.get(key).json()["version"] == 1
+    assert "核对机型" in local.get(key + "/export.csv?version=1").text
+    assert (
+        local.post(
+            key + "/0/recheck?revision=1", json={"text": "X5 裸机防水 15米"}
+        ).status_code
+        == 200
+    )
+    assert local.get(key + "/export.csv?version=1").status_code == 409
+    with sqlite3.connect(api.DB) as con:
+        assert con.execute("SELECT count(*) FROM reviews").fetchone()[0] == 0
+
+
+def test_suggestion_rejects_old_view_and_midflight_change(local, monkeypatch):
+    key = "/api/jobs/test"
+    calls = []
+
+    def delayed(self, part):
+        calls.append(part)
+        api.save("test", 0, api.Change(revision=0, decision="pending"))
+        return {"analysis": "过期建议"}
+
+    monkeypatch.setattr(Library, "suggest", delayed)
+    url = key + "/0/suggest?revision=0"
+    assert local.post(url).status_code == 409
+    assert local.post(url).status_code == 409
+    assert len(calls) == 1
+
+    def offline(self, part):
+        raise TimeoutError
+
+    monkeypatch.setattr(Library, "suggest", offline)
+    assert local.post(key + "/0/suggest?revision=1").status_code == 422
+    assert local.get(key).json()["items"][0]["decision"] == "pending"

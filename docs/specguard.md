@@ -29,6 +29,7 @@ X4 Air 文案里的 5.7K@60fps 会把 X4 的正确参数推到前面。另一条
 
 ```powershell
 python -B run_tests.py
+python -m pip install -r requirements-reuse.txt
 python -m pytest guard -q
 python -m guard.bench
 $env:SPECGUARD_OLLAMA = 'http://127.0.0.1:11434'

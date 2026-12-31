@@ -74,6 +74,8 @@ export default function Study() {
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [reviews, save] = useState<Record<number, boolean>>({});
   const summary = pairs[group][round - 1];
+  const [policy, setPolicy] = useState(1);
+  const risk = summary.risks[policy];
   const claim = item.claim.replace("Current为", "Current 为");
   const revised =
     item.gold === "conflict"
@@ -119,7 +121,7 @@ export default function Study() {
         <div className="intro">
           <div>
             <h1>{note.head}</h1>
-            <p>发布前核查 · 先判断文案，再对照模型结果，亲手复核。</p>
+            <p>先对照规格表判断文案，再看三种方法的历史结果。</p>
           </div>
           <a href={item.link} target="_blank" rel="noreferrer">
             {note.source} · 查看原表 <ArrowUpRight />
@@ -305,6 +307,37 @@ export default function Study() {
               条只有直读判对，{summary.neither}{" "}
               条双方都判错。这里只比较两组的判定标签。上方时间包含重复审核。
             </p>
+          </div>
+          <div className="riskPlan">
+            <h3>模型判为一致，先复核哪些？</h3>
+            <p>当前有 {summary.risks[2].n} 条视觉模型判为一致，其中 {summary.risks[2].errors} 条实际冲突或缺证。试着切换复核范围。</p>
+            <div className="controls">
+              <div>
+                {["数值矛盾", "再加同字段多值", "全部视觉一致"].map((s, i) => (
+                  <button key={s} aria-pressed={policy === i} onClick={() => setPolicy(i)}>{s}</button>
+                ))}
+              </div>
+            </div>
+            <p aria-live="polite">
+              <b>选中 {risk.n} 条，覆盖 {risk.errors} 条历史误放，队列外还有 {summary.risks[2].errors - risk.errors} 条。</b>
+              {" "}加上已有的 {summary.waiting} 条待核实，共 {risk.n + summary.waiting} 条，未计冲突复查。
+            </p>
+            <div className="riskCompare" aria-label="相同条数下覆盖的历史误放">
+              {[
+                ["按批次正序", risk.forward],
+                ["随机期望", risk.expected],
+                ["按批次倒序", risk.reverse],
+                ["所选策略", risk.errors],
+              ].map(([name, value]) => (
+                <div key={name}><span>{name}</span><strong>{value}</strong></div>
+              ))}
+            </div>
+            <p>同样选 {risk.n} 条，上方数字是各方法覆盖的误放条数。随机值是数学期望。改变顺序会影响结果，试试把批次调到 1。</p>
+            <p>{[
+              "比对文案值和模型返回值。例如文案写 80 转/分钟，模型说一致却返回 10000000。此时要查看原表，不能直接判错。",
+              "同一资料、型号和条件，若两个不同数值先后都被判一致，从第二个不同值开始提示。第一个也可能错。",
+              "即使模型复述了文案的数字，也可能读错列。试试上面的「同一行的两个值」。"
+            ][policy]} 规则来自这批历史错误。仅按去重数据回放，未测人工纠错率、审核时间或独立样本效果。</p>
           </div>
           <p>
             本地 Qwen3-VL 8B · 直读使用原页图像和文本，开源组用 pdfplumber 与
